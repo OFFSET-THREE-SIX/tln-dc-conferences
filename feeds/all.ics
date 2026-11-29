@@ -1039,4 +1039,27 @@ CATEGORIES:Major conferences,Government and democracy
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:89f8f3f5118c@thelocalnational.com
+DTSTAMP:20261129T120000Z
+LAST-MODIFIED:20261129T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270313T100000
+DTEND;TZID=America/New_York:20270313T150000
+SUMMARY:Youth Leadership Convening
+LOCATION:UDC Building 38\, Room 203 - Windows Lounge
+DESCRIPTION:The Youth Leadership Convening is an annual convening of youth 
+ leaders (14-24) from across the DMV who come together to share research\, 
+ creative work\, advocacy\, and resources and to network with each other.\n
+ \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 3 p.m.\nWhere: UDC Buildin
+ g 38\, Room 203 - Windows Lounge\nOrganizer: University of the District of
+  Columbia\nFormat: In person\nEvent page: https://www.udc.edu/events/\n\nL
+ isted by The Local National's D.C. Conference Calendar. Confirm details wi
+ th the organizer before you go.\nhttps://thelocalnational.com/conferences/
+ #e-89f8f3f5118c
+URL:https://www.udc.edu/events/
+CATEGORIES:TLN picks
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

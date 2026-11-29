@@ -2,7 +2,7 @@
  "name": "D.C. Conference Calendar",
  "publisher": "The Local National",
  "page_url": "https://thelocalnational.com/conferences/",
- "updated": "2026-11-28T06:00:47-05:00",
+ "updated": "2026-11-29T06:00:51-05:00",
  "calendars": [
   {
    "slug": "all",
@@ -10,7 +10,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 41,
+   "count": 42,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -25,7 +25,7 @@
    "kind": "segment",
    "feed_name": "TLN D.C. Conferences: TLN picks",
    "description": "The events we think matter most for The Local National's beat: D.C. stories that show where national issues are headed.",
-   "count": 5,
+   "count": 6,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/tln-picks.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/tln-picks.ics",
