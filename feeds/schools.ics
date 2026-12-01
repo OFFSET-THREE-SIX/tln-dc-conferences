@@ -107,6 +107,34 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ff3986e75529@thelocalnational.com
+DTSTAMP:20261201T120000Z
+LAST-MODIFIED:20261201T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270206T080000
+DTEND;TZID=America/New_York:20270206T170000
+SUMMARY:Sustainable Urban Planning Conference: Looking to 2041
+LOCATION:USC Room 309 \, University Student Center\, 800 21st Street NW\, W
+ ashington\, DC 20052\, United States
+DESCRIPTION:Sustainable Urban Planning: Looking to 2041 is a two-day confer
+ ence hosted by the Sustainable Urban Planning Student Organization at Geor
+ ge Washington University\, celebrating 15 years of the university’s accr
+ edited urban planning program. Bringing together students\, faculty\, alum
+ ni\, and planning professionals\, the…\n\nWhen: Saturday\, Feb. 6\, 2027
+ \, 8 a.m. to 5 p.m.\nWhere: USC Room 309 \, University Student Center\, 80
+ 0 21st Street NW\, Washington\, DC 20052\, United States\nOrganizer: Georg
+ e Washington University\nFormat: In person\nEvent page: https://calendar.g
+ wu.edu/event/sustainable-urban-planning-conference-looking-to-2041\n\nList
+ ed by The Local National's D.C. Conference Calendar. Confirm details with 
+ the organizer before you go.\nhttps://thelocalnational.com/conferences/#e-
+ ff3986e75529
+URL:https://calendar.gwu.edu/event/sustainable-urban-planning-conference-lo
+ oking-to-2041
+CATEGORIES:Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:1c4e5d837946@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z

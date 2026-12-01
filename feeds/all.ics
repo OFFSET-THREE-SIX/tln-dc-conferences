@@ -400,6 +400,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:00fb84f15b13@thelocalnational.com
+DTSTAMP:20261201T120000Z
+LAST-MODIFIED:20261201T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261207T100000
+DTEND;TZID=America/New_York:20261207T120000
+SUMMARY:How do Americans view China?
+LOCATION:Washington\, DC
+DESCRIPTION:When: Monday\, Dec. 7\, 10 a.m.\nWhere: Washington\, DC\nOrgani
+ zer: Brookings Institution\nEvent page: https://www.brookings.edu/events/h
+ ow-do-americans-view-china/\n\nListed by The Local National's D.C. Confere
+ nce Calendar. Confirm details with the organizer before you go.\nhttps://t
+ helocalnational.com/conferences/#e-00fb84f15b13
+URL:https://www.brookings.edu/events/how-do-americans-view-china/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:63b16b6e62f3@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -520,6 +538,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2c5e26cb611e@thelocalnational.com
+DTSTAMP:20261201T120000Z
+LAST-MODIFIED:20261201T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261208T113000
+DTEND;TZID=America/New_York:20261208T120000
+SUMMARY:Round Two Opportunity Zone Selections: Assessing Governors’ Choic
+ es
+LOCATION:Washington\, DC
+DESCRIPTION:Governors have picked and the US Treasury Department has approv
+ ed 6\,576 census tracts to be designated as Opportunity Zones for round tw
+ o of what is the largest federal community economic development incentive.
+  These designations will be in effect for 10 years. Join the Urban Institu
+ te and the Hutchins Center on…\n\nWhen: Tuesday\, Dec. 8\, 11:30 a.m. to
+  noon\nWhere: Washington\, DC\nOrganizer: Urban Institute\nEvent page: htt
+ ps://www.urban.org/events/round-two-opportunity-zone-selections-assessing-
+ governors-choices\n\nListed by The Local National's D.C. Conference Calend
+ ar. Confirm details with the organizer before you go.\nhttps://thelocalnat
+ ional.com/conferences/#e-2c5e26cb611e
+URL:https://www.urban.org/events/round-two-opportunity-zone-selections-asse
+ ssing-governors-choices
+CATEGORIES:Economy,Government and democracy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e3ebd10d292a@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -617,22 +661,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bdd32385ba99@thelocalnational.com
-DTSTAMP:20261124T120000Z
-LAST-MODIFIED:20261124T120000Z
-SEQUENCE:0
+DTSTAMP:20261201T120000Z
+LAST-MODIFIED:20261201T120000Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261210T093000
 DTEND;TZID=America/New_York:20261210T113000
 SUMMARY:Unlocking US commercial competitiveness in nuclear energy
-LOCATION:1400 L Street\, NW\, 11th Floor\, Washington DC\, DC
+LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
+ shington\, DC
 DESCRIPTION:The Atlantic Council\, in partnership with ClearPath\, is pleas
  ed to host a conference to address US efforts in commercial diplomacy and 
  how those efforts can ensure that energy is a core pillar of US trade prom
- otion.\n\nWhen: Thursday\, Dec. 10\, 9:30–11:30 a.m.\nWhere: 1400 L Stre
- et\, NW\, 11th Floor\, Washington DC\, DC\nOrganizer: Atlantic Council\nFo
- rmat: In person\nEvent page: https://www.atlanticcouncil.org/event/unlocki
- ng-us-commercial-competitiveness-in-nuclear-energy/\n\nListed by The Local
-  National's D.C. Conference Calendar. Confirm details with the organizer b
- efore you go.\nhttps://thelocalnational.com/conferences/#e-bdd32385ba99
+ otion.\n\nWhen: Thursday\, Dec. 10\, 9:30–11:30 a.m.\nWhere: Atlantic Co
+ uncil Headquarters\, 1400 L Street NW • Floor 11\, Washington\, DC\nOrga
+ nizer: Atlantic Council\nFormat: In person\nEvent page: https://www.atlant
+ iccouncil.org/event/unlocking-us-commercial-competitiveness-in-nuclear-ene
+ rgy/\n\nListed by The Local National's D.C. Conference Calendar. Confirm d
+ etails with the organizer before you go.\nhttps://thelocalnational.com/con
+ ferences/#e-bdd32385ba99
 URL:https://www.atlanticcouncil.org/event/unlocking-us-commercial-competiti
  veness-in-nuclear-energy/
 CATEGORIES:Economy
@@ -916,6 +962,34 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ff3986e75529@thelocalnational.com
+DTSTAMP:20261201T120000Z
+LAST-MODIFIED:20261201T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270206T080000
+DTEND;TZID=America/New_York:20270206T170000
+SUMMARY:Sustainable Urban Planning Conference: Looking to 2041
+LOCATION:USC Room 309 \, University Student Center\, 800 21st Street NW\, W
+ ashington\, DC 20052\, United States
+DESCRIPTION:Sustainable Urban Planning: Looking to 2041 is a two-day confer
+ ence hosted by the Sustainable Urban Planning Student Organization at Geor
+ ge Washington University\, celebrating 15 years of the university’s accr
+ edited urban planning program. Bringing together students\, faculty\, alum
+ ni\, and planning professionals\, the…\n\nWhen: Saturday\, Feb. 6\, 2027
+ \, 8 a.m. to 5 p.m.\nWhere: USC Room 309 \, University Student Center\, 80
+ 0 21st Street NW\, Washington\, DC 20052\, United States\nOrganizer: Georg
+ e Washington University\nFormat: In person\nEvent page: https://calendar.g
+ wu.edu/event/sustainable-urban-planning-conference-looking-to-2041\n\nList
+ ed by The Local National's D.C. Conference Calendar. Confirm details with 
+ the organizer before you go.\nhttps://thelocalnational.com/conferences/#e-
+ ff3986e75529
+URL:https://calendar.gwu.edu/event/sustainable-urban-planning-conference-lo
+ oking-to-2041
+CATEGORIES:Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:1c4e5d837946@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -1041,22 +1115,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:89f8f3f5118c@thelocalnational.com
-DTSTAMP:20261129T120000Z
-LAST-MODIFIED:20261129T120000Z
-SEQUENCE:0
+DTSTAMP:20261201T120000Z
+LAST-MODIFIED:20261201T120000Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20270313T100000
-DTEND;TZID=America/New_York:20270313T150000
+DTEND;TZID=America/New_York:20270313T160000
 SUMMARY:Youth Leadership Convening
-LOCATION:UDC Building 38\, Room 203 - Windows Lounge
+LOCATION:UDC Building 56\, Heritage Hall
 DESCRIPTION:The Youth Leadership Convening is an annual convening of youth 
  leaders (14-24) from across the DMV who come together to share research\, 
  creative work\, advocacy\, and resources and to network with each other.\n
- \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 3 p.m.\nWhere: UDC Buildin
- g 38\, Room 203 - Windows Lounge\nOrganizer: University of the District of
-  Columbia\nFormat: In person\nEvent page: https://www.udc.edu/events/\n\nL
- isted by The Local National's D.C. Conference Calendar. Confirm details wi
- th the organizer before you go.\nhttps://thelocalnational.com/conferences/
- #e-89f8f3f5118c
+ \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 4 p.m.\nWhere: UDC Buildin
+ g 56\, Heritage Hall\nOrganizer: University of the District of Columbia\nF
+ ormat: In person\nEvent page: https://www.udc.edu/events/\n\nListed by The
+  Local National's D.C. Conference Calendar. Confirm details with the organ
+ izer before you go.\nhttps://thelocalnational.com/conferences/#e-89f8f3f51
+ 18c
 URL:https://www.udc.edu/events/
 CATEGORIES:TLN picks
 STATUS:CONFIRMED

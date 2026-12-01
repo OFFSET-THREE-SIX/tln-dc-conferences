@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Local National//DC Conference Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2c5e26cb611e@thelocalnational.com
+DTSTAMP:20261201T120000Z
+LAST-MODIFIED:20261201T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261208T113000
+DTEND;TZID=America/New_York:20261208T120000
+SUMMARY:Round Two Opportunity Zone Selections: Assessing Governors’ Choic
+ es
+LOCATION:Washington\, DC
+DESCRIPTION:Governors have picked and the US Treasury Department has approv
+ ed 6\,576 census tracts to be designated as Opportunity Zones for round tw
+ o of what is the largest federal community economic development incentive.
+  These designations will be in effect for 10 years. Join the Urban Institu
+ te and the Hutchins Center on…\n\nWhen: Tuesday\, Dec. 8\, 11:30 a.m. to
+  noon\nWhere: Washington\, DC\nOrganizer: Urban Institute\nEvent page: htt
+ ps://www.urban.org/events/round-two-opportunity-zone-selections-assessing-
+ governors-choices\n\nListed by The Local National's D.C. Conference Calend
+ ar. Confirm details with the organizer before you go.\nhttps://thelocalnat
+ ional.com/conferences/#e-2c5e26cb611e
+URL:https://www.urban.org/events/round-two-opportunity-zone-selections-asse
+ ssing-governors-choices
+CATEGORIES:Economy,Government and democracy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

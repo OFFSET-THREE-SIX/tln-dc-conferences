@@ -2,7 +2,7 @@
  "name": "D.C. Conference Calendar",
  "publisher": "The Local National",
  "page_url": "https://thelocalnational.com/conferences/",
- "updated": "2026-11-30T06:00:44-05:00",
+ "updated": "2026-12-01T06:01:17-05:00",
  "calendars": [
   {
    "slug": "all",
@@ -10,7 +10,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 42,
+   "count": 44,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -70,7 +70,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Schools",
    "description": "Schools, education policy, students and teachers.",
-   "count": 5,
+   "count": 6,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/schools.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/schools.ics",
@@ -175,7 +175,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Government and democracy",
    "description": "Elections, democracy, the courts, Congress and city government.",
-   "count": 12,
+   "count": 13,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/governance.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/governance.ics",

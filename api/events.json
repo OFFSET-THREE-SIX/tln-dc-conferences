@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-11-30T06:00:44-05:00",
- "updated_label": "Monday, Nov. 30, 2026",
- "generated_for": "2026-11-30",
+ "updated": "2026-12-01T06:01:17-05:00",
+ "updated_label": "Tuesday, Dec. 1, 2026",
+ "generated_for": "2026-12-01",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -37,7 +37,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 42,
+   "count": 44,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -97,7 +97,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Schools",
    "description": "Schools, education policy, students and teachers.",
-   "count": 5,
+   "count": 6,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/schools.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/schools.ics",
@@ -202,7 +202,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Government and democracy",
    "description": "Elections, democracy, the courts, Congress and city government.",
-   "count": 12,
+   "count": 13,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/governance.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/governance.ics",
@@ -245,7 +245,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "November 2026",
+   "group": "Under way",
    "badge": {
     "month": "Nov",
     "day": "30",
@@ -1266,6 +1266,71 @@
    }
   },
   {
+   "id": "00fb84f15b13",
+   "title": "How do Americans view China?",
+   "start_date": "2026-12-07",
+   "end_date": "2026-12-07",
+   "start_time": "10:00",
+   "end_time": "",
+   "all_day": false,
+   "start": "2026-12-07T10:00:00-05:00",
+   "end": "2026-12-07T12:00:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Monday, Dec. 7, 10 a.m.",
+   "venue": "",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "Washington, DC",
+   "organizer": "Brookings Institution",
+   "format": "unknown",
+   "format_label": "",
+   "cost": "",
+   "summary": "",
+   "event_url": "https://www.brookings.edu/events/how-do-americans-view-china/",
+   "registration_url": "",
+   "segments": [],
+   "segment_names": [],
+   "tln_pick": false,
+   "first_seen": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "group": "December 2026",
+   "badge": {
+    "month": "Dec",
+    "day": "7",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-00fb84f15b13",
+    "ics": "https://calendar.thelocalnational.com/events/00fb84f15b13.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=How%20do%20Americans%20view%20China%3F&dates=20261207T100000%2F20261207T120000&details=Event%20page%3A%20https%3A%2F%2Fwww.brookings.edu%2Fevents%2Fhow-do-americans-view-china%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-00fb84f15b13&location=Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=How%20do%20Americans%20view%20China%3F&startdt=2026-12-07T10%3A00%3A00-05%3A00&enddt=2026-12-07T12%3A00%3A00-05%3A00&allday=false&body=Event%20page%3A%20https%3A%2F%2Fwww.brookings.edu%2Fevents%2Fhow-do-americans-view-china%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-00fb84f15b13&location=Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=How%20do%20Americans%20view%20China%3F&startdt=2026-12-07T10%3A00%3A00-05%3A00&enddt=2026-12-07T12%3A00%3A00-05%3A00&allday=false&body=Event%20page%3A%20https%3A%2F%2Fwww.brookings.edu%2Fevents%2Fhow-do-americans-view-china%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-00fb84f15b13&location=Washington%2C%20DC"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "How do Americans view China?",
+    "startDate": "2026-12-07T10:00:00-05:00",
+    "endDate": "2026-12-07T12:00:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Washington, DC",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Brookings Institution"
+    },
+    "url": "https://www.brookings.edu/events/how-do-americans-view-china/"
+   }
+  },
+  {
    "id": "63b16b6e62f3",
    "title": "December First Monday Forum: Sports Diplomacy Award",
    "start_date": "2026-12-07",
@@ -1607,6 +1672,78 @@
    }
   },
   {
+   "id": "2c5e26cb611e",
+   "title": "Round Two Opportunity Zone Selections: Assessing Governors’ Choices",
+   "start_date": "2026-12-08",
+   "end_date": "2026-12-08",
+   "start_time": "11:30",
+   "end_time": "12:00",
+   "all_day": false,
+   "start": "2026-12-08T11:30:00-05:00",
+   "end": "2026-12-08T12:00:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Tuesday, Dec. 8, 11:30 a.m. to noon",
+   "venue": "",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "Washington, DC",
+   "organizer": "Urban Institute",
+   "format": "unknown",
+   "format_label": "",
+   "cost": "",
+   "summary": "Governors have picked and the US Treasury Department has approved 6,576 census tracts to be designated as Opportunity Zones for round two of what is the largest federal community economic development incentive. These designations will be in effect for 10 years. Join the Urban Institute and the Hutchins Center on…",
+   "event_url": "https://www.urban.org/events/round-two-opportunity-zone-selections-assessing-governors-choices",
+   "registration_url": "",
+   "segments": [
+    "economy",
+    "governance"
+   ],
+   "segment_names": [
+    "Economy",
+    "Government and democracy"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "group": "December 2026",
+   "badge": {
+    "month": "Dec",
+    "day": "8",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-2c5e26cb611e",
+    "ics": "https://calendar.thelocalnational.com/events/2c5e26cb611e.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Round%20Two%20Opportunity%20Zone%20Selections%3A%20Assessing%20Governors%E2%80%99%20Choices&dates=20261208T113000%2F20261208T120000&details=Governors%20have%20picked%20and%20the%20US%20Treasury%20Department%20has%20approved%206%2C576%20census%20tracts%20to%20be%20designated%20as%20Opportunity%20Zones%20for%20round%20two%20of%20what%20is%20the%20largest%20federal%20community%20economic%20development%20incentive.%20These%20designations%20will%20be%20in%20effect%20for%2010%20years.%20Join%20the%20Urban%20Institute%20and%20the%20Hutchins%20Center%20on%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Fround-two-opportunity-zone-selections-assessing-governors-choices%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-2c5e26cb611e&location=Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Round%20Two%20Opportunity%20Zone%20Selections%3A%20Assessing%20Governors%E2%80%99%20Choices&startdt=2026-12-08T11%3A30%3A00-05%3A00&enddt=2026-12-08T12%3A00%3A00-05%3A00&allday=false&body=Governors%20have%20picked%20and%20the%20US%20Treasury%20Department%20has%20approved%206%2C576%20census%20tracts%20to%20be%20designated%20as%20Opportunity%20Zones%20for%20round%20two%20of%20what%20is%20the%20largest%20federal%20community%20economic%20development%20incentive.%20These%20designations%20will%20be%20in%20effect%20for%2010%20years.%20Join%20the%20Urban%20Institute%20and%20the%20Hutchins%20Center%20on%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Fround-two-opportunity-zone-selections-assessing-governors-choices%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-2c5e26cb611e&location=Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Round%20Two%20Opportunity%20Zone%20Selections%3A%20Assessing%20Governors%E2%80%99%20Choices&startdt=2026-12-08T11%3A30%3A00-05%3A00&enddt=2026-12-08T12%3A00%3A00-05%3A00&allday=false&body=Governors%20have%20picked%20and%20the%20US%20Treasury%20Department%20has%20approved%206%2C576%20census%20tracts%20to%20be%20designated%20as%20Opportunity%20Zones%20for%20round%20two%20of%20what%20is%20the%20largest%20federal%20community%20economic%20development%20incentive.%20These%20designations%20will%20be%20in%20effect%20for%2010%20years.%20Join%20the%20Urban%20Institute%20and%20the%20Hutchins%20Center%20on%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Fround-two-opportunity-zone-selections-assessing-governors-choices%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-2c5e26cb611e&location=Washington%2C%20DC"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Round Two Opportunity Zone Selections: Assessing Governors’ Choices",
+    "startDate": "2026-12-08T11:30:00-05:00",
+    "endDate": "2026-12-08T12:00:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Washington, DC",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Urban Institute"
+    },
+    "url": "https://www.urban.org/events/round-two-opportunity-zone-selections-assessing-governors-choices",
+    "description": "Governors have picked and the US Treasury Department has approved 6,576 census tracts to be designated as Opportunity Zones for round two of what is the largest federal community economic development incentive. These designations will be in effect for 10 years. Join the Urban Institute and the Hutchins Center on…"
+   }
+  },
+  {
    "id": "e3ebd10d292a",
    "title": "2nd Annual Food and Agriculture Policy Week",
    "start_date": "2026-12-08",
@@ -1894,10 +2031,10 @@
    "end": "2026-12-10T11:30:00-05:00",
    "timezone": "America/New_York",
    "when": "Thursday, Dec. 10, 9:30–11:30 a.m.",
-   "venue": "1400 L Street, NW",
-   "address": "11th Floor, Washington DC, DC",
+   "venue": "Atlantic Council Headquarters",
+   "address": "1400 L Street NW • Floor 11, Washington, DC",
    "city": "Washington, DC",
-   "location": "1400 L Street, NW, 11th Floor, Washington DC, DC",
+   "location": "Atlantic Council Headquarters, 1400 L Street NW • Floor 11, Washington, DC",
    "organizer": "Atlantic Council",
    "format": "in-person",
    "format_label": "In person",
@@ -1913,7 +2050,7 @@
    ],
    "tln_pick": false,
    "first_seen": "2026-11-24",
-   "last_updated": "2026-11-24",
+   "last_updated": "2026-12-01",
    "group": "December 2026",
    "badge": {
     "month": "Dec",
@@ -1923,9 +2060,9 @@
    "links": {
     "page": "https://thelocalnational.com/conferences/#e-bdd32385ba99",
     "ics": "https://calendar.thelocalnational.com/events/bdd32385ba99.ics",
-    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Unlocking%20US%20commercial%20competitiveness%20in%20nuclear%20energy&dates=20261210T093000%2F20261210T113000&details=The%20Atlantic%20Council%2C%20in%20partnership%20with%20ClearPath%2C%20is%20pleased%20to%20host%20a%20conference%20to%20address%20US%20efforts%20in%20commercial%20diplomacy%20and%20how%20those%20efforts%20can%20ensure%20that%20energy%20is%20a%20core%20pillar%20of%20US%20trade%20promotion.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Funlocking-us-commercial-competitiveness-in-nuclear-energy%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-bdd32385ba99&location=1400%20L%20Street%2C%20NW%2C%2011th%20Floor%2C%20Washington%20DC%2C%20DC&ctz=America%2FNew_York",
-    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Unlocking%20US%20commercial%20competitiveness%20in%20nuclear%20energy&startdt=2026-12-10T09%3A30%3A00-05%3A00&enddt=2026-12-10T11%3A30%3A00-05%3A00&allday=false&body=The%20Atlantic%20Council%2C%20in%20partnership%20with%20ClearPath%2C%20is%20pleased%20to%20host%20a%20conference%20to%20address%20US%20efforts%20in%20commercial%20diplomacy%20and%20how%20those%20efforts%20can%20ensure%20that%20energy%20is%20a%20core%20pillar%20of%20US%20trade%20promotion.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Funlocking-us-commercial-competitiveness-in-nuclear-energy%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-bdd32385ba99&location=1400%20L%20Street%2C%20NW%2C%2011th%20Floor%2C%20Washington%20DC%2C%20DC",
-    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Unlocking%20US%20commercial%20competitiveness%20in%20nuclear%20energy&startdt=2026-12-10T09%3A30%3A00-05%3A00&enddt=2026-12-10T11%3A30%3A00-05%3A00&allday=false&body=The%20Atlantic%20Council%2C%20in%20partnership%20with%20ClearPath%2C%20is%20pleased%20to%20host%20a%20conference%20to%20address%20US%20efforts%20in%20commercial%20diplomacy%20and%20how%20those%20efforts%20can%20ensure%20that%20energy%20is%20a%20core%20pillar%20of%20US%20trade%20promotion.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Funlocking-us-commercial-competitiveness-in-nuclear-energy%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-bdd32385ba99&location=1400%20L%20Street%2C%20NW%2C%2011th%20Floor%2C%20Washington%20DC%2C%20DC"
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Unlocking%20US%20commercial%20competitiveness%20in%20nuclear%20energy&dates=20261210T093000%2F20261210T113000&details=The%20Atlantic%20Council%2C%20in%20partnership%20with%20ClearPath%2C%20is%20pleased%20to%20host%20a%20conference%20to%20address%20US%20efforts%20in%20commercial%20diplomacy%20and%20how%20those%20efforts%20can%20ensure%20that%20energy%20is%20a%20core%20pillar%20of%20US%20trade%20promotion.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Funlocking-us-commercial-competitiveness-in-nuclear-energy%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-bdd32385ba99&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Unlocking%20US%20commercial%20competitiveness%20in%20nuclear%20energy&startdt=2026-12-10T09%3A30%3A00-05%3A00&enddt=2026-12-10T11%3A30%3A00-05%3A00&allday=false&body=The%20Atlantic%20Council%2C%20in%20partnership%20with%20ClearPath%2C%20is%20pleased%20to%20host%20a%20conference%20to%20address%20US%20efforts%20in%20commercial%20diplomacy%20and%20how%20those%20efforts%20can%20ensure%20that%20energy%20is%20a%20core%20pillar%20of%20US%20trade%20promotion.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Funlocking-us-commercial-competitiveness-in-nuclear-energy%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-bdd32385ba99&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Unlocking%20US%20commercial%20competitiveness%20in%20nuclear%20energy&startdt=2026-12-10T09%3A30%3A00-05%3A00&enddt=2026-12-10T11%3A30%3A00-05%3A00&allday=false&body=The%20Atlantic%20Council%2C%20in%20partnership%20with%20ClearPath%2C%20is%20pleased%20to%20host%20a%20conference%20to%20address%20US%20efforts%20in%20commercial%20diplomacy%20and%20how%20those%20efforts%20can%20ensure%20that%20energy%20is%20a%20core%20pillar%20of%20US%20trade%20promotion.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Funlocking-us-commercial-competitiveness-in-nuclear-energy%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-bdd32385ba99&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC"
    },
    "schema": {
     "@type": "Event",
@@ -1936,13 +2073,13 @@
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
      "@type": "Place",
-     "name": "1400 L Street, NW",
+     "name": "Atlantic Council Headquarters",
      "address": {
       "@type": "PostalAddress",
       "addressLocality": "Washington",
       "addressRegion": "DC",
       "addressCountry": "US",
-      "streetAddress": "11th Floor"
+      "streetAddress": "1400 L Street NW • Floor 11"
      }
     },
     "organizer": {
@@ -2738,6 +2875,76 @@
    }
   },
   {
+   "id": "ff3986e75529",
+   "title": "Sustainable Urban Planning Conference: Looking to 2041",
+   "start_date": "2027-02-06",
+   "end_date": "2027-02-06",
+   "start_time": "08:00",
+   "end_time": "17:00",
+   "all_day": false,
+   "start": "2027-02-06T08:00:00-05:00",
+   "end": "2027-02-06T17:00:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Saturday, Feb. 6, 2027, 8 a.m. to 5 p.m.",
+   "venue": "USC Room 309 , University Student Center, 800 21st Street NW, Washington, DC 20052, United States",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "USC Room 309 , University Student Center, 800 21st Street NW, Washington, DC 20052, United States",
+   "organizer": "George Washington University",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "Sustainable Urban Planning: Looking to 2041 is a two-day conference hosted by the Sustainable Urban Planning Student Organization at George Washington University, celebrating 15 years of the university’s accredited urban planning program. Bringing together students, faculty, alumni, and planning professionals, the…",
+   "event_url": "https://calendar.gwu.edu/event/sustainable-urban-planning-conference-looking-to-2041",
+   "registration_url": "",
+   "segments": [
+    "schools"
+   ],
+   "segment_names": [
+    "Schools"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "group": "February 2027",
+   "badge": {
+    "month": "Feb",
+    "day": "6",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-ff3986e75529",
+    "ics": "https://calendar.thelocalnational.com/events/ff3986e75529.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sustainable%20Urban%20Planning%20Conference%3A%20Looking%20to%202041&dates=20270206T080000%2F20270206T170000&details=Sustainable%20Urban%20Planning%3A%20Looking%20to%202041%20is%20a%20two-day%20conference%20hosted%20by%20the%20Sustainable%20Urban%20Planning%20Student%20Organization%20at%20George%20Washington%20University%2C%20celebrating%2015%20years%20of%20the%20university%E2%80%99s%20accredited%20urban%20planning%20program.%20Bringing%20together%20students%2C%20faculty%2C%20alumni%2C%20and%20planning%20professionals%2C%20the%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Fsustainable-urban-planning-conference-looking-to-2041%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-ff3986e75529&location=USC%20Room%20309%20%2C%20University%20Student%20Center%2C%20800%2021st%20Street%20NW%2C%20Washington%2C%20DC%2020052%2C%20United%20States&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Sustainable%20Urban%20Planning%20Conference%3A%20Looking%20to%202041&startdt=2027-02-06T08%3A00%3A00-05%3A00&enddt=2027-02-06T17%3A00%3A00-05%3A00&allday=false&body=Sustainable%20Urban%20Planning%3A%20Looking%20to%202041%20is%20a%20two-day%20conference%20hosted%20by%20the%20Sustainable%20Urban%20Planning%20Student%20Organization%20at%20George%20Washington%20University%2C%20celebrating%2015%20years%20of%20the%20university%E2%80%99s%20accredited%20urban%20planning%20program.%20Bringing%20together%20students%2C%20faculty%2C%20alumni%2C%20and%20planning%20professionals%2C%20the%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Fsustainable-urban-planning-conference-looking-to-2041%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-ff3986e75529&location=USC%20Room%20309%20%2C%20University%20Student%20Center%2C%20800%2021st%20Street%20NW%2C%20Washington%2C%20DC%2020052%2C%20United%20States",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Sustainable%20Urban%20Planning%20Conference%3A%20Looking%20to%202041&startdt=2027-02-06T08%3A00%3A00-05%3A00&enddt=2027-02-06T17%3A00%3A00-05%3A00&allday=false&body=Sustainable%20Urban%20Planning%3A%20Looking%20to%202041%20is%20a%20two-day%20conference%20hosted%20by%20the%20Sustainable%20Urban%20Planning%20Student%20Organization%20at%20George%20Washington%20University%2C%20celebrating%2015%20years%20of%20the%20university%E2%80%99s%20accredited%20urban%20planning%20program.%20Bringing%20together%20students%2C%20faculty%2C%20alumni%2C%20and%20planning%20professionals%2C%20the%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Fsustainable-urban-planning-conference-looking-to-2041%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-ff3986e75529&location=USC%20Room%20309%20%2C%20University%20Student%20Center%2C%20800%2021st%20Street%20NW%2C%20Washington%2C%20DC%2020052%2C%20United%20States"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Sustainable Urban Planning Conference: Looking to 2041",
+    "startDate": "2027-02-06T08:00:00-05:00",
+    "endDate": "2027-02-06T17:00:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "USC Room 309 , University Student Center, 800 21st Street NW, Washington, DC 20052, United States",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "George Washington University"
+    },
+    "url": "https://calendar.gwu.edu/event/sustainable-urban-planning-conference-looking-to-2041",
+    "description": "Sustainable Urban Planning: Looking to 2041 is a two-day conference hosted by the Sustainable Urban Planning Student Organization at George Washington University, celebrating 15 years of the university’s accredited urban planning program. Bringing together students, faculty, alumni, and planning professionals, the…"
+   }
+  },
+  {
    "id": "1c4e5d837946",
    "title": "2027 Community College National Legislative Summit",
    "start_date": "2027-02-07",
@@ -3117,16 +3324,16 @@
    "start_date": "2027-03-13",
    "end_date": "2027-03-13",
    "start_time": "10:00",
-   "end_time": "15:00",
+   "end_time": "16:00",
    "all_day": false,
    "start": "2027-03-13T10:00:00-05:00",
-   "end": "2027-03-13T15:00:00-05:00",
+   "end": "2027-03-13T16:00:00-05:00",
    "timezone": "America/New_York",
-   "when": "Saturday, March 13, 2027, 10 a.m. to 3 p.m.",
-   "venue": "UDC Building 38, Room 203 - Windows Lounge",
+   "when": "Saturday, March 13, 2027, 10 a.m. to 4 p.m.",
+   "venue": "UDC Building 56, Heritage Hall",
    "address": "",
    "city": "Washington, DC",
-   "location": "UDC Building 38, Room 203 - Windows Lounge",
+   "location": "UDC Building 56, Heritage Hall",
    "organizer": "University of the District of Columbia",
    "format": "in-person",
    "format_label": "In person",
@@ -3142,7 +3349,7 @@
    ],
    "tln_pick": true,
    "first_seen": "2026-11-29",
-   "last_updated": "2026-11-29",
+   "last_updated": "2026-12-01",
    "group": "March 2027",
    "badge": {
     "month": "Mar",
@@ -3152,20 +3359,20 @@
    "links": {
     "page": "https://thelocalnational.com/conferences/#e-89f8f3f5118c",
     "ics": "https://calendar.thelocalnational.com/events/89f8f3f5118c.ics",
-    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Youth%20Leadership%20Convening&dates=20270313T100000%2F20270313T150000&details=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2038%2C%20Room%20203%20-%20Windows%20Lounge&ctz=America%2FNew_York",
-    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Youth%20Leadership%20Convening&startdt=2027-03-13T10%3A00%3A00-05%3A00&enddt=2027-03-13T15%3A00%3A00-05%3A00&allday=false&body=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2038%2C%20Room%20203%20-%20Windows%20Lounge",
-    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Youth%20Leadership%20Convening&startdt=2027-03-13T10%3A00%3A00-05%3A00&enddt=2027-03-13T15%3A00%3A00-05%3A00&allday=false&body=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2038%2C%20Room%20203%20-%20Windows%20Lounge"
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Youth%20Leadership%20Convening&dates=20270313T100000%2F20270313T160000&details=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2056%2C%20Heritage%20Hall&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Youth%20Leadership%20Convening&startdt=2027-03-13T10%3A00%3A00-05%3A00&enddt=2027-03-13T16%3A00%3A00-05%3A00&allday=false&body=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2056%2C%20Heritage%20Hall",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Youth%20Leadership%20Convening&startdt=2027-03-13T10%3A00%3A00-05%3A00&enddt=2027-03-13T16%3A00%3A00-05%3A00&allday=false&body=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2056%2C%20Heritage%20Hall"
    },
    "schema": {
     "@type": "Event",
     "name": "Youth Leadership Convening",
     "startDate": "2027-03-13T10:00:00-05:00",
-    "endDate": "2027-03-13T15:00:00-05:00",
+    "endDate": "2027-03-13T16:00:00-05:00",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
      "@type": "Place",
-     "name": "UDC Building 38, Room 203 - Windows Lounge",
+     "name": "UDC Building 56, Heritage Hall",
      "address": {
       "@type": "PostalAddress",
       "addressLocality": "Washington",

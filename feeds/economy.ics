@@ -235,6 +235,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2c5e26cb611e@thelocalnational.com
+DTSTAMP:20261201T120000Z
+LAST-MODIFIED:20261201T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261208T113000
+DTEND;TZID=America/New_York:20261208T120000
+SUMMARY:Round Two Opportunity Zone Selections: Assessing Governors’ Choic
+ es
+LOCATION:Washington\, DC
+DESCRIPTION:Governors have picked and the US Treasury Department has approv
+ ed 6\,576 census tracts to be designated as Opportunity Zones for round tw
+ o of what is the largest federal community economic development incentive.
+  These designations will be in effect for 10 years. Join the Urban Institu
+ te and the Hutchins Center on…\n\nWhen: Tuesday\, Dec. 8\, 11:30 a.m. to
+  noon\nWhere: Washington\, DC\nOrganizer: Urban Institute\nEvent page: htt
+ ps://www.urban.org/events/round-two-opportunity-zone-selections-assessing-
+ governors-choices\n\nListed by The Local National's D.C. Conference Calend
+ ar. Confirm details with the organizer before you go.\nhttps://thelocalnat
+ ional.com/conferences/#e-2c5e26cb611e
+URL:https://www.urban.org/events/round-two-opportunity-zone-selections-asse
+ ssing-governors-choices
+CATEGORIES:Economy,Government and democracy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e3ebd10d292a@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -262,22 +288,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bdd32385ba99@thelocalnational.com
-DTSTAMP:20261124T120000Z
-LAST-MODIFIED:20261124T120000Z
-SEQUENCE:0
+DTSTAMP:20261201T120000Z
+LAST-MODIFIED:20261201T120000Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261210T093000
 DTEND;TZID=America/New_York:20261210T113000
 SUMMARY:Unlocking US commercial competitiveness in nuclear energy
-LOCATION:1400 L Street\, NW\, 11th Floor\, Washington DC\, DC
+LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
+ shington\, DC
 DESCRIPTION:The Atlantic Council\, in partnership with ClearPath\, is pleas
  ed to host a conference to address US efforts in commercial diplomacy and 
  how those efforts can ensure that energy is a core pillar of US trade prom
- otion.\n\nWhen: Thursday\, Dec. 10\, 9:30–11:30 a.m.\nWhere: 1400 L Stre
- et\, NW\, 11th Floor\, Washington DC\, DC\nOrganizer: Atlantic Council\nFo
- rmat: In person\nEvent page: https://www.atlanticcouncil.org/event/unlocki
- ng-us-commercial-competitiveness-in-nuclear-energy/\n\nListed by The Local
-  National's D.C. Conference Calendar. Confirm details with the organizer b
- efore you go.\nhttps://thelocalnational.com/conferences/#e-bdd32385ba99
+ otion.\n\nWhen: Thursday\, Dec. 10\, 9:30–11:30 a.m.\nWhere: Atlantic Co
+ uncil Headquarters\, 1400 L Street NW • Floor 11\, Washington\, DC\nOrga
+ nizer: Atlantic Council\nFormat: In person\nEvent page: https://www.atlant
+ iccouncil.org/event/unlocking-us-commercial-competitiveness-in-nuclear-ene
+ rgy/\n\nListed by The Local National's D.C. Conference Calendar. Confirm d
+ etails with the organizer before you go.\nhttps://thelocalnational.com/con
+ ferences/#e-bdd32385ba99
 URL:https://www.atlanticcouncil.org/event/unlocking-us-commercial-competiti
  veness-in-nuclear-energy/
 CATEGORIES:Economy
