@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-01T06:01:17-05:00",
- "updated_label": "Tuesday, Dec. 1, 2026",
- "generated_for": "2026-12-01",
+ "updated": "2026-12-02T06:00:50-05:00",
+ "updated_label": "Wednesday, Dec. 2, 2026",
+ "generated_for": "2026-12-02",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -37,7 +37,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 44,
+   "count": 40,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -172,7 +172,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Health",
    "description": "Health care, public health, hospitals and mental health.",
-   "count": 8,
+   "count": 6,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/health.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/health.ics",
@@ -187,7 +187,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Economy",
    "description": "Jobs, wages, business, budgets, trade and technology.",
-   "count": 18,
+   "count": 15,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/economy.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/economy.ics",
@@ -202,7 +202,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Government and democracy",
    "description": "Elections, democracy, the courts, Congress and city government.",
-   "count": 13,
+   "count": 12,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/governance.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/governance.ics",
@@ -316,7 +316,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "1",
@@ -389,7 +389,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "1",
@@ -459,7 +459,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-27",
    "last_updated": "2026-11-27",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "1",
@@ -532,7 +532,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "1",
@@ -598,7 +598,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "1",
@@ -665,7 +665,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "1",
@@ -1744,6 +1744,77 @@
    }
   },
   {
+   "id": "593ce1a0159b",
+   "title": "Homeland security lessons from Ukraine’s defense of energy infrastructure",
+   "start_date": "2026-12-08",
+   "end_date": "2026-12-08",
+   "start_time": "16:45",
+   "end_time": "17:45",
+   "all_day": false,
+   "start": "2026-12-08T16:45:00-05:00",
+   "end": "2026-12-08T17:45:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Tuesday, Dec. 8, 4:45–5:45 p.m.",
+   "venue": "Atlantic Council Headquarters",
+   "address": "1400 L Street NW • Floor 11, Washington, DC",
+   "city": "Washington, DC",
+   "location": "Atlantic Council Headquarters, 1400 L Street NW • Floor 11, Washington, DC",
+   "organizer": "Atlantic Council",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "Naftogaz Group Acting Chief Executive Officer Sergii Fedorenko discusses how Ukraine has developed its infrastructure defense model and how it can be transferred to partners.",
+   "event_url": "https://www.atlanticcouncil.org/event/homeland-security-lessons-from-ukraines-defense-of-energy-infrastructure/",
+   "registration_url": "",
+   "segments": [
+    "transit"
+   ],
+   "segment_names": [
+    "Transit"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "group": "December 2026",
+   "badge": {
+    "month": "Dec",
+    "day": "8",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-593ce1a0159b",
+    "ics": "https://calendar.thelocalnational.com/events/593ce1a0159b.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Homeland%20security%20lessons%20from%20Ukraine%E2%80%99s%20defense%20of%20energy%20infrastructure&dates=20261208T164500%2F20261208T174500&details=Naftogaz%20Group%20Acting%20Chief%20Executive%20Officer%20Sergii%20Fedorenko%20discusses%20how%20Ukraine%20has%20developed%20its%20infrastructure%20defense%20model%20and%20how%20it%20can%20be%20transferred%20to%20partners.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fhomeland-security-lessons-from-ukraines-defense-of-energy-infrastructure%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-593ce1a0159b&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Homeland%20security%20lessons%20from%20Ukraine%E2%80%99s%20defense%20of%20energy%20infrastructure&startdt=2026-12-08T16%3A45%3A00-05%3A00&enddt=2026-12-08T17%3A45%3A00-05%3A00&allday=false&body=Naftogaz%20Group%20Acting%20Chief%20Executive%20Officer%20Sergii%20Fedorenko%20discusses%20how%20Ukraine%20has%20developed%20its%20infrastructure%20defense%20model%20and%20how%20it%20can%20be%20transferred%20to%20partners.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fhomeland-security-lessons-from-ukraines-defense-of-energy-infrastructure%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-593ce1a0159b&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Homeland%20security%20lessons%20from%20Ukraine%E2%80%99s%20defense%20of%20energy%20infrastructure&startdt=2026-12-08T16%3A45%3A00-05%3A00&enddt=2026-12-08T17%3A45%3A00-05%3A00&allday=false&body=Naftogaz%20Group%20Acting%20Chief%20Executive%20Officer%20Sergii%20Fedorenko%20discusses%20how%20Ukraine%20has%20developed%20its%20infrastructure%20defense%20model%20and%20how%20it%20can%20be%20transferred%20to%20partners.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fhomeland-security-lessons-from-ukraines-defense-of-energy-infrastructure%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-593ce1a0159b&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Homeland security lessons from Ukraine’s defense of energy infrastructure",
+    "startDate": "2026-12-08T16:45:00-05:00",
+    "endDate": "2026-12-08T17:45:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Atlantic Council Headquarters",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US",
+      "streetAddress": "1400 L Street NW • Floor 11"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Atlantic Council"
+    },
+    "url": "https://www.atlanticcouncil.org/event/homeland-security-lessons-from-ukraines-defense-of-energy-infrastructure/",
+    "description": "Naftogaz Group Acting Chief Executive Officer Sergii Fedorenko discusses how Ukraine has developed its infrastructure defense model and how it can be transferred to partners."
+   }
+  },
+  {
    "id": "e3ebd10d292a",
    "title": "2nd Annual Food and Agriculture Policy Week",
    "start_date": "2026-12-08",
@@ -2017,6 +2088,73 @@
     },
     "url": "https://www.urban.org/events/using-climate-scenarios-build-health-resilience-gulf-coast-communities",
     "description": "Communities across the Gulf Coast face growing health risks from hurricanes, extreme heat, flooding, and other climate-related disasters. As local leaders work to strengthen disaster preparedness and resilience, scenario planning can help communities grapple with uncertain futures and develop more equitable and…"
+   }
+  },
+  {
+   "id": "15a76dfd8d4f",
+   "title": "Strengthening collective security and nuclear deterrence in the Pacific",
+   "start_date": "2026-12-09",
+   "end_date": "2026-12-09",
+   "start_time": "14:00",
+   "end_time": "16:15",
+   "all_day": false,
+   "start": "2026-12-09T14:00:00-05:00",
+   "end": "2026-12-09T16:15:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Wednesday, Dec. 9, 2–4:15 p.m.",
+   "venue": "Atlantic Council Headquarters",
+   "address": "1400 L Street NW • Floor 11, Washington, DC",
+   "city": "Washington, DC",
+   "location": "Atlantic Council Headquarters, 1400 L Street NW • Floor 11, Washington, DC",
+   "organizer": "Atlantic Council",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "Experts explore a multilateral security architecture for Pacific allies and partners.",
+   "event_url": "https://www.atlanticcouncil.org/event/strengthening-collective-security-and-nuclear-deterrence-in-the-pacific/",
+   "registration_url": "",
+   "segments": [],
+   "segment_names": [],
+   "tln_pick": false,
+   "first_seen": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "group": "December 2026",
+   "badge": {
+    "month": "Dec",
+    "day": "9",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-15a76dfd8d4f",
+    "ics": "https://calendar.thelocalnational.com/events/15a76dfd8d4f.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Strengthening%20collective%20security%20and%20nuclear%20deterrence%20in%20the%20Pacific&dates=20261209T140000%2F20261209T161500&details=Experts%20explore%20a%20multilateral%20security%20architecture%20for%20Pacific%20allies%20and%20partners.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fstrengthening-collective-security-and-nuclear-deterrence-in-the-pacific%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-15a76dfd8d4f&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Strengthening%20collective%20security%20and%20nuclear%20deterrence%20in%20the%20Pacific&startdt=2026-12-09T14%3A00%3A00-05%3A00&enddt=2026-12-09T16%3A15%3A00-05%3A00&allday=false&body=Experts%20explore%20a%20multilateral%20security%20architecture%20for%20Pacific%20allies%20and%20partners.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fstrengthening-collective-security-and-nuclear-deterrence-in-the-pacific%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-15a76dfd8d4f&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Strengthening%20collective%20security%20and%20nuclear%20deterrence%20in%20the%20Pacific&startdt=2026-12-09T14%3A00%3A00-05%3A00&enddt=2026-12-09T16%3A15%3A00-05%3A00&allday=false&body=Experts%20explore%20a%20multilateral%20security%20architecture%20for%20Pacific%20allies%20and%20partners.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fstrengthening-collective-security-and-nuclear-deterrence-in-the-pacific%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-15a76dfd8d4f&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Strengthening collective security and nuclear deterrence in the Pacific",
+    "startDate": "2026-12-09T14:00:00-05:00",
+    "endDate": "2026-12-09T16:15:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Atlantic Council Headquarters",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US",
+      "streetAddress": "1400 L Street NW • Floor 11"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Atlantic Council"
+    },
+    "url": "https://www.atlanticcouncil.org/event/strengthening-collective-security-and-nuclear-deterrence-in-the-pacific/",
+    "description": "Experts explore a multilateral security architecture for Pacific allies and partners."
    }
   },
   {

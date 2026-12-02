@@ -564,6 +564,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:593ce1a0159b@thelocalnational.com
+DTSTAMP:20261202T120000Z
+LAST-MODIFIED:20261202T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261208T164500
+DTEND;TZID=America/New_York:20261208T174500
+SUMMARY:Homeland security lessons from Ukraine’s defense of energy infras
+ tructure
+LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
+ shington\, DC
+DESCRIPTION:Naftogaz Group Acting Chief Executive Officer Sergii Fedorenko 
+ discusses how Ukraine has developed its infrastructure defense model and h
+ ow it can be transferred to partners.\n\nWhen: Tuesday\, Dec. 8\, 4:45–5
+ :45 p.m.\nWhere: Atlantic Council Headquarters\, 1400 L Street NW • Floo
+ r 11\, Washington\, DC\nOrganizer: Atlantic Council\nFormat: In person\nEv
+ ent page: https://www.atlanticcouncil.org/event/homeland-security-lessons-
+ from-ukraines-defense-of-energy-infrastructure/\n\nListed by The Local Nat
+ ional's D.C. Conference Calendar. Confirm details with the organizer befor
+ e you go.\nhttps://thelocalnational.com/conferences/#e-593ce1a0159b
+URL:https://www.atlanticcouncil.org/event/homeland-security-lessons-from-uk
+ raines-defense-of-energy-infrastructure/
+CATEGORIES:Transit
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e3ebd10d292a@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -656,6 +682,30 @@ DESCRIPTION:Communities across the Gulf Coast face growing health risks fro
 URL:https://www.urban.org/events/using-climate-scenarios-build-health-resil
  ience-gulf-coast-communities
 CATEGORIES:Health
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15a76dfd8d4f@thelocalnational.com
+DTSTAMP:20261202T120000Z
+LAST-MODIFIED:20261202T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261209T140000
+DTEND;TZID=America/New_York:20261209T161500
+SUMMARY:Strengthening collective security and nuclear deterrence in the Pac
+ ific
+LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
+ shington\, DC
+DESCRIPTION:Experts explore a multilateral security architecture for Pacifi
+ c allies and partners.\n\nWhen: Wednesday\, Dec. 9\, 2–4:15 p.m.\nWhere:
+  Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Washingto
+ n\, DC\nOrganizer: Atlantic Council\nFormat: In person\nEvent page: https:
+ //www.atlanticcouncil.org/event/strengthening-collective-security-and-nucl
+ ear-deterrence-in-the-pacific/\n\nListed by The Local National's D.C. Conf
+ erence Calendar. Confirm details with the organizer before you go.\nhttps:
+ //thelocalnational.com/conferences/#e-15a76dfd8d4f
+URL:https://www.atlanticcouncil.org/event/strengthening-collective-security
+ -and-nuclear-deterrence-in-the-pacific/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
