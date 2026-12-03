@@ -384,16 +384,16 @@ DTSTART;TZID=America/New_York:20261207T090000
 DTEND;TZID=America/New_York:20261207T160000
 SUMMARY:2026 Elections Summit
 LOCATION:Washington\, DC
-DESCRIPTION:In a time of rapid change and evolving challenges to our electo
- ral processes\, collective reflection and forward-looking strategy are mor
- e important than ever. BPC’s 2026 Elections Summit will convene a divers
- e group of election practitioners\, policymakers\, and thought leaders to 
- debrief the November election and chart…\n\nWhen: Monday\, Dec. 7\, 9 a.
- m. to 4 p.m.\nWhere: Washington\, DC\nOrganizer: Bipartisan Policy Center\
- nEvent page: https://bipartisanpolicy.org/event/2026-elections-summit/\n\n
- Listed by The Local National's D.C. Conference Calendar. Confirm details w
- ith the organizer before you go.\nhttps://thelocalnational.com/conferences
- /#e-4de7a3febabc
+DESCRIPTION:Check out the Summit Resource Hub for the full program\, speake
+ r bios\, and additional details. In a time of rapid change and evolving ch
+ allenges to our electoral processes\, collective reflection and forward-lo
+ oking strategy are more important than ever. BPC’s 2026 Elections Summit
+  will convene a diverse group of…\n\nWhen: Monday\, Dec. 7\, 9 a.m. to 4
+  p.m.\nWhere: Washington\, DC\nOrganizer: Bipartisan Policy Center\nEvent 
+ page: https://bipartisanpolicy.org/event/2026-elections-summit/\n\nListed 
+ by The Local National's D.C. Conference Calendar. Confirm details with the
+  organizer before you go.\nhttps://thelocalnational.com/conferences/#e-4de
+ 7a3febabc
 URL:https://bipartisanpolicy.org/event/2026-elections-summit/
 CATEGORIES:Government and democracy
 STATUS:CONFIRMED
@@ -469,26 +469,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:9b074209626f@thelocalnational.com
-DTSTAMP:20261125T120000Z
-LAST-MODIFIED:20261125T120000Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261207T150000
-DTEND;TZID=America/New_York:20261207T170000
-SUMMARY:The New Great Game in the Arctic
-LOCATION:American Enterprise Institute
-DESCRIPTION:The AEI calendar feed doesn't say whether this is in person\; s
- ome AEI events are online only\, so check the event page.\n\nWhen: Monday\
- , Dec. 7\, 3–5 p.m.\nWhere: American Enterprise Institute\nOrganizer: Am
- erican Enterprise Institute\nEvent page: https://www.aei.org/events/the-ne
- w-great-game-in-the-arctic/\n\nListed by The Local National's D.C. Confere
- nce Calendar. Confirm details with the organizer before you go.\nhttps://t
- helocalnational.com/conferences/#e-9b074209626f
-URL:https://www.aei.org/events/the-new-great-game-in-the-arctic/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:a49011b8595a@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -511,6 +491,26 @@ DESCRIPTION:Former Secretary of the Navy Kenneth Braithwaite and former Act
  9011b8595a
 URL:https://www.atlanticcouncil.org/event/tomorrows-fleet-revitalizing-us-s
  hipbuilding-and-the-maritime-industrial-base/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b074209626f@thelocalnational.com
+DTSTAMP:20261203T120000Z
+LAST-MODIFIED:20261203T120000Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261207T160000
+DTEND;TZID=America/New_York:20261207T173000
+SUMMARY:The New Great Game in the Arctic
+LOCATION:American Enterprise Institute
+DESCRIPTION:The AEI calendar feed doesn't say whether this is in person\; s
+ ome AEI events are online only\, so check the event page.\n\nWhen: Monday\
+ , Dec. 7\, 4–5:30 p.m.\nWhere: American Enterprise Institute\nOrganizer:
+  American Enterprise Institute\nEvent page: https://www.aei.org/events/the
+ -new-great-game-in-the-arctic/\n\nListed by The Local National's D.C. Conf
+ erence Calendar. Confirm details with the organizer before you go.\nhttps:
+ //thelocalnational.com/conferences/#e-9b074209626f
+URL:https://www.aei.org/events/the-new-great-game-in-the-arctic/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -834,6 +834,32 @@ DESCRIPTION:The Place-Based Professional Learning Community (PLC) aims to c
  onal.com/conferences/#e-66cea4ee8d3c
 URL:https://www.udc.edu/events/
 CATEGORIES:TLN picks,Schools,Economy,Government and democracy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:16c45f3b85bd@thelocalnational.com
+DTSTAMP:20261203T120000Z
+LAST-MODIFIED:20261203T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261215T150000
+DTEND;TZID=America/New_York:20261215T160000
+SUMMARY:Strengthening the Low-Income Housing Tax Credit: Challenges and Sol
+ utions
+LOCATION:Washington\, DC
+DESCRIPTION:For the last 40 years\, the Low-Income Housing Tax Credit (LIHT
+ C) has been the nation’s most important tool for financing the construct
+ ion and preservation of rental homes affordable to low-income households. 
+ Congress has taken steps to strengthen the credit through the One Big Beau
+ tiful Bill Act and the 21st Century…\n\nWhen: Tuesday\, Dec. 15\, 3–4 
+ p.m.\nWhere: Washington\, DC\nOrganizer: Bipartisan Policy Center\nEvent p
+ age: https://bipartisanpolicy.org/event/strengthening-the-low-income-housi
+ ng-tax-credit-challenges-and-solutions/\n\nListed by The Local National's 
+ D.C. Conference Calendar. Confirm details with the organizer before you go
+ .\nhttps://thelocalnational.com/conferences/#e-16c45f3b85bd
+URL:https://bipartisanpolicy.org/event/strengthening-the-low-income-housing
+ -tax-credit-challenges-and-solutions/
+CATEGORIES:Housing,Economy,Government and democracy
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1165,22 +1191,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:89f8f3f5118c@thelocalnational.com
-DTSTAMP:20261201T120000Z
-LAST-MODIFIED:20261201T120000Z
-SEQUENCE:1
+DTSTAMP:20261203T120000Z
+LAST-MODIFIED:20261203T120000Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20270313T100000
-DTEND;TZID=America/New_York:20270313T160000
+DTEND;TZID=America/New_York:20270313T150000
 SUMMARY:Youth Leadership Convening
-LOCATION:UDC Building 56\, Heritage Hall
+LOCATION:UDC Building 38\, Room 203 - Windows Lounge
 DESCRIPTION:The Youth Leadership Convening is an annual convening of youth 
  leaders (14-24) from across the DMV who come together to share research\, 
  creative work\, advocacy\, and resources and to network with each other.\n
- \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 4 p.m.\nWhere: UDC Buildin
- g 56\, Heritage Hall\nOrganizer: University of the District of Columbia\nF
- ormat: In person\nEvent page: https://www.udc.edu/events/\n\nListed by The
-  Local National's D.C. Conference Calendar. Confirm details with the organ
- izer before you go.\nhttps://thelocalnational.com/conferences/#e-89f8f3f51
- 18c
+ \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 3 p.m.\nWhere: UDC Buildin
+ g 38\, Room 203 - Windows Lounge\nOrganizer: University of the District of
+  Columbia\nFormat: In person\nEvent page: https://www.udc.edu/events/\n\nL
+ isted by The Local National's D.C. Conference Calendar. Confirm details wi
+ th the organizer before you go.\nhttps://thelocalnational.com/conferences/
+ #e-89f8f3f5118c
 URL:https://www.udc.edu/events/
 CATEGORIES:TLN picks
 STATUS:CONFIRMED

@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-02T06:00:50-05:00",
- "updated_label": "Wednesday, Dec. 2, 2026",
- "generated_for": "2026-12-02",
+ "updated": "2026-12-03T06:00:51-05:00",
+ "updated_label": "Thursday, Dec. 3, 2026",
+ "generated_for": "2026-12-03",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -37,7 +37,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 40,
+   "count": 37,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -52,7 +52,7 @@
    "kind": "segment",
    "feed_name": "TLN D.C. Conferences: TLN picks",
    "description": "The events we think matter most for The Local National's beat: D.C. stories that show where national issues are headed.",
-   "count": 6,
+   "count": 5,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/tln-picks.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/tln-picks.ics",
@@ -82,7 +82,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Housing",
    "description": "Housing, homelessness, zoning, rent and development.",
-   "count": 1,
+   "count": 2,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/housing.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/housing.ics",
@@ -97,7 +97,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Schools",
    "description": "Schools, education policy, students and teachers.",
-   "count": 6,
+   "count": 4,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/schools.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/schools.ics",
@@ -172,7 +172,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Health",
    "description": "Health care, public health, hospitals and mental health.",
-   "count": 6,
+   "count": 5,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/health.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/health.ics",
@@ -736,7 +736,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "2",
@@ -805,7 +805,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "2",
@@ -872,7 +872,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "2",
@@ -946,7 +946,7 @@
    "tln_pick": true,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "2",
@@ -1215,7 +1215,7 @@
    "format": "unknown",
    "format_label": "",
    "cost": "",
-   "summary": "In a time of rapid change and evolving challenges to our electoral processes, collective reflection and forward-looking strategy are more important than ever. BPC’s 2026 Elections Summit will convene a diverse group of election practitioners, policymakers, and thought leaders to debrief the November election and chart…",
+   "summary": "Check out the Summit Resource Hub for the full program, speaker bios, and additional details. In a time of rapid change and evolving challenges to our electoral processes, collective reflection and forward-looking strategy are more important than ever. BPC’s 2026 Elections Summit will convene a diverse group of…",
    "event_url": "https://bipartisanpolicy.org/event/2026-elections-summit/",
    "registration_url": "",
    "segments": [
@@ -1236,9 +1236,9 @@
    "links": {
     "page": "https://thelocalnational.com/conferences/#e-4de7a3febabc",
     "ics": "https://calendar.thelocalnational.com/events/4de7a3febabc.ics",
-    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=2026%20Elections%20Summit&dates=20261207T090000%2F20261207T160000&details=In%20a%20time%20of%20rapid%20change%20and%20evolving%20challenges%20to%20our%20electoral%20processes%2C%20collective%20reflection%20and%20forward-looking%20strategy%20are%20more%20important%20than%20ever.%20BPC%E2%80%99s%202026%20Elections%20Summit%20will%20convene%20a%20diverse%20group%20of%20election%20practitioners%2C%20policymakers%2C%20and%20thought%20leaders%20to%20debrief%20the%20November%20election%20and%20chart%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fbipartisanpolicy.org%2Fevent%2F2026-elections-summit%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-4de7a3febabc&location=Washington%2C%20DC&ctz=America%2FNew_York",
-    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=2026%20Elections%20Summit&startdt=2026-12-07T09%3A00%3A00-05%3A00&enddt=2026-12-07T16%3A00%3A00-05%3A00&allday=false&body=In%20a%20time%20of%20rapid%20change%20and%20evolving%20challenges%20to%20our%20electoral%20processes%2C%20collective%20reflection%20and%20forward-looking%20strategy%20are%20more%20important%20than%20ever.%20BPC%E2%80%99s%202026%20Elections%20Summit%20will%20convene%20a%20diverse%20group%20of%20election%20practitioners%2C%20policymakers%2C%20and%20thought%20leaders%20to%20debrief%20the%20November%20election%20and%20chart%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fbipartisanpolicy.org%2Fevent%2F2026-elections-summit%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-4de7a3febabc&location=Washington%2C%20DC",
-    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=2026%20Elections%20Summit&startdt=2026-12-07T09%3A00%3A00-05%3A00&enddt=2026-12-07T16%3A00%3A00-05%3A00&allday=false&body=In%20a%20time%20of%20rapid%20change%20and%20evolving%20challenges%20to%20our%20electoral%20processes%2C%20collective%20reflection%20and%20forward-looking%20strategy%20are%20more%20important%20than%20ever.%20BPC%E2%80%99s%202026%20Elections%20Summit%20will%20convene%20a%20diverse%20group%20of%20election%20practitioners%2C%20policymakers%2C%20and%20thought%20leaders%20to%20debrief%20the%20November%20election%20and%20chart%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fbipartisanpolicy.org%2Fevent%2F2026-elections-summit%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-4de7a3febabc&location=Washington%2C%20DC"
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=2026%20Elections%20Summit&dates=20261207T090000%2F20261207T160000&details=Check%20out%20the%20Summit%20Resource%20Hub%20for%20the%20full%20program%2C%20speaker%20bios%2C%20and%20additional%20details.%20In%20a%20time%20of%20rapid%20change%20and%20evolving%20challenges%20to%20our%20electoral%20processes%2C%20collective%20reflection%20and%20forward-looking%20strategy%20are%20more%20important%20than%20ever.%20BPC%E2%80%99s%202026%20Elections%20Summit%20will%20convene%20a%20diverse%20group%20of%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fbipartisanpolicy.org%2Fevent%2F2026-elections-summit%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-4de7a3febabc&location=Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=2026%20Elections%20Summit&startdt=2026-12-07T09%3A00%3A00-05%3A00&enddt=2026-12-07T16%3A00%3A00-05%3A00&allday=false&body=Check%20out%20the%20Summit%20Resource%20Hub%20for%20the%20full%20program%2C%20speaker%20bios%2C%20and%20additional%20details.%20In%20a%20time%20of%20rapid%20change%20and%20evolving%20challenges%20to%20our%20electoral%20processes%2C%20collective%20reflection%20and%20forward-looking%20strategy%20are%20more%20important%20than%20ever.%20BPC%E2%80%99s%202026%20Elections%20Summit%20will%20convene%20a%20diverse%20group%20of%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fbipartisanpolicy.org%2Fevent%2F2026-elections-summit%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-4de7a3febabc&location=Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=2026%20Elections%20Summit&startdt=2026-12-07T09%3A00%3A00-05%3A00&enddt=2026-12-07T16%3A00%3A00-05%3A00&allday=false&body=Check%20out%20the%20Summit%20Resource%20Hub%20for%20the%20full%20program%2C%20speaker%20bios%2C%20and%20additional%20details.%20In%20a%20time%20of%20rapid%20change%20and%20evolving%20challenges%20to%20our%20electoral%20processes%2C%20collective%20reflection%20and%20forward-looking%20strategy%20are%20more%20important%20than%20ever.%20BPC%E2%80%99s%202026%20Elections%20Summit%20will%20convene%20a%20diverse%20group%20of%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fbipartisanpolicy.org%2Fevent%2F2026-elections-summit%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-4de7a3febabc&location=Washington%2C%20DC"
    },
    "schema": {
     "@type": "Event",
@@ -1262,7 +1262,7 @@
      "name": "Bipartisan Policy Center"
     },
     "url": "https://bipartisanpolicy.org/event/2026-elections-summit/",
-    "description": "In a time of rapid change and evolving challenges to our electoral processes, collective reflection and forward-looking strategy are more important than ever. BPC’s 2026 Elections Summit will convene a diverse group of election practitioners, policymakers, and thought leaders to debrief the November election and chart…"
+    "description": "Check out the Summit Resource Hub for the full program, speaker bios, and additional details. In a time of rapid change and evolving challenges to our electoral processes, collective reflection and forward-looking strategy are more important than ever. BPC’s 2026 Elections Summit will convene a diverse group of…"
    }
   },
   {
@@ -1468,72 +1468,6 @@
    }
   },
   {
-   "id": "9b074209626f",
-   "title": "The New Great Game in the Arctic",
-   "start_date": "2026-12-07",
-   "end_date": "2026-12-07",
-   "start_time": "15:00",
-   "end_time": "17:00",
-   "all_day": false,
-   "start": "2026-12-07T15:00:00-05:00",
-   "end": "2026-12-07T17:00:00-05:00",
-   "timezone": "America/New_York",
-   "when": "Monday, Dec. 7, 3–5 p.m.",
-   "venue": "American Enterprise Institute",
-   "address": "",
-   "city": "Washington, DC",
-   "location": "American Enterprise Institute",
-   "organizer": "American Enterprise Institute",
-   "format": "unknown",
-   "format_label": "",
-   "cost": "",
-   "summary": "The AEI calendar feed doesn't say whether this is in person; some AEI events are online only, so check the event page.",
-   "event_url": "https://www.aei.org/events/the-new-great-game-in-the-arctic/",
-   "registration_url": "",
-   "segments": [],
-   "segment_names": [],
-   "tln_pick": false,
-   "first_seen": "2026-11-25",
-   "last_updated": "2026-11-25",
-   "group": "December 2026",
-   "badge": {
-    "month": "Dec",
-    "day": "7",
-    "range": ""
-   },
-   "links": {
-    "page": "https://thelocalnational.com/conferences/#e-9b074209626f",
-    "ics": "https://calendar.thelocalnational.com/events/9b074209626f.ics",
-    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%20New%20Great%20Game%20in%20the%20Arctic&dates=20261207T150000%2F20261207T170000&details=The%20AEI%20calendar%20feed%20doesn%27t%20say%20whether%20this%20is%20in%20person%3B%20some%20AEI%20events%20are%20online%20only%2C%20so%20check%20the%20event%20page.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.aei.org%2Fevents%2Fthe-new-great-game-in-the-arctic%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-9b074209626f&location=American%20Enterprise%20Institute&ctz=America%2FNew_York",
-    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=The%20New%20Great%20Game%20in%20the%20Arctic&startdt=2026-12-07T15%3A00%3A00-05%3A00&enddt=2026-12-07T17%3A00%3A00-05%3A00&allday=false&body=The%20AEI%20calendar%20feed%20doesn%27t%20say%20whether%20this%20is%20in%20person%3B%20some%20AEI%20events%20are%20online%20only%2C%20so%20check%20the%20event%20page.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.aei.org%2Fevents%2Fthe-new-great-game-in-the-arctic%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-9b074209626f&location=American%20Enterprise%20Institute",
-    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=The%20New%20Great%20Game%20in%20the%20Arctic&startdt=2026-12-07T15%3A00%3A00-05%3A00&enddt=2026-12-07T17%3A00%3A00-05%3A00&allday=false&body=The%20AEI%20calendar%20feed%20doesn%27t%20say%20whether%20this%20is%20in%20person%3B%20some%20AEI%20events%20are%20online%20only%2C%20so%20check%20the%20event%20page.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.aei.org%2Fevents%2Fthe-new-great-game-in-the-arctic%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-9b074209626f&location=American%20Enterprise%20Institute"
-   },
-   "schema": {
-    "@type": "Event",
-    "name": "The New Great Game in the Arctic",
-    "startDate": "2026-12-07T15:00:00-05:00",
-    "endDate": "2026-12-07T17:00:00-05:00",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": {
-     "@type": "Place",
-     "name": "American Enterprise Institute",
-     "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Washington",
-      "addressRegion": "DC",
-      "addressCountry": "US"
-     }
-    },
-    "organizer": {
-     "@type": "Organization",
-     "name": "American Enterprise Institute"
-    },
-    "url": "https://www.aei.org/events/the-new-great-game-in-the-arctic/",
-    "description": "The AEI calendar feed doesn't say whether this is in person; some AEI events are online only, so check the event page."
-   }
-  },
-  {
    "id": "a49011b8595a",
    "title": "Tomorrow’s fleet: Revitalizing US shipbuilding and the maritime industrial base",
    "start_date": "2026-12-07",
@@ -1598,6 +1532,72 @@
     },
     "url": "https://www.atlanticcouncil.org/event/tomorrows-fleet-revitalizing-us-shipbuilding-and-the-maritime-industrial-base/",
     "description": "Former Secretary of the Navy Kenneth Braithwaite and former Acting Deputy Secretary of Defense Christine Fox discuss the Revitalizing US Shipbuilding Task Force’s newly released final report."
+   }
+  },
+  {
+   "id": "9b074209626f",
+   "title": "The New Great Game in the Arctic",
+   "start_date": "2026-12-07",
+   "end_date": "2026-12-07",
+   "start_time": "16:00",
+   "end_time": "17:30",
+   "all_day": false,
+   "start": "2026-12-07T16:00:00-05:00",
+   "end": "2026-12-07T17:30:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Monday, Dec. 7, 4–5:30 p.m.",
+   "venue": "American Enterprise Institute",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "American Enterprise Institute",
+   "organizer": "American Enterprise Institute",
+   "format": "unknown",
+   "format_label": "",
+   "cost": "",
+   "summary": "The AEI calendar feed doesn't say whether this is in person; some AEI events are online only, so check the event page.",
+   "event_url": "https://www.aei.org/events/the-new-great-game-in-the-arctic/",
+   "registration_url": "",
+   "segments": [],
+   "segment_names": [],
+   "tln_pick": false,
+   "first_seen": "2026-11-25",
+   "last_updated": "2026-12-03",
+   "group": "December 2026",
+   "badge": {
+    "month": "Dec",
+    "day": "7",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-9b074209626f",
+    "ics": "https://calendar.thelocalnational.com/events/9b074209626f.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%20New%20Great%20Game%20in%20the%20Arctic&dates=20261207T160000%2F20261207T173000&details=The%20AEI%20calendar%20feed%20doesn%27t%20say%20whether%20this%20is%20in%20person%3B%20some%20AEI%20events%20are%20online%20only%2C%20so%20check%20the%20event%20page.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.aei.org%2Fevents%2Fthe-new-great-game-in-the-arctic%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-9b074209626f&location=American%20Enterprise%20Institute&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=The%20New%20Great%20Game%20in%20the%20Arctic&startdt=2026-12-07T16%3A00%3A00-05%3A00&enddt=2026-12-07T17%3A30%3A00-05%3A00&allday=false&body=The%20AEI%20calendar%20feed%20doesn%27t%20say%20whether%20this%20is%20in%20person%3B%20some%20AEI%20events%20are%20online%20only%2C%20so%20check%20the%20event%20page.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.aei.org%2Fevents%2Fthe-new-great-game-in-the-arctic%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-9b074209626f&location=American%20Enterprise%20Institute",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=The%20New%20Great%20Game%20in%20the%20Arctic&startdt=2026-12-07T16%3A00%3A00-05%3A00&enddt=2026-12-07T17%3A30%3A00-05%3A00&allday=false&body=The%20AEI%20calendar%20feed%20doesn%27t%20say%20whether%20this%20is%20in%20person%3B%20some%20AEI%20events%20are%20online%20only%2C%20so%20check%20the%20event%20page.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.aei.org%2Fevents%2Fthe-new-great-game-in-the-arctic%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-9b074209626f&location=American%20Enterprise%20Institute"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "The New Great Game in the Arctic",
+    "startDate": "2026-12-07T16:00:00-05:00",
+    "endDate": "2026-12-07T17:30:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "American Enterprise Institute",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "American Enterprise Institute"
+    },
+    "url": "https://www.aei.org/events/the-new-great-game-in-the-arctic/",
+    "description": "The AEI calendar feed doesn't say whether this is in person; some AEI events are online only, so check the event page."
    }
   },
   {
@@ -2513,6 +2513,80 @@
     },
     "url": "https://www.udc.edu/events/",
     "description": "The Place-Based Professional Learning Community (PLC) aims to create a cross-sector coalition of leaders working towards improving long-term outcomes for children and their families. Through school and neighborhood collaboration, participants will be equipped with tools and resources to deeply partner with their…"
+   }
+  },
+  {
+   "id": "16c45f3b85bd",
+   "title": "Strengthening the Low-Income Housing Tax Credit: Challenges and Solutions",
+   "start_date": "2026-12-15",
+   "end_date": "2026-12-15",
+   "start_time": "15:00",
+   "end_time": "16:00",
+   "all_day": false,
+   "start": "2026-12-15T15:00:00-05:00",
+   "end": "2026-12-15T16:00:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Tuesday, Dec. 15, 3–4 p.m.",
+   "venue": "",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "Washington, DC",
+   "organizer": "Bipartisan Policy Center",
+   "format": "unknown",
+   "format_label": "",
+   "cost": "",
+   "summary": "For the last 40 years, the Low-Income Housing Tax Credit (LIHTC) has been the nation’s most important tool for financing the construction and preservation of rental homes affordable to low-income households. Congress has taken steps to strengthen the credit through the One Big Beautiful Bill Act and the 21st Century…",
+   "event_url": "https://bipartisanpolicy.org/event/strengthening-the-low-income-housing-tax-credit-challenges-and-solutions/",
+   "registration_url": "",
+   "segments": [
+    "housing",
+    "economy",
+    "governance"
+   ],
+   "segment_names": [
+    "Housing",
+    "Economy",
+    "Government and democracy"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "group": "December 2026",
+   "badge": {
+    "month": "Dec",
+    "day": "15",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-16c45f3b85bd",
+    "ics": "https://calendar.thelocalnational.com/events/16c45f3b85bd.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Strengthening%20the%20Low-Income%20Housing%20Tax%20Credit%3A%20Challenges%20and%20Solutions&dates=20261215T150000%2F20261215T160000&details=For%20the%20last%2040%20years%2C%20the%20Low-Income%20Housing%20Tax%20Credit%20%28LIHTC%29%20has%20been%20the%20nation%E2%80%99s%20most%20important%20tool%20for%20financing%20the%20construction%20and%20preservation%20of%20rental%20homes%20affordable%20to%20low-income%20households.%20Congress%20has%20taken%20steps%20to%20strengthen%20the%20credit%20through%20the%20One%20Big%20Beautiful%20Bill%20Act%20and%20the%2021st%20Century%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fbipartisanpolicy.org%2Fevent%2Fstrengthening-the-low-income-housing-tax-credit-challenges-and-solutions%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-16c45f3b85bd&location=Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Strengthening%20the%20Low-Income%20Housing%20Tax%20Credit%3A%20Challenges%20and%20Solutions&startdt=2026-12-15T15%3A00%3A00-05%3A00&enddt=2026-12-15T16%3A00%3A00-05%3A00&allday=false&body=For%20the%20last%2040%20years%2C%20the%20Low-Income%20Housing%20Tax%20Credit%20%28LIHTC%29%20has%20been%20the%20nation%E2%80%99s%20most%20important%20tool%20for%20financing%20the%20construction%20and%20preservation%20of%20rental%20homes%20affordable%20to%20low-income%20households.%20Congress%20has%20taken%20steps%20to%20strengthen%20the%20credit%20through%20the%20One%20Big%20Beautiful%20Bill%20Act%20and%20the%2021st%20Century%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fbipartisanpolicy.org%2Fevent%2Fstrengthening-the-low-income-housing-tax-credit-challenges-and-solutions%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-16c45f3b85bd&location=Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Strengthening%20the%20Low-Income%20Housing%20Tax%20Credit%3A%20Challenges%20and%20Solutions&startdt=2026-12-15T15%3A00%3A00-05%3A00&enddt=2026-12-15T16%3A00%3A00-05%3A00&allday=false&body=For%20the%20last%2040%20years%2C%20the%20Low-Income%20Housing%20Tax%20Credit%20%28LIHTC%29%20has%20been%20the%20nation%E2%80%99s%20most%20important%20tool%20for%20financing%20the%20construction%20and%20preservation%20of%20rental%20homes%20affordable%20to%20low-income%20households.%20Congress%20has%20taken%20steps%20to%20strengthen%20the%20credit%20through%20the%20One%20Big%20Beautiful%20Bill%20Act%20and%20the%2021st%20Century%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fbipartisanpolicy.org%2Fevent%2Fstrengthening-the-low-income-housing-tax-credit-challenges-and-solutions%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-16c45f3b85bd&location=Washington%2C%20DC"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Strengthening the Low-Income Housing Tax Credit: Challenges and Solutions",
+    "startDate": "2026-12-15T15:00:00-05:00",
+    "endDate": "2026-12-15T16:00:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Washington, DC",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Bipartisan Policy Center"
+    },
+    "url": "https://bipartisanpolicy.org/event/strengthening-the-low-income-housing-tax-credit-challenges-and-solutions/",
+    "description": "For the last 40 years, the Low-Income Housing Tax Credit (LIHTC) has been the nation’s most important tool for financing the construction and preservation of rental homes affordable to low-income households. Congress has taken steps to strengthen the credit through the One Big Beautiful Bill Act and the 21st Century…"
    }
   },
   {
@@ -3462,16 +3536,16 @@
    "start_date": "2027-03-13",
    "end_date": "2027-03-13",
    "start_time": "10:00",
-   "end_time": "16:00",
+   "end_time": "15:00",
    "all_day": false,
    "start": "2027-03-13T10:00:00-05:00",
-   "end": "2027-03-13T16:00:00-05:00",
+   "end": "2027-03-13T15:00:00-05:00",
    "timezone": "America/New_York",
-   "when": "Saturday, March 13, 2027, 10 a.m. to 4 p.m.",
-   "venue": "UDC Building 56, Heritage Hall",
+   "when": "Saturday, March 13, 2027, 10 a.m. to 3 p.m.",
+   "venue": "UDC Building 38, Room 203 - Windows Lounge",
    "address": "",
    "city": "Washington, DC",
-   "location": "UDC Building 56, Heritage Hall",
+   "location": "UDC Building 38, Room 203 - Windows Lounge",
    "organizer": "University of the District of Columbia",
    "format": "in-person",
    "format_label": "In person",
@@ -3487,7 +3561,7 @@
    ],
    "tln_pick": true,
    "first_seen": "2026-11-29",
-   "last_updated": "2026-12-01",
+   "last_updated": "2026-12-03",
    "group": "March 2027",
    "badge": {
     "month": "Mar",
@@ -3497,20 +3571,20 @@
    "links": {
     "page": "https://thelocalnational.com/conferences/#e-89f8f3f5118c",
     "ics": "https://calendar.thelocalnational.com/events/89f8f3f5118c.ics",
-    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Youth%20Leadership%20Convening&dates=20270313T100000%2F20270313T160000&details=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2056%2C%20Heritage%20Hall&ctz=America%2FNew_York",
-    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Youth%20Leadership%20Convening&startdt=2027-03-13T10%3A00%3A00-05%3A00&enddt=2027-03-13T16%3A00%3A00-05%3A00&allday=false&body=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2056%2C%20Heritage%20Hall",
-    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Youth%20Leadership%20Convening&startdt=2027-03-13T10%3A00%3A00-05%3A00&enddt=2027-03-13T16%3A00%3A00-05%3A00&allday=false&body=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2056%2C%20Heritage%20Hall"
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Youth%20Leadership%20Convening&dates=20270313T100000%2F20270313T150000&details=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2038%2C%20Room%20203%20-%20Windows%20Lounge&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Youth%20Leadership%20Convening&startdt=2027-03-13T10%3A00%3A00-05%3A00&enddt=2027-03-13T15%3A00%3A00-05%3A00&allday=false&body=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2038%2C%20Room%20203%20-%20Windows%20Lounge",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Youth%20Leadership%20Convening&startdt=2027-03-13T10%3A00%3A00-05%3A00&enddt=2027-03-13T15%3A00%3A00-05%3A00&allday=false&body=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2038%2C%20Room%20203%20-%20Windows%20Lounge"
    },
    "schema": {
     "@type": "Event",
     "name": "Youth Leadership Convening",
     "startDate": "2027-03-13T10:00:00-05:00",
-    "endDate": "2027-03-13T16:00:00-05:00",
+    "endDate": "2027-03-13T15:00:00-05:00",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
      "@type": "Place",
-     "name": "UDC Building 56, Heritage Hall",
+     "name": "UDC Building 38, Room 203 - Windows Lounge",
      "address": {
       "@type": "PostalAddress",
       "addressLocality": "Washington",

@@ -2,7 +2,7 @@
  "name": "Baltimore Conference Calendar",
  "publisher": "The Local National",
  "page_url": "https://thelocalnational.com/conferences/?region=baltimore",
- "updated": "2026-12-02T06:00:50-05:00",
+ "updated": "2026-12-03T06:00:51-05:00",
  "calendars": [
   {
    "slug": "all",
@@ -130,7 +130,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Transit",
    "description": "Metro, buses, streets, transportation and infrastructure.",
-   "count": 1,
+   "count": 2,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-transit.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-transit.ics",
@@ -160,7 +160,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Economy",
    "description": "Jobs, wages, business, budgets, trade and technology.",
-   "count": 2,
+   "count": 3,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-economy.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-economy.ics",
@@ -175,7 +175,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Government and democracy",
    "description": "Elections, democracy, the courts, Congress and city government.",
-   "count": 1,
+   "count": 0,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-governance.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-governance.ics",

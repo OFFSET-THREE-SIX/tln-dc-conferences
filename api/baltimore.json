@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/?region=baltimore",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-02T06:00:50-05:00",
- "updated_label": "Wednesday, Dec. 2, 2026",
- "generated_for": "2026-12-02",
+ "updated": "2026-12-03T06:00:51-05:00",
+ "updated_label": "Thursday, Dec. 3, 2026",
+ "generated_for": "2026-12-03",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -157,7 +157,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Transit",
    "description": "Metro, buses, streets, transportation and infrastructure.",
-   "count": 1,
+   "count": 2,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-transit.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-transit.ics",
@@ -187,7 +187,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Economy",
    "description": "Jobs, wages, business, budgets, trade and technology.",
-   "count": 2,
+   "count": 3,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-economy.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-economy.ics",
@@ -202,7 +202,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Government and democracy",
    "description": "Elections, democracy, the courts, Congress and city government.",
-   "count": 1,
+   "count": 0,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-governance.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-governance.ics",
@@ -245,7 +245,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-25",
    "last_updated": "2026-11-25",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "2",
@@ -720,6 +720,78 @@
     },
     "url": "https://www.bccenter.org/events/2027/mid-atlantic-nursery-trade-show",
     "description": "The Mid-Atlantic Nursery Trade Show (MANTS) is one of the horticulture industry’s largest and most B2B trade shows. Thousands of industry professionals gather at MANTS in January to connect, source plants and products, discover what’s new, and build business relationships. All education happens peer-to-peer on the…"
+   }
+  },
+  {
+   "id": "3ec6959aedc4",
+   "title": "Securing America’s Financial Infrastructure in the Age of AI",
+   "start_date": "2027-01-19",
+   "end_date": "2027-01-19",
+   "start_time": "17:00",
+   "end_time": "20:00",
+   "all_day": false,
+   "start": "2027-01-19T17:00:00-05:00",
+   "end": "2027-01-19T20:00:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Tuesday, Jan. 19, 2027, 5–8 p.m.",
+   "venue": "Johns Hopkins Carey Business School, 100 International Drive, Baltimore, MD, United States",
+   "address": "",
+   "city": "Baltimore, MD",
+   "location": "Johns Hopkins Carey Business School, 100 International Drive, Baltimore, MD, United States",
+   "organizer": "Greater Baltimore Committee",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "AI tools like ARTEX can automate the work of finding and exploiting security weaknesses. Attackers have already used it in a campaign against South Korean banks. Zero-day attacks pose a different challenge: They exploit flaws before a fix is available. For this special fireside conversation, we host a pair of public…",
+   "event_url": "https://gbc.org/event/securing-americas-financial-infrastructure-in-the-age-of-ai/",
+   "registration_url": "",
+   "segments": [
+    "transit",
+    "economy"
+   ],
+   "segment_names": [
+    "Transit",
+    "Economy"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "group": "January 2027",
+   "badge": {
+    "month": "Jan",
+    "day": "19",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/?region=baltimore#e-3ec6959aedc4",
+    "ics": "https://calendar.thelocalnational.com/events/3ec6959aedc4.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Securing%20America%E2%80%99s%20Financial%20Infrastructure%20in%20the%20Age%20of%20AI&dates=20270119T170000%2F20270119T200000&details=AI%20tools%20like%20ARTEX%20can%20automate%20the%20work%20of%20finding%20and%20exploiting%20security%20weaknesses.%20Attackers%20have%20already%20used%20it%20in%20a%20campaign%20against%20South%20Korean%20banks.%20Zero-day%20attacks%20pose%20a%20different%20challenge%3A%20They%20exploit%20flaws%20before%20a%20fix%20is%20available.%20For%20this%20special%20fireside%20conversation%2C%20we%20host%20a%20pair%20of%20public%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fgbc.org%2Fevent%2Fsecuring-americas-financial-infrastructure-in-the-age-of-ai%2F%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-3ec6959aedc4&location=Johns%20Hopkins%20Carey%20Business%20School%2C%20100%20International%20Drive%2C%20Baltimore%2C%20MD%2C%20United%20States&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Securing%20America%E2%80%99s%20Financial%20Infrastructure%20in%20the%20Age%20of%20AI&startdt=2027-01-19T17%3A00%3A00-05%3A00&enddt=2027-01-19T20%3A00%3A00-05%3A00&allday=false&body=AI%20tools%20like%20ARTEX%20can%20automate%20the%20work%20of%20finding%20and%20exploiting%20security%20weaknesses.%20Attackers%20have%20already%20used%20it%20in%20a%20campaign%20against%20South%20Korean%20banks.%20Zero-day%20attacks%20pose%20a%20different%20challenge%3A%20They%20exploit%20flaws%20before%20a%20fix%20is%20available.%20For%20this%20special%20fireside%20conversation%2C%20we%20host%20a%20pair%20of%20public%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fgbc.org%2Fevent%2Fsecuring-americas-financial-infrastructure-in-the-age-of-ai%2F%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-3ec6959aedc4&location=Johns%20Hopkins%20Carey%20Business%20School%2C%20100%20International%20Drive%2C%20Baltimore%2C%20MD%2C%20United%20States",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Securing%20America%E2%80%99s%20Financial%20Infrastructure%20in%20the%20Age%20of%20AI&startdt=2027-01-19T17%3A00%3A00-05%3A00&enddt=2027-01-19T20%3A00%3A00-05%3A00&allday=false&body=AI%20tools%20like%20ARTEX%20can%20automate%20the%20work%20of%20finding%20and%20exploiting%20security%20weaknesses.%20Attackers%20have%20already%20used%20it%20in%20a%20campaign%20against%20South%20Korean%20banks.%20Zero-day%20attacks%20pose%20a%20different%20challenge%3A%20They%20exploit%20flaws%20before%20a%20fix%20is%20available.%20For%20this%20special%20fireside%20conversation%2C%20we%20host%20a%20pair%20of%20public%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fgbc.org%2Fevent%2Fsecuring-americas-financial-infrastructure-in-the-age-of-ai%2F%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-3ec6959aedc4&location=Johns%20Hopkins%20Carey%20Business%20School%2C%20100%20International%20Drive%2C%20Baltimore%2C%20MD%2C%20United%20States"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Securing America’s Financial Infrastructure in the Age of AI",
+    "startDate": "2027-01-19T17:00:00-05:00",
+    "endDate": "2027-01-19T20:00:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Johns Hopkins Carey Business School, 100 International Drive, Baltimore, MD, United States",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Baltimore",
+      "addressRegion": "MD",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Greater Baltimore Committee"
+    },
+    "url": "https://gbc.org/event/securing-americas-financial-infrastructure-in-the-age-of-ai/",
+    "description": "AI tools like ARTEX can automate the work of finding and exploiting security weaknesses. Attackers have already used it in a campaign against South Korean banks. Zero-day attacks pose a different challenge: They exploit flaws before a fix is available. For this special fireside conversation, we host a pair of public…"
    }
   },
   {

@@ -115,16 +115,16 @@ DTSTART;TZID=America/New_York:20261207T090000
 DTEND;TZID=America/New_York:20261207T160000
 SUMMARY:2026 Elections Summit
 LOCATION:Washington\, DC
-DESCRIPTION:In a time of rapid change and evolving challenges to our electo
- ral processes\, collective reflection and forward-looking strategy are mor
- e important than ever. BPC’s 2026 Elections Summit will convene a divers
- e group of election practitioners\, policymakers\, and thought leaders to 
- debrief the November election and chart…\n\nWhen: Monday\, Dec. 7\, 9 a.
- m. to 4 p.m.\nWhere: Washington\, DC\nOrganizer: Bipartisan Policy Center\
- nEvent page: https://bipartisanpolicy.org/event/2026-elections-summit/\n\n
- Listed by The Local National's D.C. Conference Calendar. Confirm details w
- ith the organizer before you go.\nhttps://thelocalnational.com/conferences
- /#e-4de7a3febabc
+DESCRIPTION:Check out the Summit Resource Hub for the full program\, speake
+ r bios\, and additional details. In a time of rapid change and evolving ch
+ allenges to our electoral processes\, collective reflection and forward-lo
+ oking strategy are more important than ever. BPC’s 2026 Elections Summit
+  will convene a diverse group of…\n\nWhen: Monday\, Dec. 7\, 9 a.m. to 4
+  p.m.\nWhere: Washington\, DC\nOrganizer: Bipartisan Policy Center\nEvent 
+ page: https://bipartisanpolicy.org/event/2026-elections-summit/\n\nListed 
+ by The Local National's D.C. Conference Calendar. Confirm details with the
+  organizer before you go.\nhttps://thelocalnational.com/conferences/#e-4de
+ 7a3febabc
 URL:https://bipartisanpolicy.org/event/2026-elections-summit/
 CATEGORIES:Government and democracy
 STATUS:CONFIRMED
@@ -229,6 +229,32 @@ DESCRIPTION:The Place-Based Professional Learning Community (PLC) aims to c
  onal.com/conferences/#e-66cea4ee8d3c
 URL:https://www.udc.edu/events/
 CATEGORIES:TLN picks,Schools,Economy,Government and democracy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:16c45f3b85bd@thelocalnational.com
+DTSTAMP:20261203T120000Z
+LAST-MODIFIED:20261203T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261215T150000
+DTEND;TZID=America/New_York:20261215T160000
+SUMMARY:Strengthening the Low-Income Housing Tax Credit: Challenges and Sol
+ utions
+LOCATION:Washington\, DC
+DESCRIPTION:For the last 40 years\, the Low-Income Housing Tax Credit (LIHT
+ C) has been the nation’s most important tool for financing the construct
+ ion and preservation of rental homes affordable to low-income households. 
+ Congress has taken steps to strengthen the credit through the One Big Beau
+ tiful Bill Act and the 21st Century…\n\nWhen: Tuesday\, Dec. 15\, 3–4 
+ p.m.\nWhere: Washington\, DC\nOrganizer: Bipartisan Policy Center\nEvent p
+ age: https://bipartisanpolicy.org/event/strengthening-the-low-income-housi
+ ng-tax-credit-challenges-and-solutions/\n\nListed by The Local National's 
+ D.C. Conference Calendar. Confirm details with the organizer before you go
+ .\nhttps://thelocalnational.com/conferences/#e-16c45f3b85bd
+URL:https://bipartisanpolicy.org/event/strengthening-the-low-income-housing
+ -tax-credit-challenges-and-solutions/
+CATEGORIES:Housing,Economy,Government and democracy
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

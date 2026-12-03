@@ -2,7 +2,7 @@
  "name": "D.C. Conference Calendar",
  "publisher": "The Local National",
  "page_url": "https://thelocalnational.com/conferences/",
- "updated": "2026-12-02T06:00:50-05:00",
+ "updated": "2026-12-03T06:00:51-05:00",
  "calendars": [
   {
    "slug": "all",
@@ -10,7 +10,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 40,
+   "count": 37,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -25,7 +25,7 @@
    "kind": "segment",
    "feed_name": "TLN D.C. Conferences: TLN picks",
    "description": "The events we think matter most for The Local National's beat: D.C. stories that show where national issues are headed.",
-   "count": 6,
+   "count": 5,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/tln-picks.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/tln-picks.ics",
@@ -55,7 +55,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Housing",
    "description": "Housing, homelessness, zoning, rent and development.",
-   "count": 1,
+   "count": 2,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/housing.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/housing.ics",
@@ -70,7 +70,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Schools",
    "description": "Schools, education policy, students and teachers.",
-   "count": 6,
+   "count": 4,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/schools.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/schools.ics",
@@ -145,7 +145,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Health",
    "description": "Health care, public health, hospitals and mental health.",
-   "count": 6,
+   "count": 5,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/health.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/health.ics",

@@ -22,20 +22,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9b074209626f@thelocalnational.com
-DTSTAMP:20261125T120000Z
-LAST-MODIFIED:20261125T120000Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261207T150000
-DTEND;TZID=America/New_York:20261207T170000
+DTSTAMP:20261203T120000Z
+LAST-MODIFIED:20261203T120000Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261207T160000
+DTEND;TZID=America/New_York:20261207T173000
 SUMMARY:The New Great Game in the Arctic
 LOCATION:American Enterprise Institute
 DESCRIPTION:The AEI calendar feed doesn't say whether this is in person\; s
  ome AEI events are online only\, so check the event page.\n\nWhen: Monday\
- , Dec. 7\, 3–5 p.m.\nWhere: American Enterprise Institute\nOrganizer: Am
- erican Enterprise Institute\nEvent page: https://www.aei.org/events/the-ne
- w-great-game-in-the-arctic/\n\nListed by The Local National's D.C. Confere
- nce Calendar. Confirm details with the organizer before you go.\nhttps://t
- helocalnational.com/conferences/#e-9b074209626f
+ , Dec. 7\, 4–5:30 p.m.\nWhere: American Enterprise Institute\nOrganizer:
+  American Enterprise Institute\nEvent page: https://www.aei.org/events/the
+ -new-great-game-in-the-arctic/\n\nListed by The Local National's D.C. Conf
+ erence Calendar. Confirm details with the organizer before you go.\nhttps:
+ //thelocalnational.com/conferences/#e-9b074209626f
 URL:https://www.aei.org/events/the-new-great-game-in-the-arctic/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

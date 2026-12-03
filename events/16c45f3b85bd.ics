@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Local National//DC Conference Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:16c45f3b85bd@thelocalnational.com
+DTSTAMP:20261203T120000Z
+LAST-MODIFIED:20261203T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261215T150000
+DTEND;TZID=America/New_York:20261215T160000
+SUMMARY:Strengthening the Low-Income Housing Tax Credit: Challenges and Sol
+ utions
+LOCATION:Washington\, DC
+DESCRIPTION:For the last 40 years\, the Low-Income Housing Tax Credit (LIHT
+ C) has been the nation’s most important tool for financing the construct
+ ion and preservation of rental homes affordable to low-income households. 
+ Congress has taken steps to strengthen the credit through the One Big Beau
+ tiful Bill Act and the 21st Century…\n\nWhen: Tuesday\, Dec. 15\, 3–4 
+ p.m.\nWhere: Washington\, DC\nOrganizer: Bipartisan Policy Center\nEvent p
+ age: https://bipartisanpolicy.org/event/strengthening-the-low-income-housi
+ ng-tax-credit-challenges-and-solutions/\n\nListed by The Local National's 
+ D.C. Conference Calendar. Confirm details with the organizer before you go
+ .\nhttps://thelocalnational.com/conferences/#e-16c45f3b85bd
+URL:https://bipartisanpolicy.org/event/strengthening-the-low-income-housing
+ -tax-credit-challenges-and-solutions/
+CATEGORIES:Housing,Economy,Government and democracy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
