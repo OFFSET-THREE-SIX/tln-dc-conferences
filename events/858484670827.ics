@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Local National//DC Conference Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:858484670827@thelocalnational.com
+DTSTAMP:20261204T120000Z
+LAST-MODIFIED:20261204T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:The 19th Greater New York Metropolitan Area Econometrics Colloquium
+LOCATION:111 Massachusetts Ave NW\, room 2424 (GU Capitol Campus)\, Georget
+ own University\, Washington\, DC
+DESCRIPTION:The 19th Greater New York Metropolitan Area Econometrics Colloq
+ uium (GNYEC) takes place at Georgetown University on Saturday\, December 5
+ \, 2026. The final program is available here . Conference organizers: Ivan
+ a Komunjer\, Louise Laage\, Alexandre Poirier\, Francis Vella\n\nWhen: Sat
+ urday\, Dec. 5\nWhere: 111 Massachusetts Ave NW\, room 2424 (GU Capitol Ca
+ mpus)\, Georgetown University\, Washington\, DC\nOrganizer: Georgetown Uni
+ versity: Economics\nFormat: In person\nEvent page: https://events.georgeto
+ wn.edu/econ/event/45722-the-19th-greater-new-york-metropolitan-area\n\nLis
+ ted by The Local National's D.C. Conference Calendar. Confirm details with
+  the organizer before you go.\nhttps://thelocalnational.com/conferences/#e
+ -858484670827
+URL:https://events.georgetown.edu/econ/event/45722-the-19th-greater-new-yor
+ k-metropolitan-area
+CATEGORIES:Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

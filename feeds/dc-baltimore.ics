@@ -424,6 +424,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:877d6f26fcdb@thelocalnational.com
+DTSTAMP:20261204T120000Z
+LAST-MODIFIED:20261204T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261206
+SUMMARY:International Conference on ADHD
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:The International Conference on ADHD is the largest and longest
+ -running multidisciplinary ADHD gathering in North America. What started i
+ n 1988 as a local conference has grown into an international conference cr
+ eated by and for the ADHD community\, bringing together every voice: paren
+ ts and caregivers\, clinicians…\n\nWhen: Dec. 4–5\nWhere: Baltimore Co
+ nvention Center\, One West Pratt Street\, Baltimore\, MD 21201\nOrganizer:
+  Listed by the Baltimore Convention Center\nFormat: In person\nEvent page:
+  https://www.bccenter.org/events/2026/international-conference-on-adhd\n\n
+ Listed by The Local National's D.C. + Baltimore Conference Calendar. Confi
+ rm details with the organizer before you go.\nhttps://thelocalnational.com
+ /conferences/?region=baltimore#e-877d6f26fcdb
+URL:https://www.bccenter.org/events/2026/international-conference-on-adhd
+CATEGORIES:Major conferences,Health
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:757248e5437d@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -446,6 +472,33 @@ DESCRIPTION:The GW China Conference brings together scholars and policy exp
  ar. Confirm details with the organizer before you go.\nhttps://thelocalnat
  ional.com/conferences/#e-757248e5437d
 URL:https://calendar.gwu.edu/event/18th-gw-china-conference
+CATEGORIES:Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:858484670827@thelocalnational.com
+DTSTAMP:20261204T120000Z
+LAST-MODIFIED:20261204T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:The 19th Greater New York Metropolitan Area Econometrics Colloquium
+LOCATION:111 Massachusetts Ave NW\, room 2424 (GU Capitol Campus)\, Georget
+ own University\, Washington\, DC
+DESCRIPTION:The 19th Greater New York Metropolitan Area Econometrics Colloq
+ uium (GNYEC) takes place at Georgetown University on Saturday\, December 5
+ \, 2026. The final program is available here . Conference organizers: Ivan
+ a Komunjer\, Louise Laage\, Alexandre Poirier\, Francis Vella\n\nWhen: Sat
+ urday\, Dec. 5\nWhere: 111 Massachusetts Ave NW\, room 2424 (GU Capitol Ca
+ mpus)\, Georgetown University\, Washington\, DC\nOrganizer: Georgetown Uni
+ versity: Economics\nFormat: In person\nEvent page: https://events.georgeto
+ wn.edu/econ/event/45722-the-19th-greater-new-york-metropolitan-area\n\nLis
+ ted by The Local National's D.C. + Baltimore Conference Calendar. Confirm 
+ details with the organizer before you go.\nhttps://thelocalnational.com/co
+ nferences/#e-858484670827
+URL:https://events.georgetown.edu/econ/event/45722-the-19th-greater-new-yor
+ k-metropolitan-area
 CATEGORIES:Economy
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -744,6 +797,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:43a22c35391a@thelocalnational.com
+DTSTAMP:20261204T120000Z
+LAST-MODIFIED:20261204T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261209T093000
+DTEND;TZID=America/New_York:20261209T160000
+SUMMARY:12th National Gun Violence Prevention Summit
+LOCATION:Washington\, DC
+DESCRIPTION:When: Wednesday\, Dec. 9\, 9:30 a.m. to 4 p.m.\nWhere: Washingt
+ on\, DC\nOrganizer: Center for American Progress\nEvent page: https://www.
+ americanprogress.org/events/12th-national-gun-violence-prevention-summit/\
+ n\nListed by The Local National's D.C. + Baltimore Conference Calendar. Co
+ nfirm details with the organizer before you go.\nhttps://thelocalnational.
+ com/conferences/#e-43a22c35391a
+URL:https://www.americanprogress.org/events/12th-national-gun-violence-prev
+ ention-summit/
+CATEGORIES:Public safety
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:1d9591cd5245@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -867,6 +941,31 @@ DESCRIPTION:The Atlantic Council\, in partnership with ClearPath\, is pleas
 URL:https://www.atlanticcouncil.org/event/unlocking-us-commercial-competiti
  veness-in-nuclear-energy/
 CATEGORIES:Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3c5e1d9bd285@thelocalnational.com
+DTSTAMP:20261204T120000Z
+LAST-MODIFIED:20261204T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261210T140000
+DTEND;TZID=America/New_York:20261210T153000
+SUMMARY:War without footprints: Building resilience against proxy warfare
+LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
+ shington\, DC
+DESCRIPTION:Experts discuss how proxy warfare by revisionist states such as
+  Russia and Iran impacts the resilience of the United States and its allie
+ s and partners\, and what can be expected as state-proxy relationships evo
+ lve.\n\nWhen: Thursday\, Dec. 10\, 2–3:30 p.m.\nWhere: Atlantic Council 
+ Headquarters\, 1400 L Street NW • Floor 11\, Washington\, DC\nOrganizer:
+  Atlantic Council\nFormat: In person\nEvent page: https://www.atlanticcoun
+ cil.org/event/war-without-footprints-building-resilience-against-proxy-war
+ fare/\n\nListed by The Local National's D.C. + Baltimore Conference Calend
+ ar. Confirm details with the organizer before you go.\nhttps://thelocalnat
+ ional.com/conferences/#e-3c5e1d9bd285
+URL:https://www.atlanticcouncil.org/event/war-without-footprints-building-r
+ esilience-against-proxy-warfare/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1041,12 +1140,12 @@ DESCRIPTION:The head of Air Combat Command joins the Atlantic Council to di
  scuss Air Force strategic priorities.\n\nWhen: Thursday\, Dec. 17\, 2–3 
  p.m.\nWhere: Atlantic Council Headquarters\, 1400 L Street NW • Floor 11
  \, Washington\, DC\nOrganizer: Atlantic Council\nFormat: In person\nEvent 
- page: https://www.atlanticcouncil.org/event/general-adrian-spain-on-regain
- ing-air-superiority-in-a-contested-era/\n\nListed by The Local National's 
- D.C. + Baltimore Conference Calendar. Confirm details with the organizer b
- efore you go.\nhttps://thelocalnational.com/conferences/#e-7f2321bf5bb0
-URL:https://www.atlanticcouncil.org/event/general-adrian-spain-on-regaining
- -air-superiority-in-a-contested-era/
+ page: https://www.atlanticcouncil.org/event/general-adrian-spain-on-air-su
+ periority-in-a-contested-era/\n\nListed by The Local National's D.C. + Bal
+ timore Conference Calendar. Confirm details with the organizer before you 
+ go.\nhttps://thelocalnational.com/conferences/#e-7f2321bf5bb0
+URL:https://www.atlanticcouncil.org/event/general-adrian-spain-on-air-super
+ iority-in-a-contested-era/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1178,6 +1277,30 @@ DESCRIPTION:Ten-day public auto show with new\, electric and concept vehicl
  helocalnational.com/conferences/#e-9ab547f89d4e
 URL:https://www.washingtonautoshow.com/show-information/
 CATEGORIES:Major conferences,Transit,Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa14fdce458c@thelocalnational.com
+DTSTAMP:20261204T120000Z
+LAST-MODIFIED:20261204T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270124
+SUMMARY:Capital Conference 2027
+LOCATION:Sign in to download the location
+DESCRIPTION:The Capital Conference is an annual leadership and professional
+  development conference. This year's conference will be Forge and Frontier
+ : Allied Partnerships and Innovation in the Pacific. Speakers from US Nava
+ l and Marine Corps Leadership\, Civilian Contractors\, and foreign allies 
+ will be speaking on various themes…\n\nWhen: Jan. 22–23\, 2027\nWhere:
+  Sign in to download the location\nOrganizer: George Washington University
+ \nFormat: In person\nEvent page: https://calendar.gwu.edu/event/capital-co
+ nference-2027\n\nListed by The Local National's D.C. + Baltimore Conferenc
+ e Calendar. Confirm details with the organizer before you go.\nhttps://the
+ localnational.com/conferences/#e-aa14fdce458c
+URL:https://calendar.gwu.edu/event/capital-conference-2027
+CATEGORIES:Major conferences
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1435,22 +1558,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:89f8f3f5118c@thelocalnational.com
-DTSTAMP:20261203T120000Z
-LAST-MODIFIED:20261203T120000Z
-SEQUENCE:2
+DTSTAMP:20261204T120000Z
+LAST-MODIFIED:20261204T120000Z
+SEQUENCE:3
 DTSTART;TZID=America/New_York:20270313T100000
-DTEND;TZID=America/New_York:20270313T150000
+DTEND;TZID=America/New_York:20270313T160000
 SUMMARY:Youth Leadership Convening
-LOCATION:UDC Building 38\, Room 203 - Windows Lounge
+LOCATION:UDC Building 56\, Heritage Hall
 DESCRIPTION:The Youth Leadership Convening is an annual convening of youth 
  leaders (14-24) from across the DMV who come together to share research\, 
  creative work\, advocacy\, and resources and to network with each other.\n
- \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 3 p.m.\nWhere: UDC Buildin
- g 38\, Room 203 - Windows Lounge\nOrganizer: University of the District of
-  Columbia\nFormat: In person\nEvent page: https://www.udc.edu/events/\n\nL
- isted by The Local National's D.C. + Baltimore Conference Calendar. Confir
- m details with the organizer before you go.\nhttps://thelocalnational.com/
- conferences/#e-89f8f3f5118c
+ \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 4 p.m.\nWhere: UDC Buildin
+ g 56\, Heritage Hall\nOrganizer: University of the District of Columbia\nF
+ ormat: In person\nEvent page: https://www.udc.edu/events/\n\nListed by The
+  Local National's D.C. + Baltimore Conference Calendar. Confirm details wi
+ th the organizer before you go.\nhttps://thelocalnational.com/conferences/
+ #e-89f8f3f5118c
 URL:https://www.udc.edu/events/
 CATEGORIES:TLN picks
 STATUS:CONFIRMED

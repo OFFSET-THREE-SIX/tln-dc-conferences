@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-03T06:00:51-05:00",
- "updated_label": "Thursday, Dec. 3, 2026",
- "generated_for": "2026-12-03",
+ "updated": "2026-12-04T06:00:40-05:00",
+ "updated_label": "Friday, Dec. 4, 2026",
+ "generated_for": "2026-12-04",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -37,7 +37,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 37,
+   "count": 39,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -67,7 +67,7 @@
    "kind": "segment",
    "feed_name": "TLN D.C. Conferences: Major conferences",
    "description": "Multi-day conferences, conventions and summits.",
-   "count": 8,
+   "count": 9,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/major.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/major.ics",
@@ -142,7 +142,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Public safety",
    "description": "Public safety, policing, crime, courts and criminal justice.",
-   "count": 0,
+   "count": 1,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/public-safety.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/public-safety.ics",
@@ -202,7 +202,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Government and democracy",
    "description": "Elections, democracy, the courts, Congress and city government.",
-   "count": 12,
+   "count": 11,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/governance.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/governance.ics",
@@ -1016,7 +1016,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "3",
@@ -1086,7 +1086,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "3",
@@ -1193,6 +1193,77 @@
     },
     "url": "https://calendar.gwu.edu/event/18th-gw-china-conference",
     "description": "The GW China Conference brings together scholars and policy experts to examine China’s economic development, U.S.–China economic relations, and their implications for the global economy. Hosted by GW’s Institute for International Economic Policy, the 18th annual conference will explore China’s green industrial…"
+   }
+  },
+  {
+   "id": "858484670827",
+   "title": "The 19th Greater New York Metropolitan Area Econometrics Colloquium",
+   "start_date": "2026-12-05",
+   "end_date": "2026-12-05",
+   "start_time": "",
+   "end_time": "",
+   "all_day": true,
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "timezone": "America/New_York",
+   "when": "Saturday, Dec. 5",
+   "venue": "111 Massachusetts Ave NW, room 2424 (GU Capitol Campus)",
+   "address": "Georgetown University, Washington, DC",
+   "city": "Washington, DC",
+   "location": "111 Massachusetts Ave NW, room 2424 (GU Capitol Campus), Georgetown University, Washington, DC",
+   "organizer": "Georgetown University: Economics",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "The 19th Greater New York Metropolitan Area Econometrics Colloquium (GNYEC) takes place at Georgetown University on Saturday, December 5, 2026. The final program is available here . Conference organizers: Ivana Komunjer, Louise Laage, Alexandre Poirier, Francis Vella",
+   "event_url": "https://events.georgetown.edu/econ/event/45722-the-19th-greater-new-york-metropolitan-area",
+   "registration_url": "",
+   "segments": [
+    "economy"
+   ],
+   "segment_names": [
+    "Economy"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "group": "December 2026",
+   "badge": {
+    "month": "Dec",
+    "day": "5",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-858484670827",
+    "ics": "https://calendar.thelocalnational.com/events/858484670827.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=The%2019th%20Greater%20New%20York%20Metropolitan%20Area%20Econometrics%20Colloquium&dates=20261205%2F20261206&details=The%2019th%20Greater%20New%20York%20Metropolitan%20Area%20Econometrics%20Colloquium%20%28GNYEC%29%20takes%20place%20at%20Georgetown%20University%20on%20Saturday%2C%20December%205%2C%202026.%20The%20final%20program%20is%20available%20here%20.%20Conference%20organizers%3A%20Ivana%20Komunjer%2C%20Louise%20Laage%2C%20Alexandre%20Poirier%2C%20Francis%20Vella%0A%0AEvent%20page%3A%20https%3A%2F%2Fevents.georgetown.edu%2Fecon%2Fevent%2F45722-the-19th-greater-new-york-metropolitan-area%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-858484670827&location=111%20Massachusetts%20Ave%20NW%2C%20room%202424%20%28GU%20Capitol%20Campus%29%2C%20Georgetown%20University%2C%20Washington%2C%20DC",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=The%2019th%20Greater%20New%20York%20Metropolitan%20Area%20Econometrics%20Colloquium&startdt=2026-12-05&enddt=2026-12-06&allday=true&body=The%2019th%20Greater%20New%20York%20Metropolitan%20Area%20Econometrics%20Colloquium%20%28GNYEC%29%20takes%20place%20at%20Georgetown%20University%20on%20Saturday%2C%20December%205%2C%202026.%20The%20final%20program%20is%20available%20here%20.%20Conference%20organizers%3A%20Ivana%20Komunjer%2C%20Louise%20Laage%2C%20Alexandre%20Poirier%2C%20Francis%20Vella%0A%0AEvent%20page%3A%20https%3A%2F%2Fevents.georgetown.edu%2Fecon%2Fevent%2F45722-the-19th-greater-new-york-metropolitan-area%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-858484670827&location=111%20Massachusetts%20Ave%20NW%2C%20room%202424%20%28GU%20Capitol%20Campus%29%2C%20Georgetown%20University%2C%20Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=The%2019th%20Greater%20New%20York%20Metropolitan%20Area%20Econometrics%20Colloquium&startdt=2026-12-05&enddt=2026-12-06&allday=true&body=The%2019th%20Greater%20New%20York%20Metropolitan%20Area%20Econometrics%20Colloquium%20%28GNYEC%29%20takes%20place%20at%20Georgetown%20University%20on%20Saturday%2C%20December%205%2C%202026.%20The%20final%20program%20is%20available%20here%20.%20Conference%20organizers%3A%20Ivana%20Komunjer%2C%20Louise%20Laage%2C%20Alexandre%20Poirier%2C%20Francis%20Vella%0A%0AEvent%20page%3A%20https%3A%2F%2Fevents.georgetown.edu%2Fecon%2Fevent%2F45722-the-19th-greater-new-york-metropolitan-area%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-858484670827&location=111%20Massachusetts%20Ave%20NW%2C%20room%202424%20%28GU%20Capitol%20Campus%29%2C%20Georgetown%20University%2C%20Washington%2C%20DC"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "The 19th Greater New York Metropolitan Area Econometrics Colloquium",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-05",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "111 Massachusetts Ave NW, room 2424 (GU Capitol Campus)",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US",
+      "streetAddress": "Georgetown University"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Georgetown University: Economics"
+    },
+    "url": "https://events.georgetown.edu/econ/event/45722-the-19th-greater-new-york-metropolitan-area",
+    "description": "The 19th Greater New York Metropolitan Area Econometrics Colloquium (GNYEC) takes place at Georgetown University on Saturday, December 5, 2026. The final program is available here . Conference organizers: Ivana Komunjer, Louise Laage, Alexandre Poirier, Francis Vella"
    }
   },
   {
@@ -1955,6 +2026,75 @@
    }
   },
   {
+   "id": "43a22c35391a",
+   "title": "12th National Gun Violence Prevention Summit",
+   "start_date": "2026-12-09",
+   "end_date": "2026-12-09",
+   "start_time": "09:30",
+   "end_time": "16:00",
+   "all_day": false,
+   "start": "2026-12-09T09:30:00-05:00",
+   "end": "2026-12-09T16:00:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Wednesday, Dec. 9, 9:30 a.m. to 4 p.m.",
+   "venue": "",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "Washington, DC",
+   "organizer": "Center for American Progress",
+   "format": "unknown",
+   "format_label": "",
+   "cost": "",
+   "summary": "",
+   "event_url": "https://www.americanprogress.org/events/12th-national-gun-violence-prevention-summit/",
+   "registration_url": "",
+   "segments": [
+    "public-safety"
+   ],
+   "segment_names": [
+    "Public safety"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "group": "December 2026",
+   "badge": {
+    "month": "Dec",
+    "day": "9",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-43a22c35391a",
+    "ics": "https://calendar.thelocalnational.com/events/43a22c35391a.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=12th%20National%20Gun%20Violence%20Prevention%20Summit&dates=20261209T093000%2F20261209T160000&details=Event%20page%3A%20https%3A%2F%2Fwww.americanprogress.org%2Fevents%2F12th-national-gun-violence-prevention-summit%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-43a22c35391a&location=Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=12th%20National%20Gun%20Violence%20Prevention%20Summit&startdt=2026-12-09T09%3A30%3A00-05%3A00&enddt=2026-12-09T16%3A00%3A00-05%3A00&allday=false&body=Event%20page%3A%20https%3A%2F%2Fwww.americanprogress.org%2Fevents%2F12th-national-gun-violence-prevention-summit%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-43a22c35391a&location=Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=12th%20National%20Gun%20Violence%20Prevention%20Summit&startdt=2026-12-09T09%3A30%3A00-05%3A00&enddt=2026-12-09T16%3A00%3A00-05%3A00&allday=false&body=Event%20page%3A%20https%3A%2F%2Fwww.americanprogress.org%2Fevents%2F12th-national-gun-violence-prevention-summit%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-43a22c35391a&location=Washington%2C%20DC"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "12th National Gun Violence Prevention Summit",
+    "startDate": "2026-12-09T09:30:00-05:00",
+    "endDate": "2026-12-09T16:00:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Washington, DC",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Center for American Progress"
+    },
+    "url": "https://www.americanprogress.org/events/12th-national-gun-violence-prevention-summit/"
+   }
+  },
+  {
    "id": "1d9591cd5245",
    "title": "A Conversation with Chairman Carr: The FCC’s New National Security Mandate",
    "start_date": "2026-12-09",
@@ -2295,6 +2435,73 @@
    }
   },
   {
+   "id": "3c5e1d9bd285",
+   "title": "War without footprints: Building resilience against proxy warfare",
+   "start_date": "2026-12-10",
+   "end_date": "2026-12-10",
+   "start_time": "14:00",
+   "end_time": "15:30",
+   "all_day": false,
+   "start": "2026-12-10T14:00:00-05:00",
+   "end": "2026-12-10T15:30:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Thursday, Dec. 10, 2–3:30 p.m.",
+   "venue": "Atlantic Council Headquarters",
+   "address": "1400 L Street NW • Floor 11, Washington, DC",
+   "city": "Washington, DC",
+   "location": "Atlantic Council Headquarters, 1400 L Street NW • Floor 11, Washington, DC",
+   "organizer": "Atlantic Council",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "Experts discuss how proxy warfare by revisionist states such as Russia and Iran impacts the resilience of the United States and its allies and partners, and what can be expected as state-proxy relationships evolve.",
+   "event_url": "https://www.atlanticcouncil.org/event/war-without-footprints-building-resilience-against-proxy-warfare/",
+   "registration_url": "",
+   "segments": [],
+   "segment_names": [],
+   "tln_pick": false,
+   "first_seen": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "group": "December 2026",
+   "badge": {
+    "month": "Dec",
+    "day": "10",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-3c5e1d9bd285",
+    "ics": "https://calendar.thelocalnational.com/events/3c5e1d9bd285.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=War%20without%20footprints%3A%20Building%20resilience%20against%20proxy%20warfare&dates=20261210T140000%2F20261210T153000&details=Experts%20discuss%20how%20proxy%20warfare%20by%20revisionist%20states%20such%20as%20Russia%20and%20Iran%20impacts%20the%20resilience%20of%20the%20United%20States%20and%20its%20allies%20and%20partners%2C%20and%20what%20can%20be%20expected%20as%20state-proxy%20relationships%20evolve.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fwar-without-footprints-building-resilience-against-proxy-warfare%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-3c5e1d9bd285&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=War%20without%20footprints%3A%20Building%20resilience%20against%20proxy%20warfare&startdt=2026-12-10T14%3A00%3A00-05%3A00&enddt=2026-12-10T15%3A30%3A00-05%3A00&allday=false&body=Experts%20discuss%20how%20proxy%20warfare%20by%20revisionist%20states%20such%20as%20Russia%20and%20Iran%20impacts%20the%20resilience%20of%20the%20United%20States%20and%20its%20allies%20and%20partners%2C%20and%20what%20can%20be%20expected%20as%20state-proxy%20relationships%20evolve.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fwar-without-footprints-building-resilience-against-proxy-warfare%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-3c5e1d9bd285&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=War%20without%20footprints%3A%20Building%20resilience%20against%20proxy%20warfare&startdt=2026-12-10T14%3A00%3A00-05%3A00&enddt=2026-12-10T15%3A30%3A00-05%3A00&allday=false&body=Experts%20discuss%20how%20proxy%20warfare%20by%20revisionist%20states%20such%20as%20Russia%20and%20Iran%20impacts%20the%20resilience%20of%20the%20United%20States%20and%20its%20allies%20and%20partners%2C%20and%20what%20can%20be%20expected%20as%20state-proxy%20relationships%20evolve.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fwar-without-footprints-building-resilience-against-proxy-warfare%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-3c5e1d9bd285&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "War without footprints: Building resilience against proxy warfare",
+    "startDate": "2026-12-10T14:00:00-05:00",
+    "endDate": "2026-12-10T15:30:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Atlantic Council Headquarters",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US",
+      "streetAddress": "1400 L Street NW • Floor 11"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Atlantic Council"
+    },
+    "url": "https://www.atlanticcouncil.org/event/war-without-footprints-building-resilience-against-proxy-warfare/",
+    "description": "Experts discuss how proxy warfare by revisionist states such as Russia and Iran impacts the resilience of the United States and its allies and partners, and what can be expected as state-proxy relationships evolve."
+   }
+  },
+  {
    "id": "8600e6ef1688",
    "title": "2nd Annual Food and Agriculture Policy Summit",
    "start_date": "2026-12-10",
@@ -2610,7 +2817,7 @@
    "format_label": "In person",
    "cost": "",
    "summary": "The head of Air Combat Command joins the Atlantic Council to discuss Air Force strategic priorities.",
-   "event_url": "https://www.atlanticcouncil.org/event/general-adrian-spain-on-regaining-air-superiority-in-a-contested-era/",
+   "event_url": "https://www.atlanticcouncil.org/event/general-adrian-spain-on-air-superiority-in-a-contested-era/",
    "registration_url": "",
    "segments": [],
    "segment_names": [],
@@ -2626,9 +2833,9 @@
    "links": {
     "page": "https://thelocalnational.com/conferences/#e-7f2321bf5bb0",
     "ics": "https://calendar.thelocalnational.com/events/7f2321bf5bb0.ics",
-    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=General%20Adrian%20Spain%20on%20regaining%20air%20superiority%20in%20a%20contested%20era&dates=20261217T140000%2F20261217T150000&details=The%20head%20of%20Air%20Combat%20Command%20joins%20the%20Atlantic%20Council%20to%20discuss%20Air%20Force%20strategic%20priorities.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fgeneral-adrian-spain-on-regaining-air-superiority-in-a-contested-era%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-7f2321bf5bb0&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC&ctz=America%2FNew_York",
-    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=General%20Adrian%20Spain%20on%20regaining%20air%20superiority%20in%20a%20contested%20era&startdt=2026-12-17T14%3A00%3A00-05%3A00&enddt=2026-12-17T15%3A00%3A00-05%3A00&allday=false&body=The%20head%20of%20Air%20Combat%20Command%20joins%20the%20Atlantic%20Council%20to%20discuss%20Air%20Force%20strategic%20priorities.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fgeneral-adrian-spain-on-regaining-air-superiority-in-a-contested-era%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-7f2321bf5bb0&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC",
-    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=General%20Adrian%20Spain%20on%20regaining%20air%20superiority%20in%20a%20contested%20era&startdt=2026-12-17T14%3A00%3A00-05%3A00&enddt=2026-12-17T15%3A00%3A00-05%3A00&allday=false&body=The%20head%20of%20Air%20Combat%20Command%20joins%20the%20Atlantic%20Council%20to%20discuss%20Air%20Force%20strategic%20priorities.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fgeneral-adrian-spain-on-regaining-air-superiority-in-a-contested-era%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-7f2321bf5bb0&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC"
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=General%20Adrian%20Spain%20on%20regaining%20air%20superiority%20in%20a%20contested%20era&dates=20261217T140000%2F20261217T150000&details=The%20head%20of%20Air%20Combat%20Command%20joins%20the%20Atlantic%20Council%20to%20discuss%20Air%20Force%20strategic%20priorities.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fgeneral-adrian-spain-on-air-superiority-in-a-contested-era%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-7f2321bf5bb0&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=General%20Adrian%20Spain%20on%20regaining%20air%20superiority%20in%20a%20contested%20era&startdt=2026-12-17T14%3A00%3A00-05%3A00&enddt=2026-12-17T15%3A00%3A00-05%3A00&allday=false&body=The%20head%20of%20Air%20Combat%20Command%20joins%20the%20Atlantic%20Council%20to%20discuss%20Air%20Force%20strategic%20priorities.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fgeneral-adrian-spain-on-air-superiority-in-a-contested-era%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-7f2321bf5bb0&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=General%20Adrian%20Spain%20on%20regaining%20air%20superiority%20in%20a%20contested%20era&startdt=2026-12-17T14%3A00%3A00-05%3A00&enddt=2026-12-17T15%3A00%3A00-05%3A00&allday=false&body=The%20head%20of%20Air%20Combat%20Command%20joins%20the%20Atlantic%20Council%20to%20discuss%20Air%20Force%20strategic%20priorities.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fgeneral-adrian-spain-on-air-superiority-in-a-contested-era%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-7f2321bf5bb0&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC"
    },
    "schema": {
     "@type": "Event",
@@ -2652,7 +2859,7 @@
      "@type": "Organization",
      "name": "Atlantic Council"
     },
-    "url": "https://www.atlanticcouncil.org/event/general-adrian-spain-on-regaining-air-superiority-in-a-contested-era/",
+    "url": "https://www.atlanticcouncil.org/event/general-adrian-spain-on-air-superiority-in-a-contested-era/",
     "description": "The head of Air Combat Command joins the Atlantic Council to discuss Air Force strategic priorities."
    }
   },
@@ -2799,6 +3006,76 @@
     },
     "url": "https://www.nationalacademies.org/events/887",
     "description": "The 106th annual meeting of the Transportation Research Board: 500+ sessions and workshops and 100+ technical committee meetings across every transportation mode. Thousands of transportation officials, researchers and industry representatives attend."
+   }
+  },
+  {
+   "id": "aa14fdce458c",
+   "title": "Capital Conference 2027",
+   "start_date": "2027-01-22",
+   "end_date": "2027-01-23",
+   "start_time": "10:00",
+   "end_time": "",
+   "all_day": true,
+   "start": "2027-01-22",
+   "end": "2027-01-23",
+   "timezone": "America/New_York",
+   "when": "Jan. 22–23, 2027",
+   "venue": "Sign in to download the location",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "Sign in to download the location",
+   "organizer": "George Washington University",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "The Capital Conference is an annual leadership and professional development conference. This year's conference will be Forge and Frontier: Allied Partnerships and Innovation in the Pacific. Speakers from US Naval and Marine Corps Leadership, Civilian Contractors, and foreign allies will be speaking on various themes…",
+   "event_url": "https://calendar.gwu.edu/event/capital-conference-2027",
+   "registration_url": "",
+   "segments": [
+    "major"
+   ],
+   "segment_names": [
+    "Major conferences"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "group": "January 2027",
+   "badge": {
+    "month": "Jan",
+    "day": "22",
+    "range": "to Jan. 23"
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-aa14fdce458c",
+    "ics": "https://calendar.thelocalnational.com/events/aa14fdce458c.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Capital%20Conference%202027&dates=20270122%2F20270124&details=The%20Capital%20Conference%20is%20an%20annual%20leadership%20and%20professional%20development%20conference.%20This%20year%27s%20conference%20will%20be%20Forge%20and%20Frontier%3A%20Allied%20Partnerships%20and%20Innovation%20in%20the%20Pacific.%20Speakers%20from%20US%20Naval%20and%20Marine%20Corps%20Leadership%2C%20Civilian%20Contractors%2C%20and%20foreign%20allies%20will%20be%20speaking%20on%20various%20themes%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Fcapital-conference-2027%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-aa14fdce458c&location=Sign%20in%20to%20download%20the%20location",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Capital%20Conference%202027&startdt=2027-01-22&enddt=2027-01-24&allday=true&body=The%20Capital%20Conference%20is%20an%20annual%20leadership%20and%20professional%20development%20conference.%20This%20year%27s%20conference%20will%20be%20Forge%20and%20Frontier%3A%20Allied%20Partnerships%20and%20Innovation%20in%20the%20Pacific.%20Speakers%20from%20US%20Naval%20and%20Marine%20Corps%20Leadership%2C%20Civilian%20Contractors%2C%20and%20foreign%20allies%20will%20be%20speaking%20on%20various%20themes%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Fcapital-conference-2027%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-aa14fdce458c&location=Sign%20in%20to%20download%20the%20location",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Capital%20Conference%202027&startdt=2027-01-22&enddt=2027-01-24&allday=true&body=The%20Capital%20Conference%20is%20an%20annual%20leadership%20and%20professional%20development%20conference.%20This%20year%27s%20conference%20will%20be%20Forge%20and%20Frontier%3A%20Allied%20Partnerships%20and%20Innovation%20in%20the%20Pacific.%20Speakers%20from%20US%20Naval%20and%20Marine%20Corps%20Leadership%2C%20Civilian%20Contractors%2C%20and%20foreign%20allies%20will%20be%20speaking%20on%20various%20themes%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Fcapital-conference-2027%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-aa14fdce458c&location=Sign%20in%20to%20download%20the%20location"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Capital Conference 2027",
+    "startDate": "2027-01-22",
+    "endDate": "2027-01-23",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Sign in to download the location",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "George Washington University"
+    },
+    "url": "https://calendar.gwu.edu/event/capital-conference-2027",
+    "description": "The Capital Conference is an annual leadership and professional development conference. This year's conference will be Forge and Frontier: Allied Partnerships and Innovation in the Pacific. Speakers from US Naval and Marine Corps Leadership, Civilian Contractors, and foreign allies will be speaking on various themes…"
    }
   },
   {
@@ -3536,16 +3813,16 @@
    "start_date": "2027-03-13",
    "end_date": "2027-03-13",
    "start_time": "10:00",
-   "end_time": "15:00",
+   "end_time": "16:00",
    "all_day": false,
    "start": "2027-03-13T10:00:00-05:00",
-   "end": "2027-03-13T15:00:00-05:00",
+   "end": "2027-03-13T16:00:00-05:00",
    "timezone": "America/New_York",
-   "when": "Saturday, March 13, 2027, 10 a.m. to 3 p.m.",
-   "venue": "UDC Building 38, Room 203 - Windows Lounge",
+   "when": "Saturday, March 13, 2027, 10 a.m. to 4 p.m.",
+   "venue": "UDC Building 56, Heritage Hall",
    "address": "",
    "city": "Washington, DC",
-   "location": "UDC Building 38, Room 203 - Windows Lounge",
+   "location": "UDC Building 56, Heritage Hall",
    "organizer": "University of the District of Columbia",
    "format": "in-person",
    "format_label": "In person",
@@ -3561,7 +3838,7 @@
    ],
    "tln_pick": true,
    "first_seen": "2026-11-29",
-   "last_updated": "2026-12-03",
+   "last_updated": "2026-12-04",
    "group": "March 2027",
    "badge": {
     "month": "Mar",
@@ -3571,20 +3848,20 @@
    "links": {
     "page": "https://thelocalnational.com/conferences/#e-89f8f3f5118c",
     "ics": "https://calendar.thelocalnational.com/events/89f8f3f5118c.ics",
-    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Youth%20Leadership%20Convening&dates=20270313T100000%2F20270313T150000&details=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2038%2C%20Room%20203%20-%20Windows%20Lounge&ctz=America%2FNew_York",
-    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Youth%20Leadership%20Convening&startdt=2027-03-13T10%3A00%3A00-05%3A00&enddt=2027-03-13T15%3A00%3A00-05%3A00&allday=false&body=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2038%2C%20Room%20203%20-%20Windows%20Lounge",
-    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Youth%20Leadership%20Convening&startdt=2027-03-13T10%3A00%3A00-05%3A00&enddt=2027-03-13T15%3A00%3A00-05%3A00&allday=false&body=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2038%2C%20Room%20203%20-%20Windows%20Lounge"
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Youth%20Leadership%20Convening&dates=20270313T100000%2F20270313T160000&details=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2056%2C%20Heritage%20Hall&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Youth%20Leadership%20Convening&startdt=2027-03-13T10%3A00%3A00-05%3A00&enddt=2027-03-13T16%3A00%3A00-05%3A00&allday=false&body=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2056%2C%20Heritage%20Hall",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Youth%20Leadership%20Convening&startdt=2027-03-13T10%3A00%3A00-05%3A00&enddt=2027-03-13T16%3A00%3A00-05%3A00&allday=false&body=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2056%2C%20Heritage%20Hall"
    },
    "schema": {
     "@type": "Event",
     "name": "Youth Leadership Convening",
     "startDate": "2027-03-13T10:00:00-05:00",
-    "endDate": "2027-03-13T15:00:00-05:00",
+    "endDate": "2027-03-13T16:00:00-05:00",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
      "@type": "Place",
-     "name": "UDC Building 38, Room 203 - Windows Lounge",
+     "name": "UDC Building 56, Heritage Hall",
      "address": {
       "@type": "PostalAddress",
       "addressLocality": "Washington",

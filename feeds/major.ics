@@ -88,6 +88,30 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:aa14fdce458c@thelocalnational.com
+DTSTAMP:20261204T120000Z
+LAST-MODIFIED:20261204T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270124
+SUMMARY:Capital Conference 2027
+LOCATION:Sign in to download the location
+DESCRIPTION:The Capital Conference is an annual leadership and professional
+  development conference. This year's conference will be Forge and Frontier
+ : Allied Partnerships and Innovation in the Pacific. Speakers from US Nava
+ l and Marine Corps Leadership\, Civilian Contractors\, and foreign allies 
+ will be speaking on various themes…\n\nWhen: Jan. 22–23\, 2027\nWhere:
+  Sign in to download the location\nOrganizer: George Washington University
+ \nFormat: In person\nEvent page: https://calendar.gwu.edu/event/capital-co
+ nference-2027\n\nListed by The Local National's D.C. Conference Calendar. 
+ Confirm details with the organizer before you go.\nhttps://thelocalnationa
+ l.com/conferences/#e-aa14fdce458c
+URL:https://calendar.gwu.edu/event/capital-conference-2027
+CATEGORIES:Major conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:9ab547f89d4e@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z

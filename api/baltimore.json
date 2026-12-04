@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/?region=baltimore",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-03T06:00:51-05:00",
- "updated_label": "Thursday, Dec. 3, 2026",
- "generated_for": "2026-12-03",
+ "updated": "2026-12-04T06:00:40-05:00",
+ "updated_label": "Friday, Dec. 4, 2026",
+ "generated_for": "2026-12-04",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -67,7 +67,7 @@
    "kind": "segment",
    "feed_name": "TLN Baltimore Conferences: Major conferences",
    "description": "Multi-day conferences, conventions and summits.",
-   "count": 3,
+   "count": 4,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-major.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-major.ics",
@@ -97,7 +97,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Schools",
    "description": "Schools, education policy, students and teachers.",
-   "count": 2,
+   "count": 1,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-schools.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-schools.ics",
@@ -172,7 +172,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Health",
    "description": "Health care, public health, hospitals and mental health.",
-   "count": 2,
+   "count": 3,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-health.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-health.ics",
@@ -316,7 +316,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-25",
    "last_updated": "2026-11-25",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "3",
@@ -389,7 +389,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-25",
    "last_updated": "2026-11-25",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "3",
@@ -406,6 +406,79 @@
     "@type": "Event",
     "name": "International Conference on ADHD",
     "startDate": "2026-12-03",
+    "endDate": "2026-12-05",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Baltimore Convention Center",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Baltimore",
+      "addressRegion": "MD",
+      "addressCountry": "US",
+      "streetAddress": "One West Pratt Street"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Listed by the Baltimore Convention Center"
+    },
+    "url": "https://www.bccenter.org/events/2026/international-conference-on-adhd",
+    "description": "The International Conference on ADHD is the largest and longest-running multidisciplinary ADHD gathering in North America. What started in 1988 as a local conference has grown into an international conference created by and for the ADHD community, bringing together every voice: parents and caregivers, clinicians…"
+   }
+  },
+  {
+   "id": "877d6f26fcdb",
+   "title": "International Conference on ADHD",
+   "start_date": "2026-12-04",
+   "end_date": "2026-12-05",
+   "start_time": "",
+   "end_time": "",
+   "all_day": true,
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "timezone": "America/New_York",
+   "when": "Dec. 4–5",
+   "venue": "Baltimore Convention Center",
+   "address": "One West Pratt Street, Baltimore, MD 21201",
+   "city": "Baltimore, MD",
+   "location": "Baltimore Convention Center, One West Pratt Street, Baltimore, MD 21201",
+   "organizer": "Listed by the Baltimore Convention Center",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "The International Conference on ADHD is the largest and longest-running multidisciplinary ADHD gathering in North America. What started in 1988 as a local conference has grown into an international conference created by and for the ADHD community, bringing together every voice: parents and caregivers, clinicians…",
+   "event_url": "https://www.bccenter.org/events/2026/international-conference-on-adhd",
+   "registration_url": "",
+   "segments": [
+    "major",
+    "health"
+   ],
+   "segment_names": [
+    "Major conferences",
+    "Health"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "group": "December 2026",
+   "badge": {
+    "month": "Dec",
+    "day": "4",
+    "range": "to Dec. 5"
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/?region=baltimore#e-877d6f26fcdb",
+    "ics": "https://calendar.thelocalnational.com/events/877d6f26fcdb.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=International%20Conference%20on%20ADHD&dates=20261204%2F20261206&details=The%20International%20Conference%20on%20ADHD%20is%20the%20largest%20and%20longest-running%20multidisciplinary%20ADHD%20gathering%20in%20North%20America.%20What%20started%20in%201988%20as%20a%20local%20conference%20has%20grown%20into%20an%20international%20conference%20created%20by%20and%20for%20the%20ADHD%20community%2C%20bringing%20together%20every%20voice%3A%20parents%20and%20caregivers%2C%20clinicians%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2026%2Finternational-conference-on-adhd%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-877d6f26fcdb&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=International%20Conference%20on%20ADHD&startdt=2026-12-04&enddt=2026-12-06&allday=true&body=The%20International%20Conference%20on%20ADHD%20is%20the%20largest%20and%20longest-running%20multidisciplinary%20ADHD%20gathering%20in%20North%20America.%20What%20started%20in%201988%20as%20a%20local%20conference%20has%20grown%20into%20an%20international%20conference%20created%20by%20and%20for%20the%20ADHD%20community%2C%20bringing%20together%20every%20voice%3A%20parents%20and%20caregivers%2C%20clinicians%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2026%2Finternational-conference-on-adhd%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-877d6f26fcdb&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=International%20Conference%20on%20ADHD&startdt=2026-12-04&enddt=2026-12-06&allday=true&body=The%20International%20Conference%20on%20ADHD%20is%20the%20largest%20and%20longest-running%20multidisciplinary%20ADHD%20gathering%20in%20North%20America.%20What%20started%20in%201988%20as%20a%20local%20conference%20has%20grown%20into%20an%20international%20conference%20created%20by%20and%20for%20the%20ADHD%20community%2C%20bringing%20together%20every%20voice%3A%20parents%20and%20caregivers%2C%20clinicians%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2026%2Finternational-conference-on-adhd%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-877d6f26fcdb&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "International Conference on ADHD",
+    "startDate": "2026-12-04",
     "endDate": "2026-12-05",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",

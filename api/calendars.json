@@ -2,7 +2,7 @@
  "name": "D.C. Conference Calendar",
  "publisher": "The Local National",
  "page_url": "https://thelocalnational.com/conferences/",
- "updated": "2026-12-03T06:00:51-05:00",
+ "updated": "2026-12-04T06:00:40-05:00",
  "calendars": [
   {
    "slug": "all",
@@ -10,7 +10,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 37,
+   "count": 39,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -40,7 +40,7 @@
    "kind": "segment",
    "feed_name": "TLN D.C. Conferences: Major conferences",
    "description": "Multi-day conferences, conventions and summits.",
-   "count": 8,
+   "count": 9,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/major.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/major.ics",
@@ -115,7 +115,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Public safety",
    "description": "Public safety, policing, crime, courts and criminal justice.",
-   "count": 0,
+   "count": 1,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/public-safety.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/public-safety.ics",
@@ -175,7 +175,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Government and democracy",
    "description": "Elections, democracy, the courts, Congress and city government.",
-   "count": 12,
+   "count": 11,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/governance.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/governance.ics",

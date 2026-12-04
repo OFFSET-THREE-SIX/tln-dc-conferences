@@ -61,6 +61,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:877d6f26fcdb@thelocalnational.com
+DTSTAMP:20261204T120000Z
+LAST-MODIFIED:20261204T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261206
+SUMMARY:International Conference on ADHD
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:The International Conference on ADHD is the largest and longest
+ -running multidisciplinary ADHD gathering in North America. What started i
+ n 1988 as a local conference has grown into an international conference cr
+ eated by and for the ADHD community\, bringing together every voice: paren
+ ts and caregivers\, clinicians…\n\nWhen: Dec. 4–5\nWhere: Baltimore Co
+ nvention Center\, One West Pratt Street\, Baltimore\, MD 21201\nOrganizer:
+  Listed by the Baltimore Convention Center\nFormat: In person\nEvent page:
+  https://www.bccenter.org/events/2026/international-conference-on-adhd\n\n
+ Listed by The Local National's Baltimore Conference Calendar. Confirm deta
+ ils with the organizer before you go.\nhttps://thelocalnational.com/confer
+ ences/?region=baltimore#e-877d6f26fcdb
+URL:https://www.bccenter.org/events/2026/international-conference-on-adhd
+CATEGORIES:Major conferences,Health
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:664feea12d19@thelocalnational.com
 DTSTAMP:20261125T120000Z
 LAST-MODIFIED:20261125T120000Z
