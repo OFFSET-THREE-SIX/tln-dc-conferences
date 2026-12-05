@@ -504,6 +504,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:cabcb3923baf@thelocalnational.com
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:International Conference on ADHD
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:The International Conference on ADHD is the largest and longest
+ -running multidisciplinary ADHD gathering in North America. What started i
+ n 1988 as a local conference has grown into an international conference cr
+ eated by and for the ADHD community\, bringing together every voice: paren
+ ts and caregivers\, clinicians…\n\nWhen: Saturday\, Dec. 5\nWhere: Balti
+ more Convention Center\, One West Pratt Street\, Baltimore\, MD 21201\nOrg
+ anizer: Listed by the Baltimore Convention Center\nFormat: In person\nEven
+ t page: https://www.bccenter.org/events/2026/international-conference-on-a
+ dhd\n\nListed by The Local National's D.C. + Baltimore Conference Calendar
+ . Confirm details with the organizer before you go.\nhttps://thelocalnatio
+ nal.com/conferences/?region=baltimore#e-cabcb3923baf
+URL:https://www.bccenter.org/events/2026/international-conference-on-adhd
+CATEGORIES:Health
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:4de7a3febabc@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -776,6 +802,31 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ec83e5fb41e1@thelocalnational.com
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261208T173000
+DTEND;TZID=America/New_York:20261208T193000
+SUMMARY:Eastern Silver Spring Plan Community Meet-Up!
+LOCATION:Washington\, DC
+DESCRIPTION:Tuesday\, December 8\, 2026 5:30 PM – 7:30 PM ETPupuseria Do
+ ña Azucena\, 8728 Piney Branch Rd\, Silver Spring\, MD 20901 RSVP Join co
+ mmunity groups + neighbors for a meet-up to talk about the Eastern Silver 
+ Spring Communities Plan! This plan will update local recommendations aroun
+ d housing\, small businesses\, safe streets…\n\nWhen: Tuesday\, Dec. 8\,
+  5:30–7:30 p.m.\nWhere: Washington\, DC\nOrganizer: Coalition for Smarte
+ r Growth\nEvent page: https://www.smartergrowth.net/event/eastern-silver-s
+ pring-plan-community-meet-up-dec-8-2026/\n\nListed by The Local National's
+  D.C. + Baltimore Conference Calendar. Confirm details with the organizer 
+ before you go.\nhttps://thelocalnational.com/conferences/#e-ec83e5fb41e1
+URL:https://www.smartergrowth.net/event/eastern-silver-spring-plan-communit
+ y-meet-up-dec-8-2026/
+CATEGORIES:Housing,Transit,Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:76daf53705a5@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -868,17 +919,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:15a76dfd8d4f@thelocalnational.com
-DTSTAMP:20261202T120000Z
-LAST-MODIFIED:20261202T120000Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261209T140000
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20261209T150000
 DTEND;TZID=America/New_York:20261209T161500
 SUMMARY:Strengthening collective security and nuclear deterrence in the Pac
  ific
 LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
  shington\, DC
 DESCRIPTION:Experts explore a multilateral security architecture for Pacifi
- c allies and partners.\n\nWhen: Wednesday\, Dec. 9\, 2–4:15 p.m.\nWhere:
+ c allies and partners.\n\nWhen: Wednesday\, Dec. 9\, 3–4:15 p.m.\nWhere:
   Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Washingto
  n\, DC\nOrganizer: Atlantic Council\nFormat: In person\nEvent page: https:
  //www.atlanticcouncil.org/event/strengthening-collective-security-and-nucl
@@ -1100,6 +1151,31 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:476d34fa1656@thelocalnational.com
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261215T130000
+DTEND;TZID=America/New_York:20261215T140000
+SUMMARY:Local Innovations for Homelessness and Substance Use
+LOCATION:Washington\, DC
+DESCRIPTION:Communities across the country are facing the intersecting chal
+ lenges of homelessness\, substance use\, and unmet behavioral health needs
+ . People with complex needs often cycle among the streets\, shelters\, hos
+ pitals\, crisis facilities\, and jails without receiving the coordinated s
+ upport they need to help them stabilize…\n\nWhen: Tuesday\, Dec. 15\, 1
+ –2 p.m.\nWhere: Washington\, DC\nOrganizer: Urban Institute\nEvent page:
+  https://www.urban.org/events/local-innovations-homelessness-and-substance
+ -use\n\nListed by The Local National's D.C. + Baltimore Conference Calenda
+ r. Confirm details with the organizer before you go.\nhttps://thelocalnati
+ onal.com/conferences/#e-476d34fa1656
+URL:https://www.urban.org/events/local-innovations-homelessness-and-substan
+ ce-use
+CATEGORIES:Housing,Transit,Health
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:16c45f3b85bd@thelocalnational.com
 DTSTAMP:20261203T120000Z
 LAST-MODIFIED:20261203T120000Z
@@ -1229,11 +1305,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3ec6959aedc4@thelocalnational.com
-DTSTAMP:20261203T120000Z
-LAST-MODIFIED:20261203T120000Z
-SEQUENCE:0
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20270119T170000
-DTEND;TZID=America/New_York:20270119T200000
+DTEND;TZID=America/New_York:20270119T193000
 SUMMARY:Securing America’s Financial Infrastructure in the Age of AI
 LOCATION:Johns Hopkins Carey Business School\, 100 International Drive\, Ba
  ltimore\, MD\, United States
@@ -1242,13 +1318,13 @@ DESCRIPTION:AI tools like ARTEX can automate the work of finding and exploi
  inst South Korean banks. Zero-day attacks pose a different challenge: They
   exploit flaws before a fix is available. For this special fireside conver
  sation\, we host a pair of public…\n\nWhen: Tuesday\, Jan. 19\, 2027\, 5
- –8 p.m.\nWhere: Johns Hopkins Carey Business School\, 100 International 
- Drive\, Baltimore\, MD\, United States\nOrganizer: Greater Baltimore Commi
- ttee\nFormat: In person\nEvent page: https://gbc.org/event/securing-americ
- as-financial-infrastructure-in-the-age-of-ai/\n\nListed by The Local Natio
- nal's D.C. + Baltimore Conference Calendar. Confirm details with the organ
- izer before you go.\nhttps://thelocalnational.com/conferences/?region=balt
- imore#e-3ec6959aedc4
+ –7:30 p.m.\nWhere: Johns Hopkins Carey Business School\, 100 Internation
+ al Drive\, Baltimore\, MD\, United States\nOrganizer: Greater Baltimore Co
+ mmittee\nFormat: In person\nEvent page: https://gbc.org/event/securing-ame
+ ricas-financial-infrastructure-in-the-age-of-ai/\n\nListed by The Local Na
+ tional's D.C. + Baltimore Conference Calendar. Confirm details with the or
+ ganizer before you go.\nhttps://thelocalnational.com/conferences/?region=b
+ altimore#e-3ec6959aedc4
 URL:https://gbc.org/event/securing-americas-financial-infrastructure-in-the
  -age-of-ai/
 CATEGORIES:Transit,Economy
@@ -1558,22 +1634,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:89f8f3f5118c@thelocalnational.com
-DTSTAMP:20261204T120000Z
-LAST-MODIFIED:20261204T120000Z
-SEQUENCE:3
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:4
 DTSTART;TZID=America/New_York:20270313T100000
-DTEND;TZID=America/New_York:20270313T160000
+DTEND;TZID=America/New_York:20270313T150000
 SUMMARY:Youth Leadership Convening
-LOCATION:UDC Building 56\, Heritage Hall
+LOCATION:UDC Building 38\, Room 203 - Windows Lounge
 DESCRIPTION:The Youth Leadership Convening is an annual convening of youth 
  leaders (14-24) from across the DMV who come together to share research\, 
  creative work\, advocacy\, and resources and to network with each other.\n
- \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 4 p.m.\nWhere: UDC Buildin
- g 56\, Heritage Hall\nOrganizer: University of the District of Columbia\nF
- ormat: In person\nEvent page: https://www.udc.edu/events/\n\nListed by The
-  Local National's D.C. + Baltimore Conference Calendar. Confirm details wi
- th the organizer before you go.\nhttps://thelocalnational.com/conferences/
- #e-89f8f3f5118c
+ \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 3 p.m.\nWhere: UDC Buildin
+ g 38\, Room 203 - Windows Lounge\nOrganizer: University of the District of
+  Columbia\nFormat: In person\nEvent page: https://www.udc.edu/events/\n\nL
+ isted by The Local National's D.C. + Baltimore Conference Calendar. Confir
+ m details with the organizer before you go.\nhttps://thelocalnational.com/
+ conferences/#e-89f8f3f5118c
 URL:https://www.udc.edu/events/
 CATEGORIES:TLN picks
 STATUS:CONFIRMED

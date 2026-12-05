@@ -288,6 +288,31 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ec83e5fb41e1@thelocalnational.com
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261208T173000
+DTEND;TZID=America/New_York:20261208T193000
+SUMMARY:Eastern Silver Spring Plan Community Meet-Up!
+LOCATION:Washington\, DC
+DESCRIPTION:Tuesday\, December 8\, 2026 5:30 PM – 7:30 PM ETPupuseria Do
+ ña Azucena\, 8728 Piney Branch Rd\, Silver Spring\, MD 20901 RSVP Join co
+ mmunity groups + neighbors for a meet-up to talk about the Eastern Silver 
+ Spring Communities Plan! This plan will update local recommendations aroun
+ d housing\, small businesses\, safe streets…\n\nWhen: Tuesday\, Dec. 8\,
+  5:30–7:30 p.m.\nWhere: Washington\, DC\nOrganizer: Coalition for Smarte
+ r Growth\nEvent page: https://www.smartergrowth.net/event/eastern-silver-s
+ pring-plan-community-meet-up-dec-8-2026/\n\nListed by The Local National's
+  D.C. Conference Calendar. Confirm details with the organizer before you g
+ o.\nhttps://thelocalnational.com/conferences/#e-ec83e5fb41e1
+URL:https://www.smartergrowth.net/event/eastern-silver-spring-plan-communit
+ y-meet-up-dec-8-2026/
+CATEGORIES:Housing,Transit,Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e3ebd10d292a@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z

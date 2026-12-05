@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-04T06:00:40-05:00",
- "updated_label": "Friday, Dec. 4, 2026",
- "generated_for": "2026-12-04",
+ "updated": "2026-12-05T06:00:37-05:00",
+ "updated_label": "Saturday, Dec. 5, 2026",
+ "generated_for": "2026-12-05",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -37,7 +37,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 39,
+   "count": 40,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -82,7 +82,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Housing",
    "description": "Housing, homelessness, zoning, rent and development.",
-   "count": 2,
+   "count": 4,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/housing.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/housing.ics",
@@ -157,7 +157,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Transit",
    "description": "Metro, buses, streets, transportation and infrastructure.",
-   "count": 3,
+   "count": 5,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/transit.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/transit.ics",
@@ -172,7 +172,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Health",
    "description": "Health care, public health, hospitals and mental health.",
-   "count": 5,
+   "count": 6,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/health.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/health.ics",
@@ -1156,7 +1156,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "4",
@@ -1886,6 +1886,80 @@
    }
   },
   {
+   "id": "ec83e5fb41e1",
+   "title": "Eastern Silver Spring Plan Community Meet-Up!",
+   "start_date": "2026-12-08",
+   "end_date": "2026-12-08",
+   "start_time": "17:30",
+   "end_time": "19:30",
+   "all_day": false,
+   "start": "2026-12-08T17:30:00-05:00",
+   "end": "2026-12-08T19:30:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Tuesday, Dec. 8, 5:30–7:30 p.m.",
+   "venue": "",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "Washington, DC",
+   "organizer": "Coalition for Smarter Growth",
+   "format": "unknown",
+   "format_label": "",
+   "cost": "",
+   "summary": "Tuesday, December 8, 2026 5:30 PM – 7:30 PM ETPupuseria Doña Azucena, 8728 Piney Branch Rd, Silver Spring, MD 20901 RSVP Join community groups + neighbors for a meet-up to talk about the Eastern Silver Spring Communities Plan! This plan will update local recommendations around housing, small businesses, safe streets…",
+   "event_url": "https://www.smartergrowth.net/event/eastern-silver-spring-plan-community-meet-up-dec-8-2026/",
+   "registration_url": "",
+   "segments": [
+    "housing",
+    "transit",
+    "economy"
+   ],
+   "segment_names": [
+    "Housing",
+    "Transit",
+    "Economy"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-05",
+   "last_updated": "2026-12-05",
+   "group": "December 2026",
+   "badge": {
+    "month": "Dec",
+    "day": "8",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-ec83e5fb41e1",
+    "ics": "https://calendar.thelocalnational.com/events/ec83e5fb41e1.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Eastern%20Silver%20Spring%20Plan%20Community%20Meet-Up%21&dates=20261208T173000%2F20261208T193000&details=Tuesday%2C%20December%208%2C%202026%205%3A30%20PM%20%E2%80%93%207%3A30%20PM%20ETPupuseria%20Do%C3%B1a%20Azucena%2C%208728%20Piney%20Branch%20Rd%2C%20Silver%20Spring%2C%20MD%2020901%20RSVP%20Join%20community%20groups%20%2B%20neighbors%20for%20a%20meet-up%20to%20talk%20about%20the%20Eastern%20Silver%20Spring%20Communities%20Plan%21%20This%20plan%20will%20update%20local%20recommendations%20around%20housing%2C%20small%20businesses%2C%20safe%20streets%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.smartergrowth.net%2Fevent%2Feastern-silver-spring-plan-community-meet-up-dec-8-2026%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-ec83e5fb41e1&location=Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Eastern%20Silver%20Spring%20Plan%20Community%20Meet-Up%21&startdt=2026-12-08T17%3A30%3A00-05%3A00&enddt=2026-12-08T19%3A30%3A00-05%3A00&allday=false&body=Tuesday%2C%20December%208%2C%202026%205%3A30%20PM%20%E2%80%93%207%3A30%20PM%20ETPupuseria%20Do%C3%B1a%20Azucena%2C%208728%20Piney%20Branch%20Rd%2C%20Silver%20Spring%2C%20MD%2020901%20RSVP%20Join%20community%20groups%20%2B%20neighbors%20for%20a%20meet-up%20to%20talk%20about%20the%20Eastern%20Silver%20Spring%20Communities%20Plan%21%20This%20plan%20will%20update%20local%20recommendations%20around%20housing%2C%20small%20businesses%2C%20safe%20streets%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.smartergrowth.net%2Fevent%2Feastern-silver-spring-plan-community-meet-up-dec-8-2026%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-ec83e5fb41e1&location=Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Eastern%20Silver%20Spring%20Plan%20Community%20Meet-Up%21&startdt=2026-12-08T17%3A30%3A00-05%3A00&enddt=2026-12-08T19%3A30%3A00-05%3A00&allday=false&body=Tuesday%2C%20December%208%2C%202026%205%3A30%20PM%20%E2%80%93%207%3A30%20PM%20ETPupuseria%20Do%C3%B1a%20Azucena%2C%208728%20Piney%20Branch%20Rd%2C%20Silver%20Spring%2C%20MD%2020901%20RSVP%20Join%20community%20groups%20%2B%20neighbors%20for%20a%20meet-up%20to%20talk%20about%20the%20Eastern%20Silver%20Spring%20Communities%20Plan%21%20This%20plan%20will%20update%20local%20recommendations%20around%20housing%2C%20small%20businesses%2C%20safe%20streets%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.smartergrowth.net%2Fevent%2Feastern-silver-spring-plan-community-meet-up-dec-8-2026%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-ec83e5fb41e1&location=Washington%2C%20DC"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Eastern Silver Spring Plan Community Meet-Up!",
+    "startDate": "2026-12-08T17:30:00-05:00",
+    "endDate": "2026-12-08T19:30:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Washington, DC",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Coalition for Smarter Growth"
+    },
+    "url": "https://www.smartergrowth.net/event/eastern-silver-spring-plan-community-meet-up-dec-8-2026/",
+    "description": "Tuesday, December 8, 2026 5:30 PM – 7:30 PM ETPupuseria Doña Azucena, 8728 Piney Branch Rd, Silver Spring, MD 20901 RSVP Join community groups + neighbors for a meet-up to talk about the Eastern Silver Spring Communities Plan! This plan will update local recommendations around housing, small businesses, safe streets…"
+   }
+  },
+  {
    "id": "e3ebd10d292a",
    "title": "2nd Annual Food and Agriculture Policy Week",
    "start_date": "2026-12-08",
@@ -2235,13 +2309,13 @@
    "title": "Strengthening collective security and nuclear deterrence in the Pacific",
    "start_date": "2026-12-09",
    "end_date": "2026-12-09",
-   "start_time": "14:00",
+   "start_time": "15:00",
    "end_time": "16:15",
    "all_day": false,
-   "start": "2026-12-09T14:00:00-05:00",
+   "start": "2026-12-09T15:00:00-05:00",
    "end": "2026-12-09T16:15:00-05:00",
    "timezone": "America/New_York",
-   "when": "Wednesday, Dec. 9, 2–4:15 p.m.",
+   "when": "Wednesday, Dec. 9, 3–4:15 p.m.",
    "venue": "Atlantic Council Headquarters",
    "address": "1400 L Street NW • Floor 11, Washington, DC",
    "city": "Washington, DC",
@@ -2257,7 +2331,7 @@
    "segment_names": [],
    "tln_pick": false,
    "first_seen": "2026-12-02",
-   "last_updated": "2026-12-02",
+   "last_updated": "2026-12-05",
    "group": "December 2026",
    "badge": {
     "month": "Dec",
@@ -2267,14 +2341,14 @@
    "links": {
     "page": "https://thelocalnational.com/conferences/#e-15a76dfd8d4f",
     "ics": "https://calendar.thelocalnational.com/events/15a76dfd8d4f.ics",
-    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Strengthening%20collective%20security%20and%20nuclear%20deterrence%20in%20the%20Pacific&dates=20261209T140000%2F20261209T161500&details=Experts%20explore%20a%20multilateral%20security%20architecture%20for%20Pacific%20allies%20and%20partners.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fstrengthening-collective-security-and-nuclear-deterrence-in-the-pacific%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-15a76dfd8d4f&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC&ctz=America%2FNew_York",
-    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Strengthening%20collective%20security%20and%20nuclear%20deterrence%20in%20the%20Pacific&startdt=2026-12-09T14%3A00%3A00-05%3A00&enddt=2026-12-09T16%3A15%3A00-05%3A00&allday=false&body=Experts%20explore%20a%20multilateral%20security%20architecture%20for%20Pacific%20allies%20and%20partners.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fstrengthening-collective-security-and-nuclear-deterrence-in-the-pacific%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-15a76dfd8d4f&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC",
-    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Strengthening%20collective%20security%20and%20nuclear%20deterrence%20in%20the%20Pacific&startdt=2026-12-09T14%3A00%3A00-05%3A00&enddt=2026-12-09T16%3A15%3A00-05%3A00&allday=false&body=Experts%20explore%20a%20multilateral%20security%20architecture%20for%20Pacific%20allies%20and%20partners.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fstrengthening-collective-security-and-nuclear-deterrence-in-the-pacific%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-15a76dfd8d4f&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC"
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Strengthening%20collective%20security%20and%20nuclear%20deterrence%20in%20the%20Pacific&dates=20261209T150000%2F20261209T161500&details=Experts%20explore%20a%20multilateral%20security%20architecture%20for%20Pacific%20allies%20and%20partners.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fstrengthening-collective-security-and-nuclear-deterrence-in-the-pacific%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-15a76dfd8d4f&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Strengthening%20collective%20security%20and%20nuclear%20deterrence%20in%20the%20Pacific&startdt=2026-12-09T15%3A00%3A00-05%3A00&enddt=2026-12-09T16%3A15%3A00-05%3A00&allday=false&body=Experts%20explore%20a%20multilateral%20security%20architecture%20for%20Pacific%20allies%20and%20partners.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fstrengthening-collective-security-and-nuclear-deterrence-in-the-pacific%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-15a76dfd8d4f&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Strengthening%20collective%20security%20and%20nuclear%20deterrence%20in%20the%20Pacific&startdt=2026-12-09T15%3A00%3A00-05%3A00&enddt=2026-12-09T16%3A15%3A00-05%3A00&allday=false&body=Experts%20explore%20a%20multilateral%20security%20architecture%20for%20Pacific%20allies%20and%20partners.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Fstrengthening-collective-security-and-nuclear-deterrence-in-the-pacific%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-15a76dfd8d4f&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC"
    },
    "schema": {
     "@type": "Event",
     "name": "Strengthening collective security and nuclear deterrence in the Pacific",
-    "startDate": "2026-12-09T14:00:00-05:00",
+    "startDate": "2026-12-09T15:00:00-05:00",
     "endDate": "2026-12-09T16:15:00-05:00",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -2720,6 +2794,80 @@
     },
     "url": "https://www.udc.edu/events/",
     "description": "The Place-Based Professional Learning Community (PLC) aims to create a cross-sector coalition of leaders working towards improving long-term outcomes for children and their families. Through school and neighborhood collaboration, participants will be equipped with tools and resources to deeply partner with their…"
+   }
+  },
+  {
+   "id": "476d34fa1656",
+   "title": "Local Innovations for Homelessness and Substance Use",
+   "start_date": "2026-12-15",
+   "end_date": "2026-12-15",
+   "start_time": "13:00",
+   "end_time": "14:00",
+   "all_day": false,
+   "start": "2026-12-15T13:00:00-05:00",
+   "end": "2026-12-15T14:00:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Tuesday, Dec. 15, 1–2 p.m.",
+   "venue": "",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "Washington, DC",
+   "organizer": "Urban Institute",
+   "format": "unknown",
+   "format_label": "",
+   "cost": "",
+   "summary": "Communities across the country are facing the intersecting challenges of homelessness, substance use, and unmet behavioral health needs. People with complex needs often cycle among the streets, shelters, hospitals, crisis facilities, and jails without receiving the coordinated support they need to help them stabilize…",
+   "event_url": "https://www.urban.org/events/local-innovations-homelessness-and-substance-use",
+   "registration_url": "",
+   "segments": [
+    "housing",
+    "transit",
+    "health"
+   ],
+   "segment_names": [
+    "Housing",
+    "Transit",
+    "Health"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-05",
+   "last_updated": "2026-12-05",
+   "group": "December 2026",
+   "badge": {
+    "month": "Dec",
+    "day": "15",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-476d34fa1656",
+    "ics": "https://calendar.thelocalnational.com/events/476d34fa1656.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Local%20Innovations%20for%20Homelessness%20and%20Substance%20Use&dates=20261215T130000%2F20261215T140000&details=Communities%20across%20the%20country%20are%20facing%20the%20intersecting%20challenges%20of%20homelessness%2C%20substance%20use%2C%20and%20unmet%20behavioral%20health%20needs.%20People%20with%20complex%20needs%20often%20cycle%20among%20the%20streets%2C%20shelters%2C%20hospitals%2C%20crisis%20facilities%2C%20and%20jails%20without%20receiving%20the%20coordinated%20support%20they%20need%20to%20help%20them%20stabilize%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Flocal-innovations-homelessness-and-substance-use%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-476d34fa1656&location=Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Local%20Innovations%20for%20Homelessness%20and%20Substance%20Use&startdt=2026-12-15T13%3A00%3A00-05%3A00&enddt=2026-12-15T14%3A00%3A00-05%3A00&allday=false&body=Communities%20across%20the%20country%20are%20facing%20the%20intersecting%20challenges%20of%20homelessness%2C%20substance%20use%2C%20and%20unmet%20behavioral%20health%20needs.%20People%20with%20complex%20needs%20often%20cycle%20among%20the%20streets%2C%20shelters%2C%20hospitals%2C%20crisis%20facilities%2C%20and%20jails%20without%20receiving%20the%20coordinated%20support%20they%20need%20to%20help%20them%20stabilize%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Flocal-innovations-homelessness-and-substance-use%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-476d34fa1656&location=Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Local%20Innovations%20for%20Homelessness%20and%20Substance%20Use&startdt=2026-12-15T13%3A00%3A00-05%3A00&enddt=2026-12-15T14%3A00%3A00-05%3A00&allday=false&body=Communities%20across%20the%20country%20are%20facing%20the%20intersecting%20challenges%20of%20homelessness%2C%20substance%20use%2C%20and%20unmet%20behavioral%20health%20needs.%20People%20with%20complex%20needs%20often%20cycle%20among%20the%20streets%2C%20shelters%2C%20hospitals%2C%20crisis%20facilities%2C%20and%20jails%20without%20receiving%20the%20coordinated%20support%20they%20need%20to%20help%20them%20stabilize%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Flocal-innovations-homelessness-and-substance-use%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-476d34fa1656&location=Washington%2C%20DC"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Local Innovations for Homelessness and Substance Use",
+    "startDate": "2026-12-15T13:00:00-05:00",
+    "endDate": "2026-12-15T14:00:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Washington, DC",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Urban Institute"
+    },
+    "url": "https://www.urban.org/events/local-innovations-homelessness-and-substance-use",
+    "description": "Communities across the country are facing the intersecting challenges of homelessness, substance use, and unmet behavioral health needs. People with complex needs often cycle among the streets, shelters, hospitals, crisis facilities, and jails without receiving the coordinated support they need to help them stabilize…"
    }
   },
   {
@@ -3813,16 +3961,16 @@
    "start_date": "2027-03-13",
    "end_date": "2027-03-13",
    "start_time": "10:00",
-   "end_time": "16:00",
+   "end_time": "15:00",
    "all_day": false,
    "start": "2027-03-13T10:00:00-05:00",
-   "end": "2027-03-13T16:00:00-05:00",
+   "end": "2027-03-13T15:00:00-05:00",
    "timezone": "America/New_York",
-   "when": "Saturday, March 13, 2027, 10 a.m. to 4 p.m.",
-   "venue": "UDC Building 56, Heritage Hall",
+   "when": "Saturday, March 13, 2027, 10 a.m. to 3 p.m.",
+   "venue": "UDC Building 38, Room 203 - Windows Lounge",
    "address": "",
    "city": "Washington, DC",
-   "location": "UDC Building 56, Heritage Hall",
+   "location": "UDC Building 38, Room 203 - Windows Lounge",
    "organizer": "University of the District of Columbia",
    "format": "in-person",
    "format_label": "In person",
@@ -3838,7 +3986,7 @@
    ],
    "tln_pick": true,
    "first_seen": "2026-11-29",
-   "last_updated": "2026-12-04",
+   "last_updated": "2026-12-05",
    "group": "March 2027",
    "badge": {
     "month": "Mar",
@@ -3848,20 +3996,20 @@
    "links": {
     "page": "https://thelocalnational.com/conferences/#e-89f8f3f5118c",
     "ics": "https://calendar.thelocalnational.com/events/89f8f3f5118c.ics",
-    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Youth%20Leadership%20Convening&dates=20270313T100000%2F20270313T160000&details=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2056%2C%20Heritage%20Hall&ctz=America%2FNew_York",
-    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Youth%20Leadership%20Convening&startdt=2027-03-13T10%3A00%3A00-05%3A00&enddt=2027-03-13T16%3A00%3A00-05%3A00&allday=false&body=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2056%2C%20Heritage%20Hall",
-    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Youth%20Leadership%20Convening&startdt=2027-03-13T10%3A00%3A00-05%3A00&enddt=2027-03-13T16%3A00%3A00-05%3A00&allday=false&body=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2056%2C%20Heritage%20Hall"
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Youth%20Leadership%20Convening&dates=20270313T100000%2F20270313T150000&details=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2038%2C%20Room%20203%20-%20Windows%20Lounge&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Youth%20Leadership%20Convening&startdt=2027-03-13T10%3A00%3A00-05%3A00&enddt=2027-03-13T15%3A00%3A00-05%3A00&allday=false&body=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2038%2C%20Room%20203%20-%20Windows%20Lounge",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Youth%20Leadership%20Convening&startdt=2027-03-13T10%3A00%3A00-05%3A00&enddt=2027-03-13T15%3A00%3A00-05%3A00&allday=false&body=The%20Youth%20Leadership%20Convening%20is%20an%20annual%20convening%20of%20youth%20leaders%20%2814-24%29%20from%20across%20the%20DMV%20who%20come%20together%20to%20share%20research%2C%20creative%20work%2C%20advocacy%2C%20and%20resources%20and%20to%20network%20with%20each%20other.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.udc.edu%2Fevents%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-89f8f3f5118c&location=UDC%20Building%2038%2C%20Room%20203%20-%20Windows%20Lounge"
    },
    "schema": {
     "@type": "Event",
     "name": "Youth Leadership Convening",
     "startDate": "2027-03-13T10:00:00-05:00",
-    "endDate": "2027-03-13T16:00:00-05:00",
+    "endDate": "2027-03-13T15:00:00-05:00",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
      "@type": "Place",
-     "name": "UDC Building 56, Heritage Hall",
+     "name": "UDC Building 38, Room 203 - Windows Lounge",
      "address": {
       "@type": "PostalAddress",
       "addressLocality": "Washington",

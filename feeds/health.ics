@@ -215,6 +215,31 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:476d34fa1656@thelocalnational.com
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261215T130000
+DTEND;TZID=America/New_York:20261215T140000
+SUMMARY:Local Innovations for Homelessness and Substance Use
+LOCATION:Washington\, DC
+DESCRIPTION:Communities across the country are facing the intersecting chal
+ lenges of homelessness\, substance use\, and unmet behavioral health needs
+ . People with complex needs often cycle among the streets\, shelters\, hos
+ pitals\, crisis facilities\, and jails without receiving the coordinated s
+ upport they need to help them stabilize…\n\nWhen: Tuesday\, Dec. 15\, 1
+ –2 p.m.\nWhere: Washington\, DC\nOrganizer: Urban Institute\nEvent page:
+  https://www.urban.org/events/local-innovations-homelessness-and-substance
+ -use\n\nListed by The Local National's D.C. Conference Calendar. Confirm d
+ etails with the organizer before you go.\nhttps://thelocalnational.com/con
+ ferences/#e-476d34fa1656
+URL:https://www.urban.org/events/local-innovations-homelessness-and-substan
+ ce-use
+CATEGORIES:Housing,Transit,Health
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:121d3370be6a@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z

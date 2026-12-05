@@ -90,11 +90,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3ec6959aedc4@thelocalnational.com
-DTSTAMP:20261203T120000Z
-LAST-MODIFIED:20261203T120000Z
-SEQUENCE:0
+DTSTAMP:20261205T120000Z
+LAST-MODIFIED:20261205T120000Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20270119T170000
-DTEND;TZID=America/New_York:20270119T200000
+DTEND;TZID=America/New_York:20270119T193000
 SUMMARY:Securing America’s Financial Infrastructure in the Age of AI
 LOCATION:Johns Hopkins Carey Business School\, 100 International Drive\, Ba
  ltimore\, MD\, United States
@@ -103,13 +103,13 @@ DESCRIPTION:AI tools like ARTEX can automate the work of finding and exploi
  inst South Korean banks. Zero-day attacks pose a different challenge: They
   exploit flaws before a fix is available. For this special fireside conver
  sation\, we host a pair of public…\n\nWhen: Tuesday\, Jan. 19\, 2027\, 5
- –8 p.m.\nWhere: Johns Hopkins Carey Business School\, 100 International 
- Drive\, Baltimore\, MD\, United States\nOrganizer: Greater Baltimore Commi
- ttee\nFormat: In person\nEvent page: https://gbc.org/event/securing-americ
- as-financial-infrastructure-in-the-age-of-ai/\n\nListed by The Local Natio
- nal's Baltimore Conference Calendar. Confirm details with the organizer be
- fore you go.\nhttps://thelocalnational.com/conferences/?region=baltimore#e
- -3ec6959aedc4
+ –7:30 p.m.\nWhere: Johns Hopkins Carey Business School\, 100 Internation
+ al Drive\, Baltimore\, MD\, United States\nOrganizer: Greater Baltimore Co
+ mmittee\nFormat: In person\nEvent page: https://gbc.org/event/securing-ame
+ ricas-financial-infrastructure-in-the-age-of-ai/\n\nListed by The Local Na
+ tional's Baltimore Conference Calendar. Confirm details with the organizer
+  before you go.\nhttps://thelocalnational.com/conferences/?region=baltimor
+ e#e-3ec6959aedc4
 URL:https://gbc.org/event/securing-americas-financial-infrastructure-in-the
  -age-of-ai/
 CATEGORIES:Transit,Economy
