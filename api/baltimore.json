@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/?region=baltimore",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-05T06:00:37-05:00",
- "updated_label": "Saturday, Dec. 5, 2026",
- "generated_for": "2026-12-05",
+ "updated": "2026-12-06T06:00:39-05:00",
+ "updated_label": "Sunday, Dec. 6, 2026",
+ "generated_for": "2026-12-06",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -37,7 +37,7 @@
    "kind": "all",
    "feed_name": "The Local National: Baltimore Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 9,
+   "count": 6,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore.ics",
@@ -67,7 +67,7 @@
    "kind": "segment",
    "feed_name": "TLN Baltimore Conferences: Major conferences",
    "description": "Multi-day conferences, conventions and summits.",
-   "count": 4,
+   "count": 2,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-major.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-major.ics",
@@ -172,7 +172,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Health",
    "description": "Health care, public health, hospitals and mental health.",
-   "count": 4,
+   "count": 1,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-health.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-health.ics",
@@ -533,7 +533,7 @@
    "tln_pick": false,
    "first_seen": "2026-12-05",
    "last_updated": "2026-12-05",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "5",

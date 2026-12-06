@@ -2,7 +2,7 @@
  "name": "Baltimore Conference Calendar",
  "publisher": "The Local National",
  "page_url": "https://thelocalnational.com/conferences/?region=baltimore",
- "updated": "2026-12-05T06:00:37-05:00",
+ "updated": "2026-12-06T06:00:39-05:00",
  "calendars": [
   {
    "slug": "all",
@@ -10,7 +10,7 @@
    "kind": "all",
    "feed_name": "The Local National: Baltimore Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 9,
+   "count": 6,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore.ics",
@@ -40,7 +40,7 @@
    "kind": "segment",
    "feed_name": "TLN Baltimore Conferences: Major conferences",
    "description": "Multi-day conferences, conventions and summits.",
-   "count": 4,
+   "count": 2,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-major.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-major.ics",
@@ -145,7 +145,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Health",
    "description": "Health care, public health, hospitals and mental health.",
-   "count": 4,
+   "count": 1,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-health.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-health.ics",
