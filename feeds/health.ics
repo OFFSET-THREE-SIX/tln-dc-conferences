@@ -188,6 +188,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ada2cb7a5058@thelocalnational.com
+DTSTAMP:20261207T120000Z
+LAST-MODIFIED:20261207T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261210T113000
+DTEND;TZID=America/New_York:20261210T123000
+SUMMARY:How will Medicaid work requirements impact workers?
+LOCATION:Washington\, DC
+DESCRIPTION:When: Thursday\, Dec. 10\, 11:30 a.m. to 12:30 p.m.\nWhere: Was
+ hington\, DC\nOrganizer: Brookings Institution\nEvent page: https://www.ha
+ miltonproject.org/event/how-will-medicaid-work-requirements-impact-workers
+ /\n\nListed by The Local National's D.C. Conference Calendar. Confirm deta
+ ils with the organizer before you go.\nhttps://thelocalnational.com/confer
+ ences/#e-ada2cb7a5058
+URL:https://www.hamiltonproject.org/event/how-will-medicaid-work-requiremen
+ ts-impact-workers/
+CATEGORIES:Health
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:8600e6ef1688@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
