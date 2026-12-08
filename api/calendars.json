@@ -2,7 +2,7 @@
  "name": "D.C. Conference Calendar",
  "publisher": "The Local National",
  "page_url": "https://thelocalnational.com/conferences/",
- "updated": "2026-12-07T06:00:51-05:00",
+ "updated": "2026-12-08T06:00:43-05:00",
  "calendars": [
   {
    "slug": "all",
@@ -10,7 +10,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 40,
+   "count": 35,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -145,7 +145,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Health",
    "description": "Health care, public health, hospitals and mental health.",
-   "count": 7,
+   "count": 6,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/health.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/health.ics",
@@ -175,7 +175,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Government and democracy",
    "description": "Elections, democracy, the courts, Congress and city government.",
-   "count": 11,
+   "count": 10,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/governance.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/governance.ics",
