@@ -22,24 +22,24 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3c5e1d9bd285@thelocalnational.com
-DTSTAMP:20261204T120000Z
-LAST-MODIFIED:20261204T120000Z
-SEQUENCE:0
+DTSTAMP:20261209T120000Z
+LAST-MODIFIED:20261209T120000Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261210T140000
-DTEND;TZID=America/New_York:20261210T153000
+DTEND;TZID=America/New_York:20261210T150000
 SUMMARY:War without footprints: Building resilience against proxy warfare
 LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
  shington\, DC
 DESCRIPTION:Experts discuss how proxy warfare by revisionist states such as
   Russia and Iran impacts the resilience of the United States and its allie
  s and partners\, and what can be expected as state-proxy relationships evo
- lve.\n\nWhen: Thursday\, Dec. 10\, 2–3:30 p.m.\nWhere: Atlantic Council 
- Headquarters\, 1400 L Street NW • Floor 11\, Washington\, DC\nOrganizer:
-  Atlantic Council\nFormat: In person\nEvent page: https://www.atlanticcoun
- cil.org/event/war-without-footprints-building-resilience-against-proxy-war
- fare/\n\nListed by The Local National's D.C. Conference Calendar. Confirm 
- details with the organizer before you go.\nhttps://thelocalnational.com/co
- nferences/#e-3c5e1d9bd285
+ lve.\n\nWhen: Thursday\, Dec. 10\, 2–3 p.m.\nWhere: Atlantic Council Hea
+ dquarters\, 1400 L Street NW • Floor 11\, Washington\, DC\nOrganizer: At
+ lantic Council\nFormat: In person\nEvent page: https://www.atlanticcouncil
+ .org/event/war-without-footprints-building-resilience-against-proxy-warfar
+ e/\n\nListed by The Local National's D.C. Conference Calendar. Confirm det
+ ails with the organizer before you go.\nhttps://thelocalnational.com/confe
+ rences/#e-3c5e1d9bd285
 URL:https://www.atlanticcouncil.org/event/war-without-footprints-building-r
  esilience-against-proxy-warfare/
 STATUS:CONFIRMED

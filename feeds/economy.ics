@@ -340,10 +340,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bdd32385ba99@thelocalnational.com
-DTSTAMP:20261201T120000Z
-LAST-MODIFIED:20261201T120000Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261210T093000
+DTSTAMP:20261209T120000Z
+LAST-MODIFIED:20261209T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20261210T090000
 DTEND;TZID=America/New_York:20261210T113000
 SUMMARY:Unlocking US commercial competitiveness in nuclear energy
 LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
@@ -351,13 +351,13 @@ LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
 DESCRIPTION:The Atlantic Council\, in partnership with ClearPath\, is pleas
  ed to host a conference to address US efforts in commercial diplomacy and 
  how those efforts can ensure that energy is a core pillar of US trade prom
- otion.\n\nWhen: Thursday\, Dec. 10\, 9:30–11:30 a.m.\nWhere: Atlantic Co
- uncil Headquarters\, 1400 L Street NW • Floor 11\, Washington\, DC\nOrga
- nizer: Atlantic Council\nFormat: In person\nEvent page: https://www.atlant
- iccouncil.org/event/unlocking-us-commercial-competitiveness-in-nuclear-ene
- rgy/\n\nListed by The Local National's D.C. Conference Calendar. Confirm d
- etails with the organizer before you go.\nhttps://thelocalnational.com/con
- ferences/#e-bdd32385ba99
+ otion.\n\nWhen: Thursday\, Dec. 10\, 9–11:30 a.m.\nWhere: Atlantic Counc
+ il Headquarters\, 1400 L Street NW • Floor 11\, Washington\, DC\nOrganiz
+ er: Atlantic Council\nFormat: In person\nEvent page: https://www.atlanticc
+ ouncil.org/event/unlocking-us-commercial-competitiveness-in-nuclear-energy
+ /\n\nListed by The Local National's D.C. Conference Calendar. Confirm deta
+ ils with the organizer before you go.\nhttps://thelocalnational.com/confer
+ ences/#e-bdd32385ba99
 URL:https://www.atlanticcouncil.org/event/unlocking-us-commercial-competiti
  veness-in-nuclear-energy/
 CATEGORIES:Economy

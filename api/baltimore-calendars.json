@@ -2,7 +2,7 @@
  "name": "Baltimore Conference Calendar",
  "publisher": "The Local National",
  "page_url": "https://thelocalnational.com/conferences/?region=baltimore",
- "updated": "2026-12-08T06:00:43-05:00",
+ "updated": "2026-12-09T06:01:03-05:00",
  "calendars": [
   {
    "slug": "all",
@@ -10,7 +10,7 @@
    "kind": "all",
    "feed_name": "The Local National: Baltimore Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 6,
+   "count": 5,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore.ics",
@@ -25,7 +25,7 @@
    "kind": "segment",
    "feed_name": "TLN Baltimore Conferences: TLN picks",
    "description": "The events we think matter most for The Local National's beat: Baltimore stories that show where national issues are headed.",
-   "count": 2,
+   "count": 1,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-tln-picks.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-tln-picks.ics",
@@ -55,7 +55,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Housing",
    "description": "Housing, homelessness, zoning, rent and development.",
-   "count": 1,
+   "count": 0,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-housing.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-housing.ics",
@@ -130,7 +130,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Transit",
    "description": "Metro, buses, streets, transportation and infrastructure.",
-   "count": 2,
+   "count": 1,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-transit.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-transit.ics",
@@ -160,7 +160,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Economy",
    "description": "Jobs, wages, business, budgets, trade and technology.",
-   "count": 3,
+   "count": 2,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-economy.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-economy.ics",

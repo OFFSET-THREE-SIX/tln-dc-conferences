@@ -2,7 +2,7 @@
  "name": "D.C. Conference Calendar",
  "publisher": "The Local National",
  "page_url": "https://thelocalnational.com/conferences/",
- "updated": "2026-12-08T06:00:43-05:00",
+ "updated": "2026-12-09T06:01:02-05:00",
  "calendars": [
   {
    "slug": "all",
@@ -10,7 +10,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 35,
+   "count": 33,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -55,7 +55,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Housing",
    "description": "Housing, homelessness, zoning, rent and development.",
-   "count": 4,
+   "count": 3,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/housing.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/housing.ics",
@@ -130,7 +130,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Transit",
    "description": "Metro, buses, streets, transportation and infrastructure.",
-   "count": 5,
+   "count": 3,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/transit.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/transit.ics",
@@ -160,7 +160,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Economy",
    "description": "Jobs, wages, business, budgets, trade and technology.",
-   "count": 14,
+   "count": 11,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/economy.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/economy.ics",
@@ -175,7 +175,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Government and democracy",
    "description": "Elections, democracy, the courts, Congress and city government.",
-   "count": 10,
+   "count": 8,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/governance.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/governance.ics",

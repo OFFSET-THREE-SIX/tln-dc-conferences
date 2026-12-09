@@ -971,10 +971,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bdd32385ba99@thelocalnational.com
-DTSTAMP:20261201T120000Z
-LAST-MODIFIED:20261201T120000Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20261210T093000
+DTSTAMP:20261209T120000Z
+LAST-MODIFIED:20261209T120000Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20261210T090000
 DTEND;TZID=America/New_York:20261210T113000
 SUMMARY:Unlocking US commercial competitiveness in nuclear energy
 LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
@@ -982,13 +982,13 @@ LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
 DESCRIPTION:The Atlantic Council\, in partnership with ClearPath\, is pleas
  ed to host a conference to address US efforts in commercial diplomacy and 
  how those efforts can ensure that energy is a core pillar of US trade prom
- otion.\n\nWhen: Thursday\, Dec. 10\, 9:30–11:30 a.m.\nWhere: Atlantic Co
- uncil Headquarters\, 1400 L Street NW • Floor 11\, Washington\, DC\nOrga
- nizer: Atlantic Council\nFormat: In person\nEvent page: https://www.atlant
- iccouncil.org/event/unlocking-us-commercial-competitiveness-in-nuclear-ene
- rgy/\n\nListed by The Local National's D.C. + Baltimore Conference Calenda
- r. Confirm details with the organizer before you go.\nhttps://thelocalnati
- onal.com/conferences/#e-bdd32385ba99
+ otion.\n\nWhen: Thursday\, Dec. 10\, 9–11:30 a.m.\nWhere: Atlantic Counc
+ il Headquarters\, 1400 L Street NW • Floor 11\, Washington\, DC\nOrganiz
+ er: Atlantic Council\nFormat: In person\nEvent page: https://www.atlanticc
+ ouncil.org/event/unlocking-us-commercial-competitiveness-in-nuclear-energy
+ /\n\nListed by The Local National's D.C. + Baltimore Conference Calendar. 
+ Confirm details with the organizer before you go.\nhttps://thelocalnationa
+ l.com/conferences/#e-bdd32385ba99
 URL:https://www.atlanticcouncil.org/event/unlocking-us-commercial-competiti
  veness-in-nuclear-energy/
 CATEGORIES:Economy
@@ -1018,24 +1018,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3c5e1d9bd285@thelocalnational.com
-DTSTAMP:20261204T120000Z
-LAST-MODIFIED:20261204T120000Z
-SEQUENCE:0
+DTSTAMP:20261209T120000Z
+LAST-MODIFIED:20261209T120000Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261210T140000
-DTEND;TZID=America/New_York:20261210T153000
+DTEND;TZID=America/New_York:20261210T150000
 SUMMARY:War without footprints: Building resilience against proxy warfare
 LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
  shington\, DC
 DESCRIPTION:Experts discuss how proxy warfare by revisionist states such as
   Russia and Iran impacts the resilience of the United States and its allie
  s and partners\, and what can be expected as state-proxy relationships evo
- lve.\n\nWhen: Thursday\, Dec. 10\, 2–3:30 p.m.\nWhere: Atlantic Council 
- Headquarters\, 1400 L Street NW • Floor 11\, Washington\, DC\nOrganizer:
-  Atlantic Council\nFormat: In person\nEvent page: https://www.atlanticcoun
- cil.org/event/war-without-footprints-building-resilience-against-proxy-war
- fare/\n\nListed by The Local National's D.C. + Baltimore Conference Calend
- ar. Confirm details with the organizer before you go.\nhttps://thelocalnat
- ional.com/conferences/#e-3c5e1d9bd285
+ lve.\n\nWhen: Thursday\, Dec. 10\, 2–3 p.m.\nWhere: Atlantic Council Hea
+ dquarters\, 1400 L Street NW • Floor 11\, Washington\, DC\nOrganizer: At
+ lantic Council\nFormat: In person\nEvent page: https://www.atlanticcouncil
+ .org/event/war-without-footprints-building-resilience-against-proxy-warfar
+ e/\n\nListed by The Local National's D.C. + Baltimore Conference Calendar.
+  Confirm details with the organizer before you go.\nhttps://thelocalnation
+ al.com/conferences/#e-3c5e1d9bd285
 URL:https://www.atlanticcouncil.org/event/war-without-footprints-building-r
  esilience-against-proxy-warfare/
 STATUS:CONFIRMED
@@ -1219,6 +1219,49 @@ DESCRIPTION:For the last 40 years\, the Low-Income Housing Tax Credit (LIHT
 URL:https://bipartisanpolicy.org/event/strengthening-the-low-income-housing
  -tax-credit-challenges-and-solutions/
 CATEGORIES:Housing,Economy,Government and democracy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6f768936d232@thelocalnational.com
+DTSTAMP:20261209T120000Z
+LAST-MODIFIED:20261209T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261216T083000
+DTEND;TZID=America/New_York:20261216T091500
+SUMMARY:Rescuing the American Dream: A Conversation with Senator Rick Scott
+LOCATION:American Enterprise Institute
+DESCRIPTION:The AEI calendar feed doesn't say whether this is in person\; s
+ ome AEI events are online only\, so check the event page.\n\nWhen: Wednesd
+ ay\, Dec. 16\, 8:30–9:15 a.m.\nWhere: American Enterprise Institute\nOrg
+ anizer: American Enterprise Institute\nEvent page: https://www.aei.org/eve
+ nts/rescuing-the-american-dream-a-conversation-with-senator-rick-scott/\n\
+ nListed by The Local National's D.C. + Baltimore Conference Calendar. Conf
+ irm details with the organizer before you go.\nhttps://thelocalnational.co
+ m/conferences/#e-6f768936d232
+URL:https://www.aei.org/events/rescuing-the-american-dream-a-conversation-w
+ ith-senator-rick-scott/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0bb5fd2a6d22@thelocalnational.com
+DTSTAMP:20261209T120000Z
+LAST-MODIFIED:20261209T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261217T093000
+DTEND;TZID=America/New_York:20261217T113000
+SUMMARY:Stablecoins: What purpose are they serving and what happens if they
+  go awry?
+LOCATION:Washington\, DC
+DESCRIPTION:When: Thursday\, Dec. 17\, 9:30 a.m.\nWhere: Washington\, DC\nO
+ rganizer: Brookings Institution\nEvent page: https://www.brookings.edu/eve
+ nts/stablecoins-what-purpose-are-they-serving-and-what-happens-if-they-go-
+ awry/\n\nListed by The Local National's D.C. + Baltimore Conference Calend
+ ar. Confirm details with the organizer before you go.\nhttps://thelocalnat
+ ional.com/conferences/#e-0bb5fd2a6d22
+URL:https://www.brookings.edu/events/stablecoins-what-purpose-are-they-serv
+ ing-and-what-happens-if-they-go-awry/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
