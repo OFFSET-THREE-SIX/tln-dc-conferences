@@ -2,7 +2,7 @@
  "name": "Baltimore Conference Calendar",
  "publisher": "The Local National",
  "page_url": "https://thelocalnational.com/conferences/?region=baltimore",
- "updated": "2026-12-09T06:01:03-05:00",
+ "updated": "2026-12-10T06:00:50-05:00",
  "calendars": [
   {
    "slug": "all",
@@ -10,7 +10,7 @@
    "kind": "all",
    "feed_name": "The Local National: Baltimore Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 5,
+   "count": 6,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore.ics",
@@ -25,7 +25,7 @@
    "kind": "segment",
    "feed_name": "TLN Baltimore Conferences: TLN picks",
    "description": "The events we think matter most for The Local National's beat: Baltimore stories that show where national issues are headed.",
-   "count": 1,
+   "count": 2,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-tln-picks.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-tln-picks.ics",
@@ -175,7 +175,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Government and democracy",
    "description": "Elections, democracy, the courts, Congress and city government.",
-   "count": 0,
+   "count": 1,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-governance.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-governance.ics",

@@ -1172,12 +1172,38 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:476d34fa1656@thelocalnational.com
-DTSTAMP:20261205T120000Z
-LAST-MODIFIED:20261205T120000Z
+UID:9be5b38dc451@thelocalnational.com
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
 SEQUENCE:0
+DTSTART;TZID=America/New_York:20261215T090000
+DTEND;TZID=America/New_York:20261215T100000
+SUMMARY:Legislative Priorities Briefing
+LOCATION:Greater Baltimore Committee\, 111 South Calvert Street\, Baltimore
+ \, MD\, 21202\, United States
+DESCRIPTION:With the 2027 Maryland General Assembly session fast approachin
+ g\, we invite you to convene with regional policy leaders for a timely upd
+ ate. Join GBC staff on Tuesday\, December 15 for a focused discussion on t
+ he status of GBC’s legislative priorities and key policy items for the 2
+ 027 legislative session in Annapolis.\n\nWhen: Tuesday\, Dec. 15\, 9–10 
+ a.m.\nWhere: Greater Baltimore Committee\, 111 South Calvert Street\, Balt
+ imore\, MD\, 21202\, United States\nOrganizer: Greater Baltimore Committee
+ \nFormat: In person\nEvent page: https://gbc.org/event/legislative-priorit
+ ies-briefing/\n\nListed by The Local National's D.C. + Baltimore Conferenc
+ e Calendar. Confirm details with the organizer before you go.\nhttps://the
+ localnational.com/conferences/?region=baltimore#e-9be5b38dc451
+URL:https://gbc.org/event/legislative-priorities-briefing/
+CATEGORIES:TLN picks,Government and democracy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:476d34fa1656@thelocalnational.com
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261215T130000
-DTEND;TZID=America/New_York:20261215T140000
+DTEND;TZID=America/New_York:20261215T141500
 SUMMARY:Local Innovations for Homelessness and Substance Use
 LOCATION:Washington\, DC
 DESCRIPTION:Communities across the country are facing the intersecting chal
@@ -1185,11 +1211,11 @@ DESCRIPTION:Communities across the country are facing the intersecting chal
  . People with complex needs often cycle among the streets\, shelters\, hos
  pitals\, crisis facilities\, and jails without receiving the coordinated s
  upport they need to help them stabilize…\n\nWhen: Tuesday\, Dec. 15\, 1
- –2 p.m.\nWhere: Washington\, DC\nOrganizer: Urban Institute\nEvent page:
-  https://www.urban.org/events/local-innovations-homelessness-and-substance
- -use\n\nListed by The Local National's D.C. + Baltimore Conference Calenda
- r. Confirm details with the organizer before you go.\nhttps://thelocalnati
- onal.com/conferences/#e-476d34fa1656
+ –2:15 p.m.\nWhere: Washington\, DC\nOrganizer: Urban Institute\nEvent pa
+ ge: https://www.urban.org/events/local-innovations-homelessness-and-substa
+ nce-use\n\nListed by The Local National's D.C. + Baltimore Conference Cale
+ ndar. Confirm details with the organizer before you go.\nhttps://thelocaln
+ ational.com/conferences/#e-476d34fa1656
 URL:https://www.urban.org/events/local-innovations-homelessness-and-substan
  ce-use
 CATEGORIES:Housing,Transit,Health
@@ -1364,6 +1390,32 @@ DESCRIPTION:The Mid-Atlantic Nursery Trade Show (MANTS) is one of the horti
  calnational.com/conferences/?region=baltimore#e-493ef4666a76
 URL:https://www.bccenter.org/events/2027/mid-atlantic-nursery-trade-show
 CATEGORIES:Major conferences,Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3a1b46420030@thelocalnational.com
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270115T080000
+DTEND;TZID=America/New_York:20270115T183000
+SUMMARY:2027 Environmental Justice Symposium
+LOCATION:Law School\, 2000 H St NW\, Washington DC 20052
+DESCRIPTION:At a time of rapid change in environmental law and policy\, the
+  fight for environmental justice has never been more urgent. Join environm
+ ental\, energy\, and resources practitioners for the Environmental Justice
+  Symposium\, hosted by the ABA Section of Environment\, Energy\, and Resou
+ rces. Register for the Event Here\n\nWhen: Friday\, Jan. 15\, 2027\, 8 a.m
+ . to 6:30 p.m.\nWhere: Law School\, 2000 H St NW\, Washington DC 20052\nOr
+ ganizer: George Washington University\nFormat: In person\nEvent page: http
+ s://calendar.gwu.edu/event/2027-environmental-justice-symposium\nRegister:
+  https://events.americanbar.org/event/c2f7849f-b7c8-4ace-bd67-43262c857397
+ /summary\n\nListed by The Local National's D.C. + Baltimore Conference Cal
+ endar. Confirm details with the organizer before you go.\nhttps://thelocal
+ national.com/conferences/#e-3a1b46420030
+URL:https://calendar.gwu.edu/event/2027-environmental-justice-symposium
+CATEGORIES:Health
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1740,6 +1792,34 @@ DESCRIPTION:The Youth Leadership Convening is an annual convening of youth
  #e-89f8f3f5118c
 URL:https://www.udc.edu/events/
 CATEGORIES:TLN picks
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a09a14d0a9cb@thelocalnational.com
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270402
+SUMMARY:OSCON 2027: GW's Third Annual Open Source Conference
+LOCATION:University Student Center\, 800 21st Street NW\, Washington DC 200
+ 52
+DESCRIPTION:Hosted by the GW Open Source Program Office (OSPO)\, this two-d
+ ay conference brings together students\, faculty\, and staff passionate ab
+ out open-source software\, with guests from Washington\, DC and beyond. Wh
+ ether you’re an experienced contributor or just beginning\, this event o
+ ffers a platform to learn\, share\, and…\n\nWhen: March 31–April 1\, 2
+ 027\nWhere: University Student Center\, 800 21st Street NW\, Washington DC
+  20052\nOrganizer: George Washington University\nFormat: In person\nEvent 
+ page: https://calendar.gwu.edu/event/oscon-2027-gw039s-third-annual-open-s
+ ource-conference\nRegister: https://ospo.gwu.edu/open-source-conference-gw
+ -oscon-2027\n\nListed by The Local National's D.C. + Baltimore Conference 
+ Calendar. Confirm details with the organizer before you go.\nhttps://thelo
+ calnational.com/conferences/#e-a09a14d0a9cb
+URL:https://calendar.gwu.edu/event/oscon-2027-gw039s-third-annual-open-sour
+ ce-conference
+CATEGORIES:Major conferences,Schools
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

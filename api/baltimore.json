@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/?region=baltimore",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-09T06:01:03-05:00",
- "updated_label": "Wednesday, Dec. 9, 2026",
- "generated_for": "2026-12-09",
+ "updated": "2026-12-10T06:00:50-05:00",
+ "updated_label": "Thursday, Dec. 10, 2026",
+ "generated_for": "2026-12-10",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -37,7 +37,7 @@
    "kind": "all",
    "feed_name": "The Local National: Baltimore Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 5,
+   "count": 6,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore.ics",
@@ -52,7 +52,7 @@
    "kind": "segment",
    "feed_name": "TLN Baltimore Conferences: TLN picks",
    "description": "The events we think matter most for The Local National's beat: Baltimore stories that show where national issues are headed.",
-   "count": 1,
+   "count": 2,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-tln-picks.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-tln-picks.ics",
@@ -202,7 +202,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Government and democracy",
    "description": "Elections, democracy, the courts, Congress and city government.",
-   "count": 0,
+   "count": 1,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-governance.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-governance.ics",
@@ -791,6 +791,78 @@
     },
     "url": "https://www.bccenter.org/events/2026/baltimore-city-public-school-choice-fair",
     "description": "Annual School Choice Fair The kickoff for this year’s Middle & High School Choice process, starts with the Annual School Choice Fair that is scheduled to be held at the Baltimore Convention Center on December 12, 2026."
+   }
+  },
+  {
+   "id": "9be5b38dc451",
+   "title": "Legislative Priorities Briefing",
+   "start_date": "2026-12-15",
+   "end_date": "2026-12-15",
+   "start_time": "09:00",
+   "end_time": "10:00",
+   "all_day": false,
+   "start": "2026-12-15T09:00:00-05:00",
+   "end": "2026-12-15T10:00:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Tuesday, Dec. 15, 9–10 a.m.",
+   "venue": "Greater Baltimore Committee, 111 South Calvert Street, Baltimore, MD, 21202, United States",
+   "address": "",
+   "city": "Baltimore, MD",
+   "location": "Greater Baltimore Committee, 111 South Calvert Street, Baltimore, MD, 21202, United States",
+   "organizer": "Greater Baltimore Committee",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "With the 2027 Maryland General Assembly session fast approaching, we invite you to convene with regional policy leaders for a timely update. Join GBC staff on Tuesday, December 15 for a focused discussion on the status of GBC’s legislative priorities and key policy items for the 2027 legislative session in Annapolis.",
+   "event_url": "https://gbc.org/event/legislative-priorities-briefing/",
+   "registration_url": "",
+   "segments": [
+    "tln-picks",
+    "governance"
+   ],
+   "segment_names": [
+    "TLN picks",
+    "Government and democracy"
+   ],
+   "tln_pick": true,
+   "first_seen": "2026-12-10",
+   "last_updated": "2026-12-10",
+   "group": "December 2026",
+   "badge": {
+    "month": "Dec",
+    "day": "15",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/?region=baltimore#e-9be5b38dc451",
+    "ics": "https://calendar.thelocalnational.com/events/9be5b38dc451.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Legislative%20Priorities%20Briefing&dates=20261215T090000%2F20261215T100000&details=With%20the%202027%20Maryland%20General%20Assembly%20session%20fast%20approaching%2C%20we%20invite%20you%20to%20convene%20with%20regional%20policy%20leaders%20for%20a%20timely%20update.%20Join%20GBC%20staff%20on%20Tuesday%2C%20December%2015%20for%20a%20focused%20discussion%20on%20the%20status%20of%20GBC%E2%80%99s%20legislative%20priorities%20and%20key%20policy%20items%20for%20the%202027%20legislative%20session%20in%20Annapolis.%0A%0AEvent%20page%3A%20https%3A%2F%2Fgbc.org%2Fevent%2Flegislative-priorities-briefing%2F%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-9be5b38dc451&location=Greater%20Baltimore%20Committee%2C%20111%20South%20Calvert%20Street%2C%20Baltimore%2C%20MD%2C%2021202%2C%20United%20States&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Legislative%20Priorities%20Briefing&startdt=2026-12-15T09%3A00%3A00-05%3A00&enddt=2026-12-15T10%3A00%3A00-05%3A00&allday=false&body=With%20the%202027%20Maryland%20General%20Assembly%20session%20fast%20approaching%2C%20we%20invite%20you%20to%20convene%20with%20regional%20policy%20leaders%20for%20a%20timely%20update.%20Join%20GBC%20staff%20on%20Tuesday%2C%20December%2015%20for%20a%20focused%20discussion%20on%20the%20status%20of%20GBC%E2%80%99s%20legislative%20priorities%20and%20key%20policy%20items%20for%20the%202027%20legislative%20session%20in%20Annapolis.%0A%0AEvent%20page%3A%20https%3A%2F%2Fgbc.org%2Fevent%2Flegislative-priorities-briefing%2F%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-9be5b38dc451&location=Greater%20Baltimore%20Committee%2C%20111%20South%20Calvert%20Street%2C%20Baltimore%2C%20MD%2C%2021202%2C%20United%20States",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Legislative%20Priorities%20Briefing&startdt=2026-12-15T09%3A00%3A00-05%3A00&enddt=2026-12-15T10%3A00%3A00-05%3A00&allday=false&body=With%20the%202027%20Maryland%20General%20Assembly%20session%20fast%20approaching%2C%20we%20invite%20you%20to%20convene%20with%20regional%20policy%20leaders%20for%20a%20timely%20update.%20Join%20GBC%20staff%20on%20Tuesday%2C%20December%2015%20for%20a%20focused%20discussion%20on%20the%20status%20of%20GBC%E2%80%99s%20legislative%20priorities%20and%20key%20policy%20items%20for%20the%202027%20legislative%20session%20in%20Annapolis.%0A%0AEvent%20page%3A%20https%3A%2F%2Fgbc.org%2Fevent%2Flegislative-priorities-briefing%2F%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-9be5b38dc451&location=Greater%20Baltimore%20Committee%2C%20111%20South%20Calvert%20Street%2C%20Baltimore%2C%20MD%2C%2021202%2C%20United%20States"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Legislative Priorities Briefing",
+    "startDate": "2026-12-15T09:00:00-05:00",
+    "endDate": "2026-12-15T10:00:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Greater Baltimore Committee, 111 South Calvert Street, Baltimore, MD, 21202, United States",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Baltimore",
+      "addressRegion": "MD",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Greater Baltimore Committee"
+    },
+    "url": "https://gbc.org/event/legislative-priorities-briefing/",
+    "description": "With the 2027 Maryland General Assembly session fast approaching, we invite you to convene with regional policy leaders for a timely update. Join GBC staff on Tuesday, December 15 for a focused discussion on the status of GBC’s legislative priorities and key policy items for the 2027 legislative session in Annapolis."
    }
   },
   {

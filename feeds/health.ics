@@ -237,11 +237,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:476d34fa1656@thelocalnational.com
-DTSTAMP:20261205T120000Z
-LAST-MODIFIED:20261205T120000Z
-SEQUENCE:0
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261215T130000
-DTEND;TZID=America/New_York:20261215T140000
+DTEND;TZID=America/New_York:20261215T141500
 SUMMARY:Local Innovations for Homelessness and Substance Use
 LOCATION:Washington\, DC
 DESCRIPTION:Communities across the country are facing the intersecting chal
@@ -249,14 +249,40 @@ DESCRIPTION:Communities across the country are facing the intersecting chal
  . People with complex needs often cycle among the streets\, shelters\, hos
  pitals\, crisis facilities\, and jails without receiving the coordinated s
  upport they need to help them stabilize…\n\nWhen: Tuesday\, Dec. 15\, 1
- –2 p.m.\nWhere: Washington\, DC\nOrganizer: Urban Institute\nEvent page:
-  https://www.urban.org/events/local-innovations-homelessness-and-substance
- -use\n\nListed by The Local National's D.C. Conference Calendar. Confirm d
- etails with the organizer before you go.\nhttps://thelocalnational.com/con
- ferences/#e-476d34fa1656
+ –2:15 p.m.\nWhere: Washington\, DC\nOrganizer: Urban Institute\nEvent pa
+ ge: https://www.urban.org/events/local-innovations-homelessness-and-substa
+ nce-use\n\nListed by The Local National's D.C. Conference Calendar. Confir
+ m details with the organizer before you go.\nhttps://thelocalnational.com/
+ conferences/#e-476d34fa1656
 URL:https://www.urban.org/events/local-innovations-homelessness-and-substan
  ce-use
 CATEGORIES:Housing,Transit,Health
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3a1b46420030@thelocalnational.com
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270115T080000
+DTEND;TZID=America/New_York:20270115T183000
+SUMMARY:2027 Environmental Justice Symposium
+LOCATION:Law School\, 2000 H St NW\, Washington DC 20052
+DESCRIPTION:At a time of rapid change in environmental law and policy\, the
+  fight for environmental justice has never been more urgent. Join environm
+ ental\, energy\, and resources practitioners for the Environmental Justice
+  Symposium\, hosted by the ABA Section of Environment\, Energy\, and Resou
+ rces. Register for the Event Here\n\nWhen: Friday\, Jan. 15\, 2027\, 8 a.m
+ . to 6:30 p.m.\nWhere: Law School\, 2000 H St NW\, Washington DC 20052\nOr
+ ganizer: George Washington University\nFormat: In person\nEvent page: http
+ s://calendar.gwu.edu/event/2027-environmental-justice-symposium\nRegister:
+  https://events.americanbar.org/event/c2f7849f-b7c8-4ace-bd67-43262c857397
+ /summary\n\nListed by The Local National's D.C. Conference Calendar. Confi
+ rm details with the organizer before you go.\nhttps://thelocalnational.com
+ /conferences/#e-3a1b46420030
+URL:https://calendar.gwu.edu/event/2027-environmental-justice-symposium
+CATEGORIES:Health
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

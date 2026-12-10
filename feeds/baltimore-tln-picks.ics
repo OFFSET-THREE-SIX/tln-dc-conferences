@@ -90,4 +90,30 @@ CATEGORIES:TLN picks,Schools
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:9be5b38dc451@thelocalnational.com
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261215T090000
+DTEND;TZID=America/New_York:20261215T100000
+SUMMARY:Legislative Priorities Briefing
+LOCATION:Greater Baltimore Committee\, 111 South Calvert Street\, Baltimore
+ \, MD\, 21202\, United States
+DESCRIPTION:With the 2027 Maryland General Assembly session fast approachin
+ g\, we invite you to convene with regional policy leaders for a timely upd
+ ate. Join GBC staff on Tuesday\, December 15 for a focused discussion on t
+ he status of GBC’s legislative priorities and key policy items for the 2
+ 027 legislative session in Annapolis.\n\nWhen: Tuesday\, Dec. 15\, 9–10 
+ a.m.\nWhere: Greater Baltimore Committee\, 111 South Calvert Street\, Balt
+ imore\, MD\, 21202\, United States\nOrganizer: Greater Baltimore Committee
+ \nFormat: In person\nEvent page: https://gbc.org/event/legislative-priorit
+ ies-briefing/\n\nListed by The Local National's Baltimore Conference Calen
+ dar. Confirm details with the organizer before you go.\nhttps://thelocalna
+ tional.com/conferences/?region=baltimore#e-9be5b38dc451
+URL:https://gbc.org/event/legislative-priorities-briefing/
+CATEGORIES:TLN picks,Government and democracy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

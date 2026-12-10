@@ -262,4 +262,32 @@ CATEGORIES:Major conferences,Government and democracy
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:a09a14d0a9cb@thelocalnational.com
+DTSTAMP:20261210T120000Z
+LAST-MODIFIED:20261210T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270402
+SUMMARY:OSCON 2027: GW's Third Annual Open Source Conference
+LOCATION:University Student Center\, 800 21st Street NW\, Washington DC 200
+ 52
+DESCRIPTION:Hosted by the GW Open Source Program Office (OSPO)\, this two-d
+ ay conference brings together students\, faculty\, and staff passionate ab
+ out open-source software\, with guests from Washington\, DC and beyond. Wh
+ ether you’re an experienced contributor or just beginning\, this event o
+ ffers a platform to learn\, share\, and…\n\nWhen: March 31–April 1\, 2
+ 027\nWhere: University Student Center\, 800 21st Street NW\, Washington DC
+  20052\nOrganizer: George Washington University\nFormat: In person\nEvent 
+ page: https://calendar.gwu.edu/event/oscon-2027-gw039s-third-annual-open-s
+ ource-conference\nRegister: https://ospo.gwu.edu/open-source-conference-gw
+ -oscon-2027\n\nListed by The Local National's D.C. Conference Calendar. Co
+ nfirm details with the organizer before you go.\nhttps://thelocalnational.
+ com/conferences/#e-a09a14d0a9cb
+URL:https://calendar.gwu.edu/event/oscon-2027-gw039s-third-annual-open-sour
+ ce-conference
+CATEGORIES:Major conferences,Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

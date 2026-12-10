@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-09T06:01:02-05:00",
- "updated_label": "Wednesday, Dec. 9, 2026",
- "generated_for": "2026-12-09",
+ "updated": "2026-12-10T06:00:50-05:00",
+ "updated_label": "Thursday, Dec. 10, 2026",
+ "generated_for": "2026-12-10",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -37,7 +37,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 33,
+   "count": 30,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -67,7 +67,7 @@
    "kind": "segment",
    "feed_name": "TLN D.C. Conferences: Major conferences",
    "description": "Multi-day conferences, conventions and summits.",
-   "count": 9,
+   "count": 10,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/major.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/major.ics",
@@ -97,7 +97,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Schools",
    "description": "Schools, education policy, students and teachers.",
-   "count": 4,
+   "count": 5,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/schools.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/schools.ics",
@@ -142,7 +142,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Public safety",
    "description": "Public safety, policing, crime, courts and criminal justice.",
-   "count": 1,
+   "count": 0,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/public-safety.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/public-safety.ics",
@@ -2062,7 +2062,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "9",
@@ -2131,7 +2131,7 @@
    "tln_pick": false,
    "first_seen": "2026-12-04",
    "last_updated": "2026-12-04",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "9",
@@ -2196,7 +2196,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "9",
@@ -2266,7 +2266,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "9",
@@ -2332,7 +2332,7 @@
    "tln_pick": false,
    "first_seen": "2026-12-02",
    "last_updated": "2026-12-05",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "9",
@@ -2871,12 +2871,12 @@
    "start_date": "2026-12-15",
    "end_date": "2026-12-15",
    "start_time": "13:00",
-   "end_time": "14:00",
+   "end_time": "14:15",
    "all_day": false,
    "start": "2026-12-15T13:00:00-05:00",
-   "end": "2026-12-15T14:00:00-05:00",
+   "end": "2026-12-15T14:15:00-05:00",
    "timezone": "America/New_York",
-   "when": "Tuesday, Dec. 15, 1–2 p.m.",
+   "when": "Tuesday, Dec. 15, 1–2:15 p.m.",
    "venue": "",
    "address": "",
    "city": "Washington, DC",
@@ -2900,7 +2900,7 @@
    ],
    "tln_pick": false,
    "first_seen": "2026-12-05",
-   "last_updated": "2026-12-05",
+   "last_updated": "2026-12-10",
    "group": "December 2026",
    "badge": {
     "month": "Dec",
@@ -2910,15 +2910,15 @@
    "links": {
     "page": "https://thelocalnational.com/conferences/#e-476d34fa1656",
     "ics": "https://calendar.thelocalnational.com/events/476d34fa1656.ics",
-    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Local%20Innovations%20for%20Homelessness%20and%20Substance%20Use&dates=20261215T130000%2F20261215T140000&details=Communities%20across%20the%20country%20are%20facing%20the%20intersecting%20challenges%20of%20homelessness%2C%20substance%20use%2C%20and%20unmet%20behavioral%20health%20needs.%20People%20with%20complex%20needs%20often%20cycle%20among%20the%20streets%2C%20shelters%2C%20hospitals%2C%20crisis%20facilities%2C%20and%20jails%20without%20receiving%20the%20coordinated%20support%20they%20need%20to%20help%20them%20stabilize%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Flocal-innovations-homelessness-and-substance-use%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-476d34fa1656&location=Washington%2C%20DC&ctz=America%2FNew_York",
-    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Local%20Innovations%20for%20Homelessness%20and%20Substance%20Use&startdt=2026-12-15T13%3A00%3A00-05%3A00&enddt=2026-12-15T14%3A00%3A00-05%3A00&allday=false&body=Communities%20across%20the%20country%20are%20facing%20the%20intersecting%20challenges%20of%20homelessness%2C%20substance%20use%2C%20and%20unmet%20behavioral%20health%20needs.%20People%20with%20complex%20needs%20often%20cycle%20among%20the%20streets%2C%20shelters%2C%20hospitals%2C%20crisis%20facilities%2C%20and%20jails%20without%20receiving%20the%20coordinated%20support%20they%20need%20to%20help%20them%20stabilize%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Flocal-innovations-homelessness-and-substance-use%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-476d34fa1656&location=Washington%2C%20DC",
-    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Local%20Innovations%20for%20Homelessness%20and%20Substance%20Use&startdt=2026-12-15T13%3A00%3A00-05%3A00&enddt=2026-12-15T14%3A00%3A00-05%3A00&allday=false&body=Communities%20across%20the%20country%20are%20facing%20the%20intersecting%20challenges%20of%20homelessness%2C%20substance%20use%2C%20and%20unmet%20behavioral%20health%20needs.%20People%20with%20complex%20needs%20often%20cycle%20among%20the%20streets%2C%20shelters%2C%20hospitals%2C%20crisis%20facilities%2C%20and%20jails%20without%20receiving%20the%20coordinated%20support%20they%20need%20to%20help%20them%20stabilize%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Flocal-innovations-homelessness-and-substance-use%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-476d34fa1656&location=Washington%2C%20DC"
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Local%20Innovations%20for%20Homelessness%20and%20Substance%20Use&dates=20261215T130000%2F20261215T141500&details=Communities%20across%20the%20country%20are%20facing%20the%20intersecting%20challenges%20of%20homelessness%2C%20substance%20use%2C%20and%20unmet%20behavioral%20health%20needs.%20People%20with%20complex%20needs%20often%20cycle%20among%20the%20streets%2C%20shelters%2C%20hospitals%2C%20crisis%20facilities%2C%20and%20jails%20without%20receiving%20the%20coordinated%20support%20they%20need%20to%20help%20them%20stabilize%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Flocal-innovations-homelessness-and-substance-use%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-476d34fa1656&location=Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Local%20Innovations%20for%20Homelessness%20and%20Substance%20Use&startdt=2026-12-15T13%3A00%3A00-05%3A00&enddt=2026-12-15T14%3A15%3A00-05%3A00&allday=false&body=Communities%20across%20the%20country%20are%20facing%20the%20intersecting%20challenges%20of%20homelessness%2C%20substance%20use%2C%20and%20unmet%20behavioral%20health%20needs.%20People%20with%20complex%20needs%20often%20cycle%20among%20the%20streets%2C%20shelters%2C%20hospitals%2C%20crisis%20facilities%2C%20and%20jails%20without%20receiving%20the%20coordinated%20support%20they%20need%20to%20help%20them%20stabilize%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Flocal-innovations-homelessness-and-substance-use%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-476d34fa1656&location=Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Local%20Innovations%20for%20Homelessness%20and%20Substance%20Use&startdt=2026-12-15T13%3A00%3A00-05%3A00&enddt=2026-12-15T14%3A15%3A00-05%3A00&allday=false&body=Communities%20across%20the%20country%20are%20facing%20the%20intersecting%20challenges%20of%20homelessness%2C%20substance%20use%2C%20and%20unmet%20behavioral%20health%20needs.%20People%20with%20complex%20needs%20often%20cycle%20among%20the%20streets%2C%20shelters%2C%20hospitals%2C%20crisis%20facilities%2C%20and%20jails%20without%20receiving%20the%20coordinated%20support%20they%20need%20to%20help%20them%20stabilize%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Flocal-innovations-homelessness-and-substance-use%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-476d34fa1656&location=Washington%2C%20DC"
    },
    "schema": {
     "@type": "Event",
     "name": "Local Innovations for Homelessness and Substance Use",
     "startDate": "2026-12-15T13:00:00-05:00",
-    "endDate": "2026-12-15T14:00:00-05:00",
+    "endDate": "2026-12-15T14:15:00-05:00",
     "eventStatus": "https://schema.org/EventScheduled",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
     "location": {
@@ -3354,6 +3354,77 @@
     },
     "url": "https://www.nationalacademies.org/events/887",
     "description": "The 106th annual meeting of the Transportation Research Board: 500+ sessions and workshops and 100+ technical committee meetings across every transportation mode. Thousands of transportation officials, researchers and industry representatives attend."
+   }
+  },
+  {
+   "id": "3a1b46420030",
+   "title": "2027 Environmental Justice Symposium",
+   "start_date": "2027-01-15",
+   "end_date": "2027-01-15",
+   "start_time": "08:00",
+   "end_time": "18:30",
+   "all_day": false,
+   "start": "2027-01-15T08:00:00-05:00",
+   "end": "2027-01-15T18:30:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Friday, Jan. 15, 2027, 8 a.m. to 6:30 p.m.",
+   "venue": "Law School",
+   "address": "2000 H St NW, Washington DC 20052",
+   "city": "Washington, DC",
+   "location": "Law School, 2000 H St NW, Washington DC 20052",
+   "organizer": "George Washington University",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "At a time of rapid change in environmental law and policy, the fight for environmental justice has never been more urgent. Join environmental, energy, and resources practitioners for the Environmental Justice Symposium, hosted by the ABA Section of Environment, Energy, and Resources. Register for the Event Here",
+   "event_url": "https://calendar.gwu.edu/event/2027-environmental-justice-symposium",
+   "registration_url": "https://events.americanbar.org/event/c2f7849f-b7c8-4ace-bd67-43262c857397/summary",
+   "segments": [
+    "health"
+   ],
+   "segment_names": [
+    "Health"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-10",
+   "last_updated": "2026-12-10",
+   "group": "January 2027",
+   "badge": {
+    "month": "Jan",
+    "day": "15",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-3a1b46420030",
+    "ics": "https://calendar.thelocalnational.com/events/3a1b46420030.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=2027%20Environmental%20Justice%20Symposium&dates=20270115T080000%2F20270115T183000&details=At%20a%20time%20of%20rapid%20change%20in%20environmental%20law%20and%20policy%2C%20the%20fight%20for%20environmental%20justice%20has%20never%20been%20more%20urgent.%20Join%20environmental%2C%20energy%2C%20and%20resources%20practitioners%20for%20the%20Environmental%20Justice%20Symposium%2C%20hosted%20by%20the%20ABA%20Section%20of%20Environment%2C%20Energy%2C%20and%20Resources.%20Register%20for%20the%20Event%20Here%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2F2027-environmental-justice-symposium%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-3a1b46420030&location=Law%20School%2C%202000%20H%20St%20NW%2C%20Washington%20DC%2020052&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=2027%20Environmental%20Justice%20Symposium&startdt=2027-01-15T08%3A00%3A00-05%3A00&enddt=2027-01-15T18%3A30%3A00-05%3A00&allday=false&body=At%20a%20time%20of%20rapid%20change%20in%20environmental%20law%20and%20policy%2C%20the%20fight%20for%20environmental%20justice%20has%20never%20been%20more%20urgent.%20Join%20environmental%2C%20energy%2C%20and%20resources%20practitioners%20for%20the%20Environmental%20Justice%20Symposium%2C%20hosted%20by%20the%20ABA%20Section%20of%20Environment%2C%20Energy%2C%20and%20Resources.%20Register%20for%20the%20Event%20Here%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2F2027-environmental-justice-symposium%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-3a1b46420030&location=Law%20School%2C%202000%20H%20St%20NW%2C%20Washington%20DC%2020052",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=2027%20Environmental%20Justice%20Symposium&startdt=2027-01-15T08%3A00%3A00-05%3A00&enddt=2027-01-15T18%3A30%3A00-05%3A00&allday=false&body=At%20a%20time%20of%20rapid%20change%20in%20environmental%20law%20and%20policy%2C%20the%20fight%20for%20environmental%20justice%20has%20never%20been%20more%20urgent.%20Join%20environmental%2C%20energy%2C%20and%20resources%20practitioners%20for%20the%20Environmental%20Justice%20Symposium%2C%20hosted%20by%20the%20ABA%20Section%20of%20Environment%2C%20Energy%2C%20and%20Resources.%20Register%20for%20the%20Event%20Here%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2F2027-environmental-justice-symposium%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-3a1b46420030&location=Law%20School%2C%202000%20H%20St%20NW%2C%20Washington%20DC%2020052"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "2027 Environmental Justice Symposium",
+    "startDate": "2027-01-15T08:00:00-05:00",
+    "endDate": "2027-01-15T18:30:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Law School",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US",
+      "streetAddress": "2000 H St NW"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "George Washington University"
+    },
+    "url": "https://calendar.gwu.edu/event/2027-environmental-justice-symposium",
+    "description": "At a time of rapid change in environmental law and policy, the fight for environmental justice has never been more urgent. Join environmental, energy, and resources practitioners for the Environmental Justice Symposium, hosted by the ABA Section of Environment, Energy, and Resources. Register for the Event Here"
    }
   },
   {
@@ -4290,6 +4361,79 @@
     },
     "url": "https://www.udc.edu/events/",
     "description": "The Youth Leadership Convening is an annual convening of youth leaders (14-24) from across the DMV who come together to share research, creative work, advocacy, and resources and to network with each other."
+   }
+  },
+  {
+   "id": "a09a14d0a9cb",
+   "title": "OSCON 2027: GW's Third Annual Open Source Conference",
+   "start_date": "2027-03-31",
+   "end_date": "2027-04-01",
+   "start_time": "09:00",
+   "end_time": "",
+   "all_day": true,
+   "start": "2027-03-31",
+   "end": "2027-04-01",
+   "timezone": "America/New_York",
+   "when": "March 31–April 1, 2027",
+   "venue": "University Student Center",
+   "address": "800 21st Street NW, Washington DC 20052",
+   "city": "Washington, DC",
+   "location": "University Student Center, 800 21st Street NW, Washington DC 20052",
+   "organizer": "George Washington University",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "Hosted by the GW Open Source Program Office (OSPO), this two-day conference brings together students, faculty, and staff passionate about open-source software, with guests from Washington, DC and beyond. Whether you’re an experienced contributor or just beginning, this event offers a platform to learn, share, and…",
+   "event_url": "https://calendar.gwu.edu/event/oscon-2027-gw039s-third-annual-open-source-conference",
+   "registration_url": "https://ospo.gwu.edu/open-source-conference-gw-oscon-2027",
+   "segments": [
+    "major",
+    "schools"
+   ],
+   "segment_names": [
+    "Major conferences",
+    "Schools"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-10",
+   "last_updated": "2026-12-10",
+   "group": "March 2027",
+   "badge": {
+    "month": "Mar",
+    "day": "31",
+    "range": "to April 1"
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-a09a14d0a9cb",
+    "ics": "https://calendar.thelocalnational.com/events/a09a14d0a9cb.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=OSCON%202027%3A%20GW%27s%20Third%20Annual%20Open%20Source%20Conference&dates=20270331%2F20270402&details=Hosted%20by%20the%20GW%20Open%20Source%20Program%20Office%20%28OSPO%29%2C%20this%20two-day%20conference%20brings%20together%20students%2C%20faculty%2C%20and%20staff%20passionate%20about%20open-source%20software%2C%20with%20guests%20from%20Washington%2C%20DC%20and%20beyond.%20Whether%20you%E2%80%99re%20an%20experienced%20contributor%20or%20just%20beginning%2C%20this%20event%20offers%20a%20platform%20to%20learn%2C%20share%2C%20and%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Foscon-2027-gw039s-third-annual-open-source-conference%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-a09a14d0a9cb&location=University%20Student%20Center%2C%20800%2021st%20Street%20NW%2C%20Washington%20DC%2020052",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=OSCON%202027%3A%20GW%27s%20Third%20Annual%20Open%20Source%20Conference&startdt=2027-03-31&enddt=2027-04-02&allday=true&body=Hosted%20by%20the%20GW%20Open%20Source%20Program%20Office%20%28OSPO%29%2C%20this%20two-day%20conference%20brings%20together%20students%2C%20faculty%2C%20and%20staff%20passionate%20about%20open-source%20software%2C%20with%20guests%20from%20Washington%2C%20DC%20and%20beyond.%20Whether%20you%E2%80%99re%20an%20experienced%20contributor%20or%20just%20beginning%2C%20this%20event%20offers%20a%20platform%20to%20learn%2C%20share%2C%20and%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Foscon-2027-gw039s-third-annual-open-source-conference%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-a09a14d0a9cb&location=University%20Student%20Center%2C%20800%2021st%20Street%20NW%2C%20Washington%20DC%2020052",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=OSCON%202027%3A%20GW%27s%20Third%20Annual%20Open%20Source%20Conference&startdt=2027-03-31&enddt=2027-04-02&allday=true&body=Hosted%20by%20the%20GW%20Open%20Source%20Program%20Office%20%28OSPO%29%2C%20this%20two-day%20conference%20brings%20together%20students%2C%20faculty%2C%20and%20staff%20passionate%20about%20open-source%20software%2C%20with%20guests%20from%20Washington%2C%20DC%20and%20beyond.%20Whether%20you%E2%80%99re%20an%20experienced%20contributor%20or%20just%20beginning%2C%20this%20event%20offers%20a%20platform%20to%20learn%2C%20share%2C%20and%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Foscon-2027-gw039s-third-annual-open-source-conference%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-a09a14d0a9cb&location=University%20Student%20Center%2C%20800%2021st%20Street%20NW%2C%20Washington%20DC%2020052"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "OSCON 2027: GW's Third Annual Open Source Conference",
+    "startDate": "2027-03-31",
+    "endDate": "2027-04-01",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "University Student Center",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US",
+      "streetAddress": "800 21st Street NW"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "George Washington University"
+    },
+    "url": "https://calendar.gwu.edu/event/oscon-2027-gw039s-third-annual-open-source-conference",
+    "description": "Hosted by the GW Open Source Program Office (OSPO), this two-day conference brings together students, faculty, and staff passionate about open-source software, with guests from Washington, DC and beyond. Whether you’re an experienced contributor or just beginning, this event offers a platform to learn, share, and…"
    }
   }
  ]
