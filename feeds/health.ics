@@ -287,6 +287,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:c4864758c2d5@thelocalnational.com
+DTSTAMP:20261211T120000Z
+LAST-MODIFIED:20261211T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270127T140000
+DTEND;TZID=America/New_York:20270127T160000
+SUMMARY:Invest in People\, Protect the Planet: Understanding Retention in t
+ he Environmental Sector
+LOCATION:Washington\, DC
+DESCRIPTION:When: Wednesday\, Jan. 27\, 2027\, 2 p.m.\nWhere: Washington\, 
+ DC\nOrganizer: Center for American Progress\nEvent page: https://www.ameri
+ canprogress.org/events/invest-in-people-protect-the-planet-understanding-r
+ etention-in-the-environmental-sector/\n\nListed by The Local National's D.
+ C. Conference Calendar. Confirm details with the organizer before you go.\
+ nhttps://thelocalnational.com/conferences/#e-c4864758c2d5
+URL:https://www.americanprogress.org/events/invest-in-people-protect-the-pl
+ anet-understanding-retention-in-the-environmental-sector/
+CATEGORIES:Health
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:121d3370be6a@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z

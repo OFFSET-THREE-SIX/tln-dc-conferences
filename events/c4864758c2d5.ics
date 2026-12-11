@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Local National//DC Conference Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c4864758c2d5@thelocalnational.com
+DTSTAMP:20261211T120000Z
+LAST-MODIFIED:20261211T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270127T140000
+DTEND;TZID=America/New_York:20270127T160000
+SUMMARY:Invest in People\, Protect the Planet: Understanding Retention in t
+ he Environmental Sector
+LOCATION:Washington\, DC
+DESCRIPTION:When: Wednesday\, Jan. 27\, 2027\, 2 p.m.\nWhere: Washington\, 
+ DC\nOrganizer: Center for American Progress\nEvent page: https://www.ameri
+ canprogress.org/events/invest-in-people-protect-the-planet-understanding-r
+ etention-in-the-environmental-sector/\n\nListed by The Local National's D.
+ C. Conference Calendar. Confirm details with the organizer before you go.\
+ nhttps://thelocalnational.com/conferences/#e-c4864758c2d5
+URL:https://www.americanprogress.org/events/invest-in-people-protect-the-pl
+ anet-understanding-retention-in-the-environmental-sector/
+CATEGORIES:Health
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
