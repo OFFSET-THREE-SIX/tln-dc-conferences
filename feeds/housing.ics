@@ -110,6 +110,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:6d17f07e71cc@thelocalnational.com
+DTSTAMP:20261212T120000Z
+LAST-MODIFIED:20261212T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270126T130000
+DTEND;TZID=America/New_York:20270126T143000
+SUMMARY:Optimizing the Low-Income Housing Tax Credit to Increase the Supply
+  of Affordable Housing
+LOCATION:Washington\, DC
+DESCRIPTION:The low-income housing tax credit (LIHTC) is the nation’s lar
+ gest affordable housing finance program\, supporting at least 3.3 million 
+ affordable rental units over its 40-year history. As construction costs ha
+ ve risen across the country\, building LIHTC-supported housing has become 
+ increasingly challenging and…\n\nWhen: Tuesday\, Jan. 26\, 2027\, 1–2:
+ 30 p.m.\nWhere: Washington\, DC\nOrganizer: Urban Institute\nEvent page: h
+ ttps://www.urban.org/events/optimizing-low-income-housing-tax-credit-incre
+ ase-supply-affordable-housing\n\nListed by The Local National's D.C. Confe
+ rence Calendar. Confirm details with the organizer before you go.\nhttps:/
+ /thelocalnational.com/conferences/#e-6d17f07e71cc
+URL:https://www.urban.org/events/optimizing-low-income-housing-tax-credit-i
+ ncrease-supply-affordable-housing
+CATEGORIES:Housing,Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:121d3370be6a@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z

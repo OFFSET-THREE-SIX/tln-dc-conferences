@@ -88,6 +88,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:986832882be4@thelocalnational.com
+DTSTAMP:20261212T120000Z
+LAST-MODIFIED:20261212T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Travel & Adventure Show 2027
+LOCATION:Walter E. Washington Convention Center\, 801 Allen Y. Lew Place NW
+ \, Washington\, DC 20001
+DESCRIPTION:When: Jan. 16–17\, 2027\nWhere: Walter E. Washington Conventi
+ on Center\, 801 Allen Y. Lew Place NW\, Washington\, DC 20001\nOrganizer: 
+ Listed by Events DC\nFormat: In person\nEvent page: https://eventsdc.com/n
+ ode/151214\n\nListed by The Local National's D.C. Conference Calendar. Con
+ firm details with the organizer before you go.\nhttps://thelocalnational.c
+ om/conferences/#e-986832882be4
+URL:https://eventsdc.com/node/151214
+CATEGORIES:Major conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:aa14fdce458c@thelocalnational.com
 DTSTAMP:20261204T120000Z
 LAST-MODIFIED:20261204T120000Z

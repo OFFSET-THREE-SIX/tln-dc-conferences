@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-11T06:00:48-05:00",
- "updated_label": "Friday, Dec. 11, 2026",
- "generated_for": "2026-12-11",
+ "updated": "2026-12-12T06:08:28-05:00",
+ "updated_label": "Saturday, Dec. 12, 2026",
+ "generated_for": "2026-12-12",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -37,7 +37,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 25,
+   "count": 29,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -52,7 +52,7 @@
    "kind": "segment",
    "feed_name": "TLN D.C. Conferences: TLN picks",
    "description": "The events we think matter most for The Local National's beat: D.C. stories that show where national issues are headed.",
-   "count": 5,
+   "count": 4,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/tln-picks.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/tln-picks.ics",
@@ -67,7 +67,7 @@
    "kind": "segment",
    "feed_name": "TLN D.C. Conferences: Major conferences",
    "description": "Multi-day conferences, conventions and summits.",
-   "count": 9,
+   "count": 10,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/major.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/major.ics",
@@ -82,7 +82,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Housing",
    "description": "Housing, homelessness, zoning, rent and development.",
-   "count": 3,
+   "count": 4,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/housing.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/housing.ics",
@@ -187,7 +187,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Economy",
    "description": "Jobs, wages, business, budgets, trade and technology.",
-   "count": 9,
+   "count": 10,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/economy.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/economy.ics",
@@ -2750,7 +2750,7 @@
    "tln_pick": true,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "11",
@@ -3212,6 +3212,76 @@
    }
   },
   {
+   "id": "41efd6bebb54",
+   "title": "Will Everything Be Different in the New 120th Congress?",
+   "start_date": "2027-01-05",
+   "end_date": "2027-01-05",
+   "start_time": "10:00",
+   "end_time": "11:30",
+   "all_day": false,
+   "start": "2027-01-05T10:00:00-05:00",
+   "end": "2027-01-05T11:30:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Tuesday, Jan. 5, 2027, 10–11:30 a.m.",
+   "venue": "American Enterprise Institute",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "American Enterprise Institute",
+   "organizer": "American Enterprise Institute",
+   "format": "unknown",
+   "format_label": "",
+   "cost": "",
+   "summary": "The AEI calendar feed doesn't say whether this is in person; some AEI events are online only, so check the event page.",
+   "event_url": "https://www.aei.org/events/will-everything-be-different-in-the-new-120th-congress/",
+   "registration_url": "",
+   "segments": [
+    "governance"
+   ],
+   "segment_names": [
+    "Government and democracy"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-12",
+   "last_updated": "2026-12-12",
+   "group": "January 2027",
+   "badge": {
+    "month": "Jan",
+    "day": "5",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-41efd6bebb54",
+    "ics": "https://calendar.thelocalnational.com/events/41efd6bebb54.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Will%20Everything%20Be%20Different%20in%20the%20New%20120th%20Congress%3F&dates=20270105T100000%2F20270105T113000&details=The%20AEI%20calendar%20feed%20doesn%27t%20say%20whether%20this%20is%20in%20person%3B%20some%20AEI%20events%20are%20online%20only%2C%20so%20check%20the%20event%20page.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.aei.org%2Fevents%2Fwill-everything-be-different-in-the-new-120th-congress%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-41efd6bebb54&location=American%20Enterprise%20Institute&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Will%20Everything%20Be%20Different%20in%20the%20New%20120th%20Congress%3F&startdt=2027-01-05T10%3A00%3A00-05%3A00&enddt=2027-01-05T11%3A30%3A00-05%3A00&allday=false&body=The%20AEI%20calendar%20feed%20doesn%27t%20say%20whether%20this%20is%20in%20person%3B%20some%20AEI%20events%20are%20online%20only%2C%20so%20check%20the%20event%20page.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.aei.org%2Fevents%2Fwill-everything-be-different-in-the-new-120th-congress%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-41efd6bebb54&location=American%20Enterprise%20Institute",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Will%20Everything%20Be%20Different%20in%20the%20New%20120th%20Congress%3F&startdt=2027-01-05T10%3A00%3A00-05%3A00&enddt=2027-01-05T11%3A30%3A00-05%3A00&allday=false&body=The%20AEI%20calendar%20feed%20doesn%27t%20say%20whether%20this%20is%20in%20person%3B%20some%20AEI%20events%20are%20online%20only%2C%20so%20check%20the%20event%20page.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.aei.org%2Fevents%2Fwill-everything-be-different-in-the-new-120th-congress%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-41efd6bebb54&location=American%20Enterprise%20Institute"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Will Everything Be Different in the New 120th Congress?",
+    "startDate": "2027-01-05T10:00:00-05:00",
+    "endDate": "2027-01-05T11:30:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "American Enterprise Institute",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "American Enterprise Institute"
+    },
+    "url": "https://www.aei.org/events/will-everything-be-different-in-the-new-120th-congress/",
+    "description": "The AEI calendar feed doesn't say whether this is in person; some AEI events are online only, so check the event page."
+   }
+  },
+  {
    "id": "da9437b3c9f3",
    "title": "How Reagan’s Military Buildup Won the Cold War: A Conversation with Roger Zakheim",
    "start_date": "2027-01-07",
@@ -3425,6 +3495,76 @@
     },
     "url": "https://calendar.gwu.edu/event/2027-environmental-justice-symposium",
     "description": "At a time of rapid change in environmental law and policy, the fight for environmental justice has never been more urgent. Join environmental, energy, and resources practitioners for the Environmental Justice Symposium, hosted by the ABA Section of Environment, Energy, and Resources. Register for the Event Here"
+   }
+  },
+  {
+   "id": "986832882be4",
+   "title": "Travel & Adventure Show 2027",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-17",
+   "start_time": "",
+   "end_time": "",
+   "all_day": true,
+   "start": "2027-01-16",
+   "end": "2027-01-17",
+   "timezone": "America/New_York",
+   "when": "Jan. 16–17, 2027",
+   "venue": "Walter E. Washington Convention Center",
+   "address": "801 Allen Y. Lew Place NW, Washington, DC 20001",
+   "city": "Washington, DC",
+   "location": "Walter E. Washington Convention Center, 801 Allen Y. Lew Place NW, Washington, DC 20001",
+   "organizer": "Listed by Events DC",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "",
+   "event_url": "https://eventsdc.com/node/151214",
+   "registration_url": "",
+   "segments": [
+    "major"
+   ],
+   "segment_names": [
+    "Major conferences"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-12",
+   "last_updated": "2026-12-12",
+   "group": "January 2027",
+   "badge": {
+    "month": "Jan",
+    "day": "16",
+    "range": "to Jan. 17"
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-986832882be4",
+    "ics": "https://calendar.thelocalnational.com/events/986832882be4.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Travel%20%26%20Adventure%20Show%202027&dates=20270116%2F20270118&details=Event%20page%3A%20https%3A%2F%2Feventsdc.com%2Fnode%2F151214%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-986832882be4&location=Walter%20E.%20Washington%20Convention%20Center%2C%20801%20Allen%20Y.%20Lew%20Place%20NW%2C%20Washington%2C%20DC%2020001",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Travel%20%26%20Adventure%20Show%202027&startdt=2027-01-16&enddt=2027-01-18&allday=true&body=Event%20page%3A%20https%3A%2F%2Feventsdc.com%2Fnode%2F151214%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-986832882be4&location=Walter%20E.%20Washington%20Convention%20Center%2C%20801%20Allen%20Y.%20Lew%20Place%20NW%2C%20Washington%2C%20DC%2020001",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Travel%20%26%20Adventure%20Show%202027&startdt=2027-01-16&enddt=2027-01-18&allday=true&body=Event%20page%3A%20https%3A%2F%2Feventsdc.com%2Fnode%2F151214%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-986832882be4&location=Walter%20E.%20Washington%20Convention%20Center%2C%20801%20Allen%20Y.%20Lew%20Place%20NW%2C%20Washington%2C%20DC%2020001"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Travel & Adventure Show 2027",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-17",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Walter E. Washington Convention Center",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US",
+      "streetAddress": "801 Allen Y. Lew Place NW"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Listed by Events DC"
+    },
+    "url": "https://eventsdc.com/node/151214"
    }
   },
   {
@@ -3644,6 +3784,78 @@
    }
   },
   {
+   "id": "6d17f07e71cc",
+   "title": "Optimizing the Low-Income Housing Tax Credit to Increase the Supply of Affordable Housing",
+   "start_date": "2027-01-26",
+   "end_date": "2027-01-26",
+   "start_time": "13:00",
+   "end_time": "14:30",
+   "all_day": false,
+   "start": "2027-01-26T13:00:00-05:00",
+   "end": "2027-01-26T14:30:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Tuesday, Jan. 26, 2027, 1–2:30 p.m.",
+   "venue": "",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "Washington, DC",
+   "organizer": "Urban Institute",
+   "format": "unknown",
+   "format_label": "",
+   "cost": "",
+   "summary": "The low-income housing tax credit (LIHTC) is the nation’s largest affordable housing finance program, supporting at least 3.3 million affordable rental units over its 40-year history. As construction costs have risen across the country, building LIHTC-supported housing has become increasingly challenging and…",
+   "event_url": "https://www.urban.org/events/optimizing-low-income-housing-tax-credit-increase-supply-affordable-housing",
+   "registration_url": "",
+   "segments": [
+    "housing",
+    "economy"
+   ],
+   "segment_names": [
+    "Housing",
+    "Economy"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-12",
+   "last_updated": "2026-12-12",
+   "group": "January 2027",
+   "badge": {
+    "month": "Jan",
+    "day": "26",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-6d17f07e71cc",
+    "ics": "https://calendar.thelocalnational.com/events/6d17f07e71cc.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Optimizing%20the%20Low-Income%20Housing%20Tax%20Credit%20to%20Increase%20the%20Supply%20of%20Affordable%20Housing&dates=20270126T130000%2F20270126T143000&details=The%20low-income%20housing%20tax%20credit%20%28LIHTC%29%20is%20the%20nation%E2%80%99s%20largest%20affordable%20housing%20finance%20program%2C%20supporting%20at%20least%203.3%20million%20affordable%20rental%20units%20over%20its%2040-year%20history.%20As%20construction%20costs%20have%20risen%20across%20the%20country%2C%20building%20LIHTC-supported%20housing%20has%20become%20increasingly%20challenging%20and%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Foptimizing-low-income-housing-tax-credit-increase-supply-affordable-housing%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-6d17f07e71cc&location=Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Optimizing%20the%20Low-Income%20Housing%20Tax%20Credit%20to%20Increase%20the%20Supply%20of%20Affordable%20Housing&startdt=2027-01-26T13%3A00%3A00-05%3A00&enddt=2027-01-26T14%3A30%3A00-05%3A00&allday=false&body=The%20low-income%20housing%20tax%20credit%20%28LIHTC%29%20is%20the%20nation%E2%80%99s%20largest%20affordable%20housing%20finance%20program%2C%20supporting%20at%20least%203.3%20million%20affordable%20rental%20units%20over%20its%2040-year%20history.%20As%20construction%20costs%20have%20risen%20across%20the%20country%2C%20building%20LIHTC-supported%20housing%20has%20become%20increasingly%20challenging%20and%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Foptimizing-low-income-housing-tax-credit-increase-supply-affordable-housing%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-6d17f07e71cc&location=Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Optimizing%20the%20Low-Income%20Housing%20Tax%20Credit%20to%20Increase%20the%20Supply%20of%20Affordable%20Housing&startdt=2027-01-26T13%3A00%3A00-05%3A00&enddt=2027-01-26T14%3A30%3A00-05%3A00&allday=false&body=The%20low-income%20housing%20tax%20credit%20%28LIHTC%29%20is%20the%20nation%E2%80%99s%20largest%20affordable%20housing%20finance%20program%2C%20supporting%20at%20least%203.3%20million%20affordable%20rental%20units%20over%20its%2040-year%20history.%20As%20construction%20costs%20have%20risen%20across%20the%20country%2C%20building%20LIHTC-supported%20housing%20has%20become%20increasingly%20challenging%20and%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Foptimizing-low-income-housing-tax-credit-increase-supply-affordable-housing%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-6d17f07e71cc&location=Washington%2C%20DC"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Optimizing the Low-Income Housing Tax Credit to Increase the Supply of Affordable Housing",
+    "startDate": "2027-01-26T13:00:00-05:00",
+    "endDate": "2027-01-26T14:30:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Washington, DC",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Urban Institute"
+    },
+    "url": "https://www.urban.org/events/optimizing-low-income-housing-tax-credit-increase-supply-affordable-housing",
+    "description": "The low-income housing tax credit (LIHTC) is the nation’s largest affordable housing finance program, supporting at least 3.3 million affordable rental units over its 40-year history. As construction costs have risen across the country, building LIHTC-supported housing has become increasingly challenging and…"
+   }
+  },
+  {
    "id": "c4864758c2d5",
    "title": "Invest in People, Protect the Planet: Understanding Retention in the Environmental Sector",
    "start_date": "2027-01-27",
@@ -3786,6 +3998,73 @@
    }
   },
   {
+   "id": "7c917f523624",
+   "title": "2027 Critical Minerals Supply Chains Summit",
+   "start_date": "2027-01-28",
+   "end_date": "2027-01-28",
+   "start_time": "13:00",
+   "end_time": "17:30",
+   "all_day": false,
+   "start": "2027-01-28T13:00:00-05:00",
+   "end": "2027-01-28T17:30:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Thursday, Jan. 28, 2027, 1–5:30 p.m.",
+   "venue": "Atlantic Council Headquarters",
+   "address": "1400 L Street NW • Floor 11, Washington, DC",
+   "city": "Washington, DC",
+   "location": "Atlantic Council Headquarters, 1400 L Street NW • Floor 11, Washington, DC",
+   "organizer": "Atlantic Council",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "The annual summit brings together global decisionmakers to tackle the commercial and geopolitical challenges of scaling critical mineral supply chains.",
+   "event_url": "https://www.atlanticcouncil.org/event/2027-critical-minerals-supply-chains-summit/",
+   "registration_url": "",
+   "segments": [],
+   "segment_names": [],
+   "tln_pick": false,
+   "first_seen": "2026-12-12",
+   "last_updated": "2026-12-12",
+   "group": "January 2027",
+   "badge": {
+    "month": "Jan",
+    "day": "28",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-7c917f523624",
+    "ics": "https://calendar.thelocalnational.com/events/7c917f523624.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=2027%20Critical%20Minerals%20Supply%20Chains%20Summit&dates=20270128T130000%2F20270128T173000&details=The%20annual%20summit%20brings%20together%20global%20decisionmakers%20to%20tackle%20the%20commercial%20and%20geopolitical%20challenges%20of%20scaling%20critical%20mineral%20supply%20chains.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2F2027-critical-minerals-supply-chains-summit%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-7c917f523624&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=2027%20Critical%20Minerals%20Supply%20Chains%20Summit&startdt=2027-01-28T13%3A00%3A00-05%3A00&enddt=2027-01-28T17%3A30%3A00-05%3A00&allday=false&body=The%20annual%20summit%20brings%20together%20global%20decisionmakers%20to%20tackle%20the%20commercial%20and%20geopolitical%20challenges%20of%20scaling%20critical%20mineral%20supply%20chains.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2F2027-critical-minerals-supply-chains-summit%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-7c917f523624&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=2027%20Critical%20Minerals%20Supply%20Chains%20Summit&startdt=2027-01-28T13%3A00%3A00-05%3A00&enddt=2027-01-28T17%3A30%3A00-05%3A00&allday=false&body=The%20annual%20summit%20brings%20together%20global%20decisionmakers%20to%20tackle%20the%20commercial%20and%20geopolitical%20challenges%20of%20scaling%20critical%20mineral%20supply%20chains.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2F2027-critical-minerals-supply-chains-summit%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-7c917f523624&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "2027 Critical Minerals Supply Chains Summit",
+    "startDate": "2027-01-28T13:00:00-05:00",
+    "endDate": "2027-01-28T17:30:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Atlantic Council Headquarters",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US",
+      "streetAddress": "1400 L Street NW • Floor 11"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Atlantic Council"
+    },
+    "url": "https://www.atlanticcouncil.org/event/2027-critical-minerals-supply-chains-summit/",
+    "description": "The annual summit brings together global decisionmakers to tackle the commercial and geopolitical challenges of scaling critical mineral supply chains."
+   }
+  },
+  {
    "id": "c547c92f9b0c",
    "title": "Futures of Theory: A Daylong Symposium on *The Barbara Johnson Collective*",
    "start_date": "2027-01-29",
@@ -3849,6 +4128,77 @@
      "name": "Georgetown University: Georgetown Humanities Initiative"
     },
     "url": "https://events.georgetown.edu/live/events/44148-futures-of-theory-a-daylong-symposium-on-the"
+   }
+  },
+  {
+   "id": "3761906939c0",
+   "title": "Iraq’s digital transformation",
+   "start_date": "2027-02-02",
+   "end_date": "2027-02-02",
+   "start_time": "09:00",
+   "end_time": "17:00",
+   "all_day": false,
+   "start": "2027-02-02T09:00:00-05:00",
+   "end": "2027-02-02T17:00:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Tuesday, Feb. 2, 2027, 9 a.m. to 5 p.m.",
+   "venue": "Atlantic Council Headquarters",
+   "address": "1400 L Street NW • Floor 11, Washington, DC",
+   "city": "Washington, DC",
+   "location": "Atlantic Council Headquarters, 1400 L Street NW • Floor 11, Washington, DC",
+   "organizer": "Atlantic Council",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "This full-day conference will bring together senior Iraqi and US officials, technology companies, investors, and Iraqi private-sector leaders to examine the opportunities and obstacles shaping Iraq’s digital economy.",
+   "event_url": "https://www.atlanticcouncil.org/event/iraqs-digital-transformation/",
+   "registration_url": "",
+   "segments": [
+    "economy"
+   ],
+   "segment_names": [
+    "Economy"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-12",
+   "last_updated": "2026-12-12",
+   "group": "February 2027",
+   "badge": {
+    "month": "Feb",
+    "day": "2",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-3761906939c0",
+    "ics": "https://calendar.thelocalnational.com/events/3761906939c0.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Iraq%E2%80%99s%20digital%20transformation&dates=20270202T090000%2F20270202T170000&details=This%20full-day%20conference%20will%20bring%20together%20senior%20Iraqi%20and%20US%20officials%2C%20technology%20companies%2C%20investors%2C%20and%20Iraqi%20private-sector%20leaders%20to%20examine%20the%20opportunities%20and%20obstacles%20shaping%20Iraq%E2%80%99s%20digital%20economy.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Firaqs-digital-transformation%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-3761906939c0&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Iraq%E2%80%99s%20digital%20transformation&startdt=2027-02-02T09%3A00%3A00-05%3A00&enddt=2027-02-02T17%3A00%3A00-05%3A00&allday=false&body=This%20full-day%20conference%20will%20bring%20together%20senior%20Iraqi%20and%20US%20officials%2C%20technology%20companies%2C%20investors%2C%20and%20Iraqi%20private-sector%20leaders%20to%20examine%20the%20opportunities%20and%20obstacles%20shaping%20Iraq%E2%80%99s%20digital%20economy.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Firaqs-digital-transformation%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-3761906939c0&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Iraq%E2%80%99s%20digital%20transformation&startdt=2027-02-02T09%3A00%3A00-05%3A00&enddt=2027-02-02T17%3A00%3A00-05%3A00&allday=false&body=This%20full-day%20conference%20will%20bring%20together%20senior%20Iraqi%20and%20US%20officials%2C%20technology%20companies%2C%20investors%2C%20and%20Iraqi%20private-sector%20leaders%20to%20examine%20the%20opportunities%20and%20obstacles%20shaping%20Iraq%E2%80%99s%20digital%20economy.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.atlanticcouncil.org%2Fevent%2Firaqs-digital-transformation%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-3761906939c0&location=Atlantic%20Council%20Headquarters%2C%201400%20L%20Street%20NW%20%E2%80%A2%20Floor%2011%2C%20Washington%2C%20DC"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Iraq’s digital transformation",
+    "startDate": "2027-02-02T09:00:00-05:00",
+    "endDate": "2027-02-02T17:00:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Atlantic Council Headquarters",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US",
+      "streetAddress": "1400 L Street NW • Floor 11"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Atlantic Council"
+    },
+    "url": "https://www.atlanticcouncil.org/event/iraqs-digital-transformation/",
+    "description": "This full-day conference will bring together senior Iraqi and US officials, technology companies, investors, and Iraqi private-sector leaders to examine the opportunities and obstacles shaping Iraq’s digital economy."
    }
   },
   {

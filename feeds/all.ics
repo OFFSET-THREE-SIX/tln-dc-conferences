@@ -1075,6 +1075,29 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:41efd6bebb54@thelocalnational.com
+DTSTAMP:20261212T120000Z
+LAST-MODIFIED:20261212T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270105T100000
+DTEND;TZID=America/New_York:20270105T113000
+SUMMARY:Will Everything Be Different in the New 120th Congress?
+LOCATION:American Enterprise Institute
+DESCRIPTION:The AEI calendar feed doesn't say whether this is in person\; s
+ ome AEI events are online only\, so check the event page.\n\nWhen: Tuesday
+ \, Jan. 5\, 2027\, 10–11:30 a.m.\nWhere: American Enterprise Institute\n
+ Organizer: American Enterprise Institute\nEvent page: https://www.aei.org/
+ events/will-everything-be-different-in-the-new-120th-congress/\n\nListed b
+ y The Local National's D.C. Conference Calendar. Confirm details with the 
+ organizer before you go.\nhttps://thelocalnational.com/conferences/#e-41ef
+ d6bebb54
+URL:https://www.aei.org/events/will-everything-be-different-in-the-new-120t
+ h-congress/
+CATEGORIES:Government and democracy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:da9437b3c9f3@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -1148,6 +1171,27 @@ DESCRIPTION:At a time of rapid change in environmental law and policy\, the
  /conferences/#e-3a1b46420030
 URL:https://calendar.gwu.edu/event/2027-environmental-justice-symposium
 CATEGORIES:Health
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:986832882be4@thelocalnational.com
+DTSTAMP:20261212T120000Z
+LAST-MODIFIED:20261212T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Travel & Adventure Show 2027
+LOCATION:Walter E. Washington Convention Center\, 801 Allen Y. Lew Place NW
+ \, Washington\, DC 20001
+DESCRIPTION:When: Jan. 16–17\, 2027\nWhere: Walter E. Washington Conventi
+ on Center\, 801 Allen Y. Lew Place NW\, Washington\, DC 20001\nOrganizer: 
+ Listed by Events DC\nFormat: In person\nEvent page: https://eventsdc.com/n
+ ode/151214\n\nListed by The Local National's D.C. Conference Calendar. Con
+ firm details with the organizer before you go.\nhttps://thelocalnational.c
+ om/conferences/#e-986832882be4
+URL:https://eventsdc.com/node/151214
+CATEGORIES:Major conferences
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1226,6 +1270,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:6d17f07e71cc@thelocalnational.com
+DTSTAMP:20261212T120000Z
+LAST-MODIFIED:20261212T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270126T130000
+DTEND;TZID=America/New_York:20270126T143000
+SUMMARY:Optimizing the Low-Income Housing Tax Credit to Increase the Supply
+  of Affordable Housing
+LOCATION:Washington\, DC
+DESCRIPTION:The low-income housing tax credit (LIHTC) is the nation’s lar
+ gest affordable housing finance program\, supporting at least 3.3 million 
+ affordable rental units over its 40-year history. As construction costs ha
+ ve risen across the country\, building LIHTC-supported housing has become 
+ increasingly challenging and…\n\nWhen: Tuesday\, Jan. 26\, 2027\, 1–2:
+ 30 p.m.\nWhere: Washington\, DC\nOrganizer: Urban Institute\nEvent page: h
+ ttps://www.urban.org/events/optimizing-low-income-housing-tax-credit-incre
+ ase-supply-affordable-housing\n\nListed by The Local National's D.C. Confe
+ rence Calendar. Confirm details with the organizer before you go.\nhttps:/
+ /thelocalnational.com/conferences/#e-6d17f07e71cc
+URL:https://www.urban.org/events/optimizing-low-income-housing-tax-credit-i
+ ncrease-supply-affordable-housing
+CATEGORIES:Housing,Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:c4864758c2d5@thelocalnational.com
 DTSTAMP:20261211T120000Z
 LAST-MODIFIED:20261211T120000Z
@@ -1275,6 +1345,30 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:7c917f523624@thelocalnational.com
+DTSTAMP:20261212T120000Z
+LAST-MODIFIED:20261212T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270128T130000
+DTEND;TZID=America/New_York:20270128T173000
+SUMMARY:2027 Critical Minerals Supply Chains Summit
+LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
+ shington\, DC
+DESCRIPTION:The annual summit brings together global decisionmakers to tack
+ le the commercial and geopolitical challenges of scaling critical mineral 
+ supply chains.\n\nWhen: Thursday\, Jan. 28\, 2027\, 1–5:30 p.m.\nWhere: 
+ Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Washington
+ \, DC\nOrganizer: Atlantic Council\nFormat: In person\nEvent page: https:/
+ /www.atlanticcouncil.org/event/2027-critical-minerals-supply-chains-summit
+ /\n\nListed by The Local National's D.C. Conference Calendar. Confirm deta
+ ils with the organizer before you go.\nhttps://thelocalnational.com/confer
+ ences/#e-7c917f523624
+URL:https://www.atlanticcouncil.org/event/2027-critical-minerals-supply-cha
+ ins-summit/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:c547c92f9b0c@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -1293,6 +1387,31 @@ DESCRIPTION:When: Friday\, Jan. 29\, 2027\, 9 a.m. to 5 p.m.\nWhere: Old No
  national.com/conferences/#e-c547c92f9b0c
 URL:https://events.georgetown.edu/live/events/44148-futures-of-theory-a-day
  long-symposium-on-the
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3761906939c0@thelocalnational.com
+DTSTAMP:20261212T120000Z
+LAST-MODIFIED:20261212T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270202T090000
+DTEND;TZID=America/New_York:20270202T170000
+SUMMARY:Iraq’s digital transformation
+LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
+ shington\, DC
+DESCRIPTION:This full-day conference will bring together senior Iraqi and U
+ S officials\, technology companies\, investors\, and Iraqi private-sector 
+ leaders to examine the opportunities and obstacles shaping Iraq’s digita
+ l economy.\n\nWhen: Tuesday\, Feb. 2\, 2027\, 9 a.m. to 5 p.m.\nWhere: Atl
+ antic Council Headquarters\, 1400 L Street NW • Floor 11\, Washington\, 
+ DC\nOrganizer: Atlantic Council\nFormat: In person\nEvent page: https://ww
+ w.atlanticcouncil.org/event/iraqs-digital-transformation/\n\nListed by The
+  Local National's D.C. Conference Calendar. Confirm details with the organ
+ izer before you go.\nhttps://thelocalnational.com/conferences/#e-376190693
+ 9c0
+URL:https://www.atlanticcouncil.org/event/iraqs-digital-transformation/
+CATEGORIES:Economy
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -497,6 +497,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:6d17f07e71cc@thelocalnational.com
+DTSTAMP:20261212T120000Z
+LAST-MODIFIED:20261212T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270126T130000
+DTEND;TZID=America/New_York:20270126T143000
+SUMMARY:Optimizing the Low-Income Housing Tax Credit to Increase the Supply
+  of Affordable Housing
+LOCATION:Washington\, DC
+DESCRIPTION:The low-income housing tax credit (LIHTC) is the nation’s lar
+ gest affordable housing finance program\, supporting at least 3.3 million 
+ affordable rental units over its 40-year history. As construction costs ha
+ ve risen across the country\, building LIHTC-supported housing has become 
+ increasingly challenging and…\n\nWhen: Tuesday\, Jan. 26\, 2027\, 1–2:
+ 30 p.m.\nWhere: Washington\, DC\nOrganizer: Urban Institute\nEvent page: h
+ ttps://www.urban.org/events/optimizing-low-income-housing-tax-credit-incre
+ ase-supply-affordable-housing\n\nListed by The Local National's D.C. Confe
+ rence Calendar. Confirm details with the organizer before you go.\nhttps:/
+ /thelocalnational.com/conferences/#e-6d17f07e71cc
+URL:https://www.urban.org/events/optimizing-low-income-housing-tax-credit-i
+ ncrease-supply-affordable-housing
+CATEGORIES:Housing,Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:56b0a95d3624@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -520,6 +546,31 @@ DESCRIPTION:Apex Defense gathers military personnel\, acquisition professio
  ional.com/conferences/#e-56b0a95d3624
 URL:https://eventsdc.com/events/apex-2027
 CATEGORIES:Major conferences,Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3761906939c0@thelocalnational.com
+DTSTAMP:20261212T120000Z
+LAST-MODIFIED:20261212T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270202T090000
+DTEND;TZID=America/New_York:20270202T170000
+SUMMARY:Iraq’s digital transformation
+LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
+ shington\, DC
+DESCRIPTION:This full-day conference will bring together senior Iraqi and U
+ S officials\, technology companies\, investors\, and Iraqi private-sector 
+ leaders to examine the opportunities and obstacles shaping Iraq’s digita
+ l economy.\n\nWhen: Tuesday\, Feb. 2\, 2027\, 9 a.m. to 5 p.m.\nWhere: Atl
+ antic Council Headquarters\, 1400 L Street NW • Floor 11\, Washington\, 
+ DC\nOrganizer: Atlantic Council\nFormat: In person\nEvent page: https://ww
+ w.atlanticcouncil.org/event/iraqs-digital-transformation/\n\nListed by The
+  Local National's D.C. Conference Calendar. Confirm details with the organ
+ izer before you go.\nhttps://thelocalnational.com/conferences/#e-376190693
+ 9c0
+URL:https://www.atlanticcouncil.org/event/iraqs-digital-transformation/
+CATEGORIES:Economy
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

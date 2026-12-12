@@ -259,6 +259,29 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:41efd6bebb54@thelocalnational.com
+DTSTAMP:20261212T120000Z
+LAST-MODIFIED:20261212T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270105T100000
+DTEND;TZID=America/New_York:20270105T113000
+SUMMARY:Will Everything Be Different in the New 120th Congress?
+LOCATION:American Enterprise Institute
+DESCRIPTION:The AEI calendar feed doesn't say whether this is in person\; s
+ ome AEI events are online only\, so check the event page.\n\nWhen: Tuesday
+ \, Jan. 5\, 2027\, 10–11:30 a.m.\nWhere: American Enterprise Institute\n
+ Organizer: American Enterprise Institute\nEvent page: https://www.aei.org/
+ events/will-everything-be-different-in-the-new-120th-congress/\n\nListed b
+ y The Local National's D.C. Conference Calendar. Confirm details with the 
+ organizer before you go.\nhttps://thelocalnational.com/conferences/#e-41ef
+ d6bebb54
+URL:https://www.aei.org/events/will-everything-be-different-in-the-new-120t
+ h-congress/
+CATEGORIES:Government and democracy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e306f59d9ee1@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z

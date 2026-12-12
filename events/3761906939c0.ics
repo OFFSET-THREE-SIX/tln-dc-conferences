@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Local National//DC Conference Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3761906939c0@thelocalnational.com
+DTSTAMP:20261212T120000Z
+LAST-MODIFIED:20261212T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270202T090000
+DTEND;TZID=America/New_York:20270202T170000
+SUMMARY:Iraq’s digital transformation
+LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
+ shington\, DC
+DESCRIPTION:This full-day conference will bring together senior Iraqi and U
+ S officials\, technology companies\, investors\, and Iraqi private-sector 
+ leaders to examine the opportunities and obstacles shaping Iraq’s digita
+ l economy.\n\nWhen: Tuesday\, Feb. 2\, 2027\, 9 a.m. to 5 p.m.\nWhere: Atl
+ antic Council Headquarters\, 1400 L Street NW • Floor 11\, Washington\, 
+ DC\nOrganizer: Atlantic Council\nFormat: In person\nEvent page: https://ww
+ w.atlanticcouncil.org/event/iraqs-digital-transformation/\n\nListed by The
+  Local National's D.C. Conference Calendar. Confirm details with the organ
+ izer before you go.\nhttps://thelocalnational.com/conferences/#e-376190693
+ 9c0
+URL:https://www.atlanticcouncil.org/event/iraqs-digital-transformation/
+CATEGORIES:Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
