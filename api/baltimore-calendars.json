@@ -2,7 +2,7 @@
  "name": "Baltimore Conference Calendar",
  "publisher": "The Local National",
  "page_url": "https://thelocalnational.com/conferences/?region=baltimore",
- "updated": "2026-12-12T06:08:28-05:00",
+ "updated": "2026-12-13T06:01:04-05:00",
  "calendars": [
   {
    "slug": "all",
@@ -10,7 +10,7 @@
    "kind": "all",
    "feed_name": "The Local National: Baltimore Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 5,
+   "count": 4,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore.ics",
@@ -25,7 +25,7 @@
    "kind": "segment",
    "feed_name": "TLN Baltimore Conferences: TLN picks",
    "description": "The events we think matter most for The Local National's beat: Baltimore stories that show where national issues are headed.",
-   "count": 2,
+   "count": 1,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-tln-picks.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-tln-picks.ics",
@@ -70,7 +70,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Schools",
    "description": "Schools, education policy, students and teachers.",
-   "count": 1,
+   "count": 0,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-schools.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-schools.ics",

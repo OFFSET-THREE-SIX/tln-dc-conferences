@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/?region=baltimore",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-12T06:08:28-05:00",
- "updated_label": "Saturday, Dec. 12, 2026",
- "generated_for": "2026-12-12",
+ "updated": "2026-12-13T06:01:04-05:00",
+ "updated_label": "Sunday, Dec. 13, 2026",
+ "generated_for": "2026-12-13",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -37,7 +37,7 @@
    "kind": "all",
    "feed_name": "The Local National: Baltimore Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 5,
+   "count": 4,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore.ics",
@@ -52,7 +52,7 @@
    "kind": "segment",
    "feed_name": "TLN Baltimore Conferences: TLN picks",
    "description": "The events we think matter most for The Local National's beat: Baltimore stories that show where national issues are headed.",
-   "count": 2,
+   "count": 1,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-tln-picks.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-tln-picks.ics",
@@ -97,7 +97,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Schools",
    "description": "Schools, education policy, students and teachers.",
-   "count": 1,
+   "count": 0,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-schools.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-schools.ics",
@@ -754,7 +754,7 @@
    "tln_pick": true,
    "first_seen": "2026-11-25",
    "last_updated": "2026-11-25",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "12",
