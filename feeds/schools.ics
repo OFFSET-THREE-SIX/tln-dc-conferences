@@ -107,6 +107,30 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f093606022bc@thelocalnational.com
+DTSTAMP:20261214T120000Z
+LAST-MODIFIED:20261214T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270121T180000
+DTEND;TZID=America/New_York:20270121T190000
+SUMMARY:RHA Town Hall: GWPD & Campus Safety
+LOCATION:Sign in to download the location
+DESCRIPTION:GW RHA welcomes the university community to attend this town ha
+ ll about campus safety. This will be an open dialogue between students and
+  administration about safety on campus and recent security changes in resi
+ dence halls. Attendees will learn about the rationale behind security redu
+ ctions on campus and best ways to…\n\nWhen: Thursday\, Jan. 21\, 2027\, 
+ 6–7 p.m.\nWhere: Sign in to download the location\nOrganizer: George Was
+ hington University\nFormat: In person\nEvent page: https://calendar.gwu.ed
+ u/event/rha-town-hall-gwpd-campus-safety\n\nListed by The Local National's
+  D.C. Conference Calendar. Confirm details with the organizer before you g
+ o.\nhttps://thelocalnational.com/conferences/#e-f093606022bc
+URL:https://calendar.gwu.edu/event/rha-town-hall-gwpd-campus-safety
+CATEGORIES:Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ff3986e75529@thelocalnational.com
 DTSTAMP:20261201T120000Z
 LAST-MODIFIED:20261201T120000Z

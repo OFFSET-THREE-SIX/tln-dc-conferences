@@ -1492,6 +1492,30 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f093606022bc@thelocalnational.com
+DTSTAMP:20261214T120000Z
+LAST-MODIFIED:20261214T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270121T180000
+DTEND;TZID=America/New_York:20270121T190000
+SUMMARY:RHA Town Hall: GWPD & Campus Safety
+LOCATION:Sign in to download the location
+DESCRIPTION:GW RHA welcomes the university community to attend this town ha
+ ll about campus safety. This will be an open dialogue between students and
+  administration about safety on campus and recent security changes in resi
+ dence halls. Attendees will learn about the rationale behind security redu
+ ctions on campus and best ways to…\n\nWhen: Thursday\, Jan. 21\, 2027\, 
+ 6–7 p.m.\nWhere: Sign in to download the location\nOrganizer: George Was
+ hington University\nFormat: In person\nEvent page: https://calendar.gwu.ed
+ u/event/rha-town-hall-gwpd-campus-safety\n\nListed by The Local National's
+  D.C. + Baltimore Conference Calendar. Confirm details with the organizer 
+ before you go.\nhttps://thelocalnational.com/conferences/#e-f093606022bc
+URL:https://calendar.gwu.edu/event/rha-town-hall-gwpd-campus-safety
+CATEGORIES:Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:9ab547f89d4e@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -1915,22 +1939,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:89f8f3f5118c@thelocalnational.com
-DTSTAMP:20261213T120000Z
-LAST-MODIFIED:20261213T120000Z
-SEQUENCE:9
+DTSTAMP:20261214T120000Z
+LAST-MODIFIED:20261214T120000Z
+SEQUENCE:10
 DTSTART;TZID=America/New_York:20270313T100000
-DTEND;TZID=America/New_York:20270313T160000
+DTEND;TZID=America/New_York:20270313T150000
 SUMMARY:Youth Leadership Convening
-LOCATION:UDC Building 56\, Heritage Hall
+LOCATION:UDC Building 38\, Room 203 - Windows Lounge
 DESCRIPTION:The Youth Leadership Convening is an annual convening of youth 
  leaders (14-24) from across the DMV who come together to share research\, 
  creative work\, advocacy\, and resources and to network with each other.\n
- \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 4 p.m.\nWhere: UDC Buildin
- g 56\, Heritage Hall\nOrganizer: University of the District of Columbia\nF
- ormat: In person\nEvent page: https://www.udc.edu/events/\n\nListed by The
-  Local National's D.C. + Baltimore Conference Calendar. Confirm details wi
- th the organizer before you go.\nhttps://thelocalnational.com/conferences/
- #e-89f8f3f5118c
+ \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 3 p.m.\nWhere: UDC Buildin
+ g 38\, Room 203 - Windows Lounge\nOrganizer: University of the District of
+  Columbia\nFormat: In person\nEvent page: https://www.udc.edu/events/\n\nL
+ isted by The Local National's D.C. + Baltimore Conference Calendar. Confir
+ m details with the organizer before you go.\nhttps://thelocalnational.com/
+ conferences/#e-89f8f3f5118c
 URL:https://www.udc.edu/events/
 CATEGORIES:TLN picks
 STATUS:CONFIRMED
