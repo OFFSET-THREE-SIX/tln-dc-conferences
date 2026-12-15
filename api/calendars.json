@@ -2,7 +2,7 @@
  "name": "D.C. Conference Calendar",
  "publisher": "The Local National",
  "page_url": "https://thelocalnational.com/conferences/",
- "updated": "2026-12-14T06:00:58-05:00",
+ "updated": "2026-12-15T06:00:36-05:00",
  "calendars": [
   {
    "slug": "all",
@@ -25,7 +25,7 @@
    "kind": "segment",
    "feed_name": "TLN D.C. Conferences: TLN picks",
    "description": "The events we think matter most for The Local National's beat: D.C. stories that show where national issues are headed.",
-   "count": 4,
+   "count": 3,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/tln-picks.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/tln-picks.ics",
@@ -70,7 +70,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Schools",
    "description": "Schools, education policy, students and teachers.",
-   "count": 6,
+   "count": 5,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/schools.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/schools.ics",
@@ -160,7 +160,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Economy",
    "description": "Jobs, wages, business, budgets, trade and technology.",
-   "count": 10,
+   "count": 9,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/economy.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/economy.ics",
@@ -175,7 +175,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Government and democracy",
    "description": "Elections, democracy, the courts, Congress and city government.",
-   "count": 8,
+   "count": 7,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/governance.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/governance.ics",

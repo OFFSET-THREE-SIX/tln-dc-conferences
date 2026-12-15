@@ -1339,6 +1339,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:4c87e7f76492@thelocalnational.com
+DTSTAMP:20261215T120000Z
+LAST-MODIFIED:20261215T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270106T160000
+DTEND;TZID=America/New_York:20270106T171500
+SUMMARY:How Did Mississippi Raise Reading Achievement?
+LOCATION:American Enterprise Institute
+DESCRIPTION:The AEI calendar feed doesn't say whether this is in person\; s
+ ome AEI events are online only\, so check the event page.\n\nWhen: Wednesd
+ ay\, Jan. 6\, 2027\, 4–5:15 p.m.\nWhere: American Enterprise Institute\n
+ Organizer: American Enterprise Institute\nEvent page: https://www.aei.org/
+ events/how-did-mississippi-raise-reading-achievement/\n\nListed by The Loc
+ al National's D.C. + Baltimore Conference Calendar. Confirm details with t
+ he organizer before you go.\nhttps://thelocalnational.com/conferences/#e-4
+ c87e7f76492
+URL:https://www.aei.org/events/how-did-mississippi-raise-reading-achievemen
+ t/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:da9437b3c9f3@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
