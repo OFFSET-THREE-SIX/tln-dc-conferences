@@ -271,6 +271,34 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:3f83d15b68b7@thelocalnational.com
+DTSTAMP:20261216T120000Z
+LAST-MODIFIED:20261216T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Baltimore City Recreation and Parks is hosting Trippin' with the Se
+ niors Pre-New Year'
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:Trippin' With The Seniors: The Ultimate Pre-New Year's Celebrat
+ ion! Get dressed up\, grab your friends\, and get ready to dance into the 
+ new year! Join us for an afternoon of great food\, live entertainment\, da
+ ncing\, and shopping with local vendors at the Baltimore Convention Center
+ ! For ages 50+ Your FREE ticket…\n\nWhen: Tuesday\, Dec. 29\nWhere: Balt
+ imore Convention Center\, One West Pratt Street\, Baltimore\, MD 21201\nOr
+ ganizer: Listed by the Baltimore Convention Center\nFormat: In person\nEve
+ nt page: https://www.bccenter.org/events/2026/baltimore-city-recreation-an
+ d-parks-is-hosting-trippin-with-the-seniors-pre-new-year\n\nListed by The 
+ Local National's Baltimore Conference Calendar. Confirm details with the o
+ rganizer before you go.\nhttps://thelocalnational.com/conferences/?region=
+ baltimore#e-3f83d15b68b7
+URL:https://www.bccenter.org/events/2026/baltimore-city-recreation-and-park
+ s-is-hosting-trippin-with-the-seniors-pre-new-year
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:493ef4666a76@thelocalnational.com
 DTSTAMP:20261125T120000Z
 LAST-MODIFIED:20261125T120000Z

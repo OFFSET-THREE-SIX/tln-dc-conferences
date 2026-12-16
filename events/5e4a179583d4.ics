@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Local National//DC Conference Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5e4a179583d4@thelocalnational.com
+DTSTAMP:20261216T120000Z
+LAST-MODIFIED:20261216T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270112T140000
+DTEND;TZID=America/New_York:20270112T160000
+SUMMARY:China’s global ambitions and the future of the international orde
+ r
+LOCATION:Washington\, DC
+DESCRIPTION:When: Tuesday\, Jan. 12\, 2027\, 2 p.m.\nWhere: Washington\, DC
+ \nOrganizer: Brookings Institution\nEvent page: https://www.brookings.edu/
+ events/chinas-global-ambitions-and-the-future-of-the-international-order/\
+ n\nListed by The Local National's D.C. Conference Calendar. Confirm detail
+ s with the organizer before you go.\nhttps://thelocalnational.com/conferen
+ ces/#e-5e4a179583d4
+URL:https://www.brookings.edu/events/chinas-global-ambitions-and-the-future
+ -of-the-international-order/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

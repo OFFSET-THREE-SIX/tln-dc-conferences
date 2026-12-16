@@ -1119,6 +1119,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bfaf81f1e60c@thelocalnational.com
+DTSTAMP:20261216T120000Z
+LAST-MODIFIED:20261216T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270107T100000
+DTEND;TZID=America/New_York:20270107T120000
+SUMMARY:Cutting government: The right way and the wrong way
+LOCATION:Washington\, DC
+DESCRIPTION:When: Thursday\, Jan. 7\, 2027\, 10 a.m.\nWhere: Washington\, D
+ C\nOrganizer: Brookings Institution\nEvent page: https://www.brookings.edu
+ /events/cutting-government-the-right-way-and-the-wrong-way/\n\nListed by T
+ he Local National's D.C. Conference Calendar. Confirm details with the org
+ anizer before you go.\nhttps://thelocalnational.com/conferences/#e-bfaf81f
+ 1e60c
+URL:https://www.brookings.edu/events/cutting-government-the-right-way-and-t
+ he-wrong-way/
+CATEGORIES:Government and democracy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:da9437b3c9f3@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -1166,6 +1187,27 @@ DESCRIPTION:The 106th annual meeting of the Transportation Research Board:
 URL:https://www.nationalacademies.org/events/887
 CATEGORIES:TLN picks,Major conferences,Transit,Economy,Government and democ
  racy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e4a179583d4@thelocalnational.com
+DTSTAMP:20261216T120000Z
+LAST-MODIFIED:20261216T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270112T140000
+DTEND;TZID=America/New_York:20270112T160000
+SUMMARY:China’s global ambitions and the future of the international orde
+ r
+LOCATION:Washington\, DC
+DESCRIPTION:When: Tuesday\, Jan. 12\, 2027\, 2 p.m.\nWhere: Washington\, DC
+ \nOrganizer: Brookings Institution\nEvent page: https://www.brookings.edu/
+ events/chinas-global-ambitions-and-the-future-of-the-international-order/\
+ n\nListed by The Local National's D.C. Conference Calendar. Confirm detail
+ s with the organizer before you go.\nhttps://thelocalnational.com/conferen
+ ces/#e-5e4a179583d4
+URL:https://www.brookings.edu/events/chinas-global-ambitions-and-the-future
+ -of-the-international-order/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1613,6 +1655,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:7be8e678501e@thelocalnational.com
+DTSTAMP:20261216T120000Z
+LAST-MODIFIED:20261216T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270227
+SUMMARY:Spring 2027 University Writing & Research Conference
+LOCATION:Virtual and Mount Vernon Campus\, 2100 Foxhall Rd. NW
+DESCRIPTION:Join the GW University Writing Program for the Spring 2027 Univ
+ ersity Writing & Research Conference. Former UW students will gather to sh
+ are knowledge\, insights\, and research stemming from their UW 1020 course
+ s with the larger GW community. The detailed Spring 2027 Conference Schedu
+ le will be released soon! Full…\n\nWhen: Feb. 25–26\, 2027\nWhere: Vir
+ tual and Mount Vernon Campus\, 2100 Foxhall Rd. NW\nOrganizer: George Wash
+ ington University\nFormat: In person and online\nCost: Free\nEvent page: h
+ ttps://calendar.gwu.edu/event/copy-of-fall-2026-university-writing-researc
+ h-conference\n\nListed by The Local National's D.C. Conference Calendar. C
+ onfirm details with the organizer before you go.\nhttps://thelocalnational
+ .com/conferences/#e-7be8e678501e
+URL:https://calendar.gwu.edu/event/copy-of-fall-2026-university-writing-res
+ earch-conference
+CATEGORIES:Major conferences,Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:0ae3073a5f71@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -1660,6 +1728,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:c15e449c79f4@thelocalnational.com
+DTSTAMP:20261216T120000Z
+LAST-MODIFIED:20261216T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270314T150000
+DTEND;TZID=America/New_York:20270314T200000
+SUMMARY:Reflections: Yesterday\, Today\, and Forever Fashion Event
+LOCATION:Walter E. Washington Convention Center\, 801 Allen Y. Lew Place NW
+ \, Washington\, DC 20001
+DESCRIPTION:When: Sunday\, March 14\, 2027\, 3–8 p.m.\nWhere: Walter E. W
+ ashington Convention Center\, 801 Allen Y. Lew Place NW\, Washington\, DC 
+ 20001\nOrganizer: Listed by Events DC\nFormat: In person\nEvent page: http
+ s://eventsdc.com/node/151222\n\nListed by The Local National's D.C. Confer
+ ence Calendar. Confirm details with the organizer before you go.\nhttps://
+ thelocalnational.com/conferences/#e-c15e449c79f4
+URL:https://eventsdc.com/node/151222
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a09a14d0a9cb@thelocalnational.com
 DTSTAMP:20261210T120000Z
 LAST-MODIFIED:20261210T120000Z
@@ -1684,6 +1772,27 @@ DESCRIPTION:Hosted by the GW Open Source Program Office (OSPO)\, this two-d
 URL:https://calendar.gwu.edu/event/oscon-2027-gw039s-third-annual-open-sour
  ce-conference
 CATEGORIES:Major conferences,Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d4bba375606@thelocalnational.com
+DTSTAMP:20261216T120000Z
+LAST-MODIFIED:20261216T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:Oncology Nursing Society
+LOCATION:Walter E. Washington Convention Center\, 801 Allen Y. Lew Place NW
+ \, Washington\, DC 20001
+DESCRIPTION:When: April 15–17\, 2027\nWhere: Walter E. Washington Convent
+ ion Center\, 801 Allen Y. Lew Place NW\, Washington\, DC 20001\nOrganizer:
+  Listed by Events DC\nFormat: In person\nEvent page: https://eventsdc.com/
+ node/2609\n\nListed by The Local National's D.C. Conference Calendar. Conf
+ irm details with the organizer before you go.\nhttps://thelocalnational.co
+ m/conferences/#e-1d4bba375606
+URL:https://eventsdc.com/node/2609
+CATEGORIES:Major conferences
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-15T06:00:36-05:00",
- "updated_label": "Tuesday, Dec. 15, 2026",
- "generated_for": "2026-12-15",
+ "updated": "2026-12-16T06:00:38-05:00",
+ "updated_label": "Wednesday, Dec. 16, 2026",
+ "generated_for": "2026-12-16",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -37,7 +37,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 30,
+   "count": 33,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -67,7 +67,7 @@
    "kind": "segment",
    "feed_name": "TLN D.C. Conferences: Major conferences",
    "description": "Multi-day conferences, conventions and summits.",
-   "count": 10,
+   "count": 12,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/major.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/major.ics",
@@ -82,7 +82,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Housing",
    "description": "Housing, homelessness, zoning, rent and development.",
-   "count": 4,
+   "count": 2,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/housing.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/housing.ics",
@@ -97,7 +97,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Schools",
    "description": "Schools, education policy, students and teachers.",
-   "count": 5,
+   "count": 6,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/schools.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/schools.ics",
@@ -157,7 +157,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Transit",
    "description": "Metro, buses, streets, transportation and infrastructure.",
-   "count": 3,
+   "count": 2,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/transit.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/transit.ics",
@@ -172,7 +172,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Health",
    "description": "Health care, public health, hospitals and mental health.",
-   "count": 4,
+   "count": 3,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/health.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/health.ics",
@@ -187,7 +187,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Economy",
    "description": "Jobs, wages, business, budgets, trade and technology.",
-   "count": 9,
+   "count": 8,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/economy.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/economy.ics",
@@ -2901,7 +2901,7 @@
    "tln_pick": false,
    "first_seen": "2026-12-05",
    "last_updated": "2026-12-10",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "15",
@@ -2975,7 +2975,7 @@
    "tln_pick": false,
    "first_seen": "2026-12-03",
    "last_updated": "2026-12-03",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "15",
@@ -3348,6 +3348,75 @@
    }
   },
   {
+   "id": "bfaf81f1e60c",
+   "title": "Cutting government: The right way and the wrong way",
+   "start_date": "2027-01-07",
+   "end_date": "2027-01-07",
+   "start_time": "10:00",
+   "end_time": "",
+   "all_day": false,
+   "start": "2027-01-07T10:00:00-05:00",
+   "end": "2027-01-07T12:00:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Thursday, Jan. 7, 2027, 10 a.m.",
+   "venue": "",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "Washington, DC",
+   "organizer": "Brookings Institution",
+   "format": "unknown",
+   "format_label": "",
+   "cost": "",
+   "summary": "",
+   "event_url": "https://www.brookings.edu/events/cutting-government-the-right-way-and-the-wrong-way/",
+   "registration_url": "",
+   "segments": [
+    "governance"
+   ],
+   "segment_names": [
+    "Government and democracy"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-16",
+   "last_updated": "2026-12-16",
+   "group": "January 2027",
+   "badge": {
+    "month": "Jan",
+    "day": "7",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-bfaf81f1e60c",
+    "ics": "https://calendar.thelocalnational.com/events/bfaf81f1e60c.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cutting%20government%3A%20The%20right%20way%20and%20the%20wrong%20way&dates=20270107T100000%2F20270107T120000&details=Event%20page%3A%20https%3A%2F%2Fwww.brookings.edu%2Fevents%2Fcutting-government-the-right-way-and-the-wrong-way%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-bfaf81f1e60c&location=Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Cutting%20government%3A%20The%20right%20way%20and%20the%20wrong%20way&startdt=2027-01-07T10%3A00%3A00-05%3A00&enddt=2027-01-07T12%3A00%3A00-05%3A00&allday=false&body=Event%20page%3A%20https%3A%2F%2Fwww.brookings.edu%2Fevents%2Fcutting-government-the-right-way-and-the-wrong-way%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-bfaf81f1e60c&location=Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Cutting%20government%3A%20The%20right%20way%20and%20the%20wrong%20way&startdt=2027-01-07T10%3A00%3A00-05%3A00&enddt=2027-01-07T12%3A00%3A00-05%3A00&allday=false&body=Event%20page%3A%20https%3A%2F%2Fwww.brookings.edu%2Fevents%2Fcutting-government-the-right-way-and-the-wrong-way%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-bfaf81f1e60c&location=Washington%2C%20DC"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Cutting government: The right way and the wrong way",
+    "startDate": "2027-01-07T10:00:00-05:00",
+    "endDate": "2027-01-07T12:00:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Washington, DC",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Brookings Institution"
+    },
+    "url": "https://www.brookings.edu/events/cutting-government-the-right-way-and-the-wrong-way/"
+   }
+  },
+  {
    "id": "da9437b3c9f3",
    "title": "How Reagan’s Military Buildup Won the Cold War: A Conversation with Roger Zakheim",
    "start_date": "2027-01-07",
@@ -3490,6 +3559,71 @@
     },
     "url": "https://www.nationalacademies.org/events/887",
     "description": "The 106th annual meeting of the Transportation Research Board: 500+ sessions and workshops and 100+ technical committee meetings across every transportation mode. Thousands of transportation officials, researchers and industry representatives attend."
+   }
+  },
+  {
+   "id": "5e4a179583d4",
+   "title": "China’s global ambitions and the future of the international order",
+   "start_date": "2027-01-12",
+   "end_date": "2027-01-12",
+   "start_time": "14:00",
+   "end_time": "",
+   "all_day": false,
+   "start": "2027-01-12T14:00:00-05:00",
+   "end": "2027-01-12T16:00:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Tuesday, Jan. 12, 2027, 2 p.m.",
+   "venue": "",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "Washington, DC",
+   "organizer": "Brookings Institution",
+   "format": "unknown",
+   "format_label": "",
+   "cost": "",
+   "summary": "",
+   "event_url": "https://www.brookings.edu/events/chinas-global-ambitions-and-the-future-of-the-international-order/",
+   "registration_url": "",
+   "segments": [],
+   "segment_names": [],
+   "tln_pick": false,
+   "first_seen": "2026-12-16",
+   "last_updated": "2026-12-16",
+   "group": "January 2027",
+   "badge": {
+    "month": "Jan",
+    "day": "12",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-5e4a179583d4",
+    "ics": "https://calendar.thelocalnational.com/events/5e4a179583d4.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=China%E2%80%99s%20global%20ambitions%20and%20the%20future%20of%20the%20international%20order&dates=20270112T140000%2F20270112T160000&details=Event%20page%3A%20https%3A%2F%2Fwww.brookings.edu%2Fevents%2Fchinas-global-ambitions-and-the-future-of-the-international-order%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-5e4a179583d4&location=Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=China%E2%80%99s%20global%20ambitions%20and%20the%20future%20of%20the%20international%20order&startdt=2027-01-12T14%3A00%3A00-05%3A00&enddt=2027-01-12T16%3A00%3A00-05%3A00&allday=false&body=Event%20page%3A%20https%3A%2F%2Fwww.brookings.edu%2Fevents%2Fchinas-global-ambitions-and-the-future-of-the-international-order%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-5e4a179583d4&location=Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=China%E2%80%99s%20global%20ambitions%20and%20the%20future%20of%20the%20international%20order&startdt=2027-01-12T14%3A00%3A00-05%3A00&enddt=2027-01-12T16%3A00%3A00-05%3A00&allday=false&body=Event%20page%3A%20https%3A%2F%2Fwww.brookings.edu%2Fevents%2Fchinas-global-ambitions-and-the-future-of-the-international-order%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-5e4a179583d4&location=Washington%2C%20DC"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "China’s global ambitions and the future of the international order",
+    "startDate": "2027-01-12T14:00:00-05:00",
+    "endDate": "2027-01-12T16:00:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Washington, DC",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Brookings Institution"
+    },
+    "url": "https://www.brookings.edu/events/chinas-global-ambitions-and-the-future-of-the-international-order/"
    }
   },
   {
@@ -4776,6 +4910,79 @@
    }
   },
   {
+   "id": "7be8e678501e",
+   "title": "Spring 2027 University Writing & Research Conference",
+   "start_date": "2027-02-25",
+   "end_date": "2027-02-26",
+   "start_time": "18:00",
+   "end_time": "",
+   "all_day": true,
+   "start": "2027-02-25",
+   "end": "2027-02-26",
+   "timezone": "America/New_York",
+   "when": "Feb. 25–26, 2027",
+   "venue": "Virtual and Mount Vernon Campus",
+   "address": "2100 Foxhall Rd. NW",
+   "city": "Washington, DC",
+   "location": "Virtual and Mount Vernon Campus, 2100 Foxhall Rd. NW",
+   "organizer": "George Washington University",
+   "format": "hybrid",
+   "format_label": "In person and online",
+   "cost": "Free",
+   "summary": "Join the GW University Writing Program for the Spring 2027 University Writing & Research Conference. Former UW students will gather to share knowledge, insights, and research stemming from their UW 1020 courses with the larger GW community. The detailed Spring 2027 Conference Schedule will be released soon! Full…",
+   "event_url": "https://calendar.gwu.edu/event/copy-of-fall-2026-university-writing-research-conference",
+   "registration_url": "",
+   "segments": [
+    "major",
+    "schools"
+   ],
+   "segment_names": [
+    "Major conferences",
+    "Schools"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-16",
+   "last_updated": "2026-12-16",
+   "group": "February 2027",
+   "badge": {
+    "month": "Feb",
+    "day": "25",
+    "range": "to Feb. 26"
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-7be8e678501e",
+    "ics": "https://calendar.thelocalnational.com/events/7be8e678501e.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Spring%202027%20University%20Writing%20%26%20Research%20Conference&dates=20270225%2F20270227&details=Join%20the%20GW%20University%20Writing%20Program%20for%20the%20Spring%202027%20University%20Writing%20%26%20Research%20Conference.%20Former%20UW%20students%20will%20gather%20to%20share%20knowledge%2C%20insights%2C%20and%20research%20stemming%20from%20their%20UW%201020%20courses%20with%20the%20larger%20GW%20community.%20The%20detailed%20Spring%202027%20Conference%20Schedule%20will%20be%20released%20soon%21%20Full%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Fcopy-of-fall-2026-university-writing-research-conference%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-7be8e678501e&location=Virtual%20and%20Mount%20Vernon%20Campus%2C%202100%20Foxhall%20Rd.%20NW",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Spring%202027%20University%20Writing%20%26%20Research%20Conference&startdt=2027-02-25&enddt=2027-02-27&allday=true&body=Join%20the%20GW%20University%20Writing%20Program%20for%20the%20Spring%202027%20University%20Writing%20%26%20Research%20Conference.%20Former%20UW%20students%20will%20gather%20to%20share%20knowledge%2C%20insights%2C%20and%20research%20stemming%20from%20their%20UW%201020%20courses%20with%20the%20larger%20GW%20community.%20The%20detailed%20Spring%202027%20Conference%20Schedule%20will%20be%20released%20soon%21%20Full%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Fcopy-of-fall-2026-university-writing-research-conference%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-7be8e678501e&location=Virtual%20and%20Mount%20Vernon%20Campus%2C%202100%20Foxhall%20Rd.%20NW",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Spring%202027%20University%20Writing%20%26%20Research%20Conference&startdt=2027-02-25&enddt=2027-02-27&allday=true&body=Join%20the%20GW%20University%20Writing%20Program%20for%20the%20Spring%202027%20University%20Writing%20%26%20Research%20Conference.%20Former%20UW%20students%20will%20gather%20to%20share%20knowledge%2C%20insights%2C%20and%20research%20stemming%20from%20their%20UW%201020%20courses%20with%20the%20larger%20GW%20community.%20The%20detailed%20Spring%202027%20Conference%20Schedule%20will%20be%20released%20soon%21%20Full%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Fcopy-of-fall-2026-university-writing-research-conference%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-7be8e678501e&location=Virtual%20and%20Mount%20Vernon%20Campus%2C%202100%20Foxhall%20Rd.%20NW"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Spring 2027 University Writing & Research Conference",
+    "startDate": "2027-02-25",
+    "endDate": "2027-02-26",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Virtual and Mount Vernon Campus",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US",
+      "streetAddress": "2100 Foxhall Rd. NW"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "George Washington University"
+    },
+    "url": "https://calendar.gwu.edu/event/copy-of-fall-2026-university-writing-research-conference",
+    "description": "Join the GW University Writing Program for the Spring 2027 University Writing & Research Conference. Former UW students will gather to share knowledge, insights, and research stemming from their UW 1020 courses with the larger GW community. The detailed Spring 2027 Conference Schedule will be released soon! Full…"
+   }
+  },
+  {
    "id": "0ae3073a5f71",
    "title": "Principles First 2027 Summit",
    "start_date": "2027-02-26",
@@ -4919,6 +5126,72 @@
    }
   },
   {
+   "id": "c15e449c79f4",
+   "title": "Reflections: Yesterday, Today, and Forever Fashion Event",
+   "start_date": "2027-03-14",
+   "end_date": "2027-03-14",
+   "start_time": "15:00",
+   "end_time": "20:00",
+   "all_day": false,
+   "start": "2027-03-14T15:00:00-04:00",
+   "end": "2027-03-14T20:00:00-04:00",
+   "timezone": "America/New_York",
+   "when": "Sunday, March 14, 2027, 3–8 p.m.",
+   "venue": "Walter E. Washington Convention Center",
+   "address": "801 Allen Y. Lew Place NW, Washington, DC 20001",
+   "city": "Washington, DC",
+   "location": "Walter E. Washington Convention Center, 801 Allen Y. Lew Place NW, Washington, DC 20001",
+   "organizer": "Listed by Events DC",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "",
+   "event_url": "https://eventsdc.com/node/151222",
+   "registration_url": "",
+   "segments": [],
+   "segment_names": [],
+   "tln_pick": false,
+   "first_seen": "2026-12-16",
+   "last_updated": "2026-12-16",
+   "group": "March 2027",
+   "badge": {
+    "month": "Mar",
+    "day": "14",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-c15e449c79f4",
+    "ics": "https://calendar.thelocalnational.com/events/c15e449c79f4.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reflections%3A%20Yesterday%2C%20Today%2C%20and%20Forever%20Fashion%20Event&dates=20270314T150000%2F20270314T200000&details=Event%20page%3A%20https%3A%2F%2Feventsdc.com%2Fnode%2F151222%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-c15e449c79f4&location=Walter%20E.%20Washington%20Convention%20Center%2C%20801%20Allen%20Y.%20Lew%20Place%20NW%2C%20Washington%2C%20DC%2020001&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Reflections%3A%20Yesterday%2C%20Today%2C%20and%20Forever%20Fashion%20Event&startdt=2027-03-14T15%3A00%3A00-04%3A00&enddt=2027-03-14T20%3A00%3A00-04%3A00&allday=false&body=Event%20page%3A%20https%3A%2F%2Feventsdc.com%2Fnode%2F151222%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-c15e449c79f4&location=Walter%20E.%20Washington%20Convention%20Center%2C%20801%20Allen%20Y.%20Lew%20Place%20NW%2C%20Washington%2C%20DC%2020001",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Reflections%3A%20Yesterday%2C%20Today%2C%20and%20Forever%20Fashion%20Event&startdt=2027-03-14T15%3A00%3A00-04%3A00&enddt=2027-03-14T20%3A00%3A00-04%3A00&allday=false&body=Event%20page%3A%20https%3A%2F%2Feventsdc.com%2Fnode%2F151222%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-c15e449c79f4&location=Walter%20E.%20Washington%20Convention%20Center%2C%20801%20Allen%20Y.%20Lew%20Place%20NW%2C%20Washington%2C%20DC%2020001"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Reflections: Yesterday, Today, and Forever Fashion Event",
+    "startDate": "2027-03-14T15:00:00-04:00",
+    "endDate": "2027-03-14T20:00:00-04:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Walter E. Washington Convention Center",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US",
+      "streetAddress": "801 Allen Y. Lew Place NW"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Listed by Events DC"
+    },
+    "url": "https://eventsdc.com/node/151222"
+   }
+  },
+  {
    "id": "a09a14d0a9cb",
    "title": "OSCON 2027: GW's Third Annual Open Source Conference",
    "start_date": "2027-03-31",
@@ -4989,6 +5262,76 @@
     },
     "url": "https://calendar.gwu.edu/event/oscon-2027-gw039s-third-annual-open-source-conference",
     "description": "Hosted by the GW Open Source Program Office (OSPO), this two-day conference brings together students, faculty, and staff passionate about open-source software, with guests from Washington, DC and beyond. Whether you’re an experienced contributor or just beginning, this event offers a platform to learn, share, and…"
+   }
+  },
+  {
+   "id": "1d4bba375606",
+   "title": "Oncology Nursing Society",
+   "start_date": "2027-04-15",
+   "end_date": "2027-04-17",
+   "start_time": "",
+   "end_time": "",
+   "all_day": true,
+   "start": "2027-04-15",
+   "end": "2027-04-17",
+   "timezone": "America/New_York",
+   "when": "April 15–17, 2027",
+   "venue": "Walter E. Washington Convention Center",
+   "address": "801 Allen Y. Lew Place NW, Washington, DC 20001",
+   "city": "Washington, DC",
+   "location": "Walter E. Washington Convention Center, 801 Allen Y. Lew Place NW, Washington, DC 20001",
+   "organizer": "Listed by Events DC",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "",
+   "event_url": "https://eventsdc.com/node/2609",
+   "registration_url": "",
+   "segments": [
+    "major"
+   ],
+   "segment_names": [
+    "Major conferences"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-16",
+   "last_updated": "2026-12-16",
+   "group": "April 2027",
+   "badge": {
+    "month": "Apr",
+    "day": "15",
+    "range": "to April 17"
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-1d4bba375606",
+    "ics": "https://calendar.thelocalnational.com/events/1d4bba375606.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Oncology%20Nursing%20Society&dates=20270415%2F20270418&details=Event%20page%3A%20https%3A%2F%2Feventsdc.com%2Fnode%2F2609%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-1d4bba375606&location=Walter%20E.%20Washington%20Convention%20Center%2C%20801%20Allen%20Y.%20Lew%20Place%20NW%2C%20Washington%2C%20DC%2020001",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Oncology%20Nursing%20Society&startdt=2027-04-15&enddt=2027-04-18&allday=true&body=Event%20page%3A%20https%3A%2F%2Feventsdc.com%2Fnode%2F2609%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-1d4bba375606&location=Walter%20E.%20Washington%20Convention%20Center%2C%20801%20Allen%20Y.%20Lew%20Place%20NW%2C%20Washington%2C%20DC%2020001",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Oncology%20Nursing%20Society&startdt=2027-04-15&enddt=2027-04-18&allday=true&body=Event%20page%3A%20https%3A%2F%2Feventsdc.com%2Fnode%2F2609%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-1d4bba375606&location=Walter%20E.%20Washington%20Convention%20Center%2C%20801%20Allen%20Y.%20Lew%20Place%20NW%2C%20Washington%2C%20DC%2020001"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Oncology Nursing Society",
+    "startDate": "2027-04-15",
+    "endDate": "2027-04-17",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Walter E. Washington Convention Center",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US",
+      "streetAddress": "801 Allen Y. Lew Place NW"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Listed by Events DC"
+    },
+    "url": "https://eventsdc.com/node/2609"
    }
   }
  ]

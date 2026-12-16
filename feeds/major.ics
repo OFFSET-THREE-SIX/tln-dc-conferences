@@ -260,6 +260,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:7be8e678501e@thelocalnational.com
+DTSTAMP:20261216T120000Z
+LAST-MODIFIED:20261216T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270227
+SUMMARY:Spring 2027 University Writing & Research Conference
+LOCATION:Virtual and Mount Vernon Campus\, 2100 Foxhall Rd. NW
+DESCRIPTION:Join the GW University Writing Program for the Spring 2027 Univ
+ ersity Writing & Research Conference. Former UW students will gather to sh
+ are knowledge\, insights\, and research stemming from their UW 1020 course
+ s with the larger GW community. The detailed Spring 2027 Conference Schedu
+ le will be released soon! Full…\n\nWhen: Feb. 25–26\, 2027\nWhere: Vir
+ tual and Mount Vernon Campus\, 2100 Foxhall Rd. NW\nOrganizer: George Wash
+ ington University\nFormat: In person and online\nCost: Free\nEvent page: h
+ ttps://calendar.gwu.edu/event/copy-of-fall-2026-university-writing-researc
+ h-conference\n\nListed by The Local National's D.C. Conference Calendar. C
+ onfirm details with the organizer before you go.\nhttps://thelocalnational
+ .com/conferences/#e-7be8e678501e
+URL:https://calendar.gwu.edu/event/copy-of-fall-2026-university-writing-res
+ earch-conference
+CATEGORIES:Major conferences,Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:0ae3073a5f71@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -308,6 +334,27 @@ DESCRIPTION:Hosted by the GW Open Source Program Office (OSPO)\, this two-d
 URL:https://calendar.gwu.edu/event/oscon-2027-gw039s-third-annual-open-sour
  ce-conference
 CATEGORIES:Major conferences,Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d4bba375606@thelocalnational.com
+DTSTAMP:20261216T120000Z
+LAST-MODIFIED:20261216T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270418
+SUMMARY:Oncology Nursing Society
+LOCATION:Walter E. Washington Convention Center\, 801 Allen Y. Lew Place NW
+ \, Washington\, DC 20001
+DESCRIPTION:When: April 15–17\, 2027\nWhere: Walter E. Washington Convent
+ ion Center\, 801 Allen Y. Lew Place NW\, Washington\, DC 20001\nOrganizer:
+  Listed by Events DC\nFormat: In person\nEvent page: https://eventsdc.com/
+ node/2609\n\nListed by The Local National's D.C. Conference Calendar. Conf
+ irm details with the organizer before you go.\nhttps://thelocalnational.co
+ m/conferences/#e-1d4bba375606
+URL:https://eventsdc.com/node/2609
+CATEGORIES:Major conferences
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

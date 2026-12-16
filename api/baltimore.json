@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/?region=baltimore",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-15T06:00:36-05:00",
- "updated_label": "Tuesday, Dec. 15, 2026",
- "generated_for": "2026-12-15",
+ "updated": "2026-12-16T06:00:38-05:00",
+ "updated_label": "Wednesday, Dec. 16, 2026",
+ "generated_for": "2026-12-16",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -52,7 +52,7 @@
    "kind": "segment",
    "feed_name": "TLN Baltimore Conferences: TLN picks",
    "description": "The events we think matter most for The Local National's beat: Baltimore stories that show where national issues are headed.",
-   "count": 1,
+   "count": 0,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-tln-picks.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-tln-picks.ics",
@@ -202,7 +202,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Government and democracy",
    "description": "Elections, democracy, the courts, Congress and city government.",
-   "count": 1,
+   "count": 0,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-governance.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-governance.ics",
@@ -827,7 +827,7 @@
    "tln_pick": true,
    "first_seen": "2026-12-10",
    "last_updated": "2026-12-10",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "15",
@@ -863,6 +863,73 @@
     },
     "url": "https://gbc.org/event/legislative-priorities-briefing/",
     "description": "With the 2027 Maryland General Assembly session fast approaching, we invite you to convene with regional policy leaders for a timely update. Join GBC staff on Tuesday, December 15 for a focused discussion on the status of GBC’s legislative priorities and key policy items for the 2027 legislative session in Annapolis."
+   }
+  },
+  {
+   "id": "3f83d15b68b7",
+   "title": "Baltimore City Recreation and Parks is hosting Trippin' with the Seniors Pre-New Year'",
+   "start_date": "2026-12-29",
+   "end_date": "2026-12-29",
+   "start_time": "",
+   "end_time": "",
+   "all_day": true,
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "timezone": "America/New_York",
+   "when": "Tuesday, Dec. 29",
+   "venue": "Baltimore Convention Center",
+   "address": "One West Pratt Street, Baltimore, MD 21201",
+   "city": "Baltimore, MD",
+   "location": "Baltimore Convention Center, One West Pratt Street, Baltimore, MD 21201",
+   "organizer": "Listed by the Baltimore Convention Center",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "Trippin' With The Seniors: The Ultimate Pre-New Year's Celebration! Get dressed up, grab your friends, and get ready to dance into the new year! Join us for an afternoon of great food, live entertainment, dancing, and shopping with local vendors at the Baltimore Convention Center! For ages 50+ Your FREE ticket…",
+   "event_url": "https://www.bccenter.org/events/2026/baltimore-city-recreation-and-parks-is-hosting-trippin-with-the-seniors-pre-new-year",
+   "registration_url": "",
+   "segments": [],
+   "segment_names": [],
+   "tln_pick": false,
+   "first_seen": "2026-12-16",
+   "last_updated": "2026-12-16",
+   "group": "December 2026",
+   "badge": {
+    "month": "Dec",
+    "day": "29",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/?region=baltimore#e-3f83d15b68b7",
+    "ics": "https://calendar.thelocalnational.com/events/3f83d15b68b7.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Baltimore%20City%20Recreation%20and%20Parks%20is%20hosting%20Trippin%27%20with%20the%20Seniors%20Pre-New%20Year%27&dates=20261229%2F20261230&details=Trippin%27%20With%20The%20Seniors%3A%20The%20Ultimate%20Pre-New%20Year%27s%20Celebration%21%20Get%20dressed%20up%2C%20grab%20your%20friends%2C%20and%20get%20ready%20to%20dance%20into%20the%20new%20year%21%20Join%20us%20for%20an%20afternoon%20of%20great%20food%2C%20live%20entertainment%2C%20dancing%2C%20and%20shopping%20with%20local%20vendors%20at%20the%20Baltimore%20Convention%20Center%21%20For%20ages%2050%2B%20Your%20FREE%20ticket%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2026%2Fbaltimore-city-recreation-and-parks-is-hosting-trippin-with-the-seniors-pre-new-year%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-3f83d15b68b7&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Baltimore%20City%20Recreation%20and%20Parks%20is%20hosting%20Trippin%27%20with%20the%20Seniors%20Pre-New%20Year%27&startdt=2026-12-29&enddt=2026-12-30&allday=true&body=Trippin%27%20With%20The%20Seniors%3A%20The%20Ultimate%20Pre-New%20Year%27s%20Celebration%21%20Get%20dressed%20up%2C%20grab%20your%20friends%2C%20and%20get%20ready%20to%20dance%20into%20the%20new%20year%21%20Join%20us%20for%20an%20afternoon%20of%20great%20food%2C%20live%20entertainment%2C%20dancing%2C%20and%20shopping%20with%20local%20vendors%20at%20the%20Baltimore%20Convention%20Center%21%20For%20ages%2050%2B%20Your%20FREE%20ticket%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2026%2Fbaltimore-city-recreation-and-parks-is-hosting-trippin-with-the-seniors-pre-new-year%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-3f83d15b68b7&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Baltimore%20City%20Recreation%20and%20Parks%20is%20hosting%20Trippin%27%20with%20the%20Seniors%20Pre-New%20Year%27&startdt=2026-12-29&enddt=2026-12-30&allday=true&body=Trippin%27%20With%20The%20Seniors%3A%20The%20Ultimate%20Pre-New%20Year%27s%20Celebration%21%20Get%20dressed%20up%2C%20grab%20your%20friends%2C%20and%20get%20ready%20to%20dance%20into%20the%20new%20year%21%20Join%20us%20for%20an%20afternoon%20of%20great%20food%2C%20live%20entertainment%2C%20dancing%2C%20and%20shopping%20with%20local%20vendors%20at%20the%20Baltimore%20Convention%20Center%21%20For%20ages%2050%2B%20Your%20FREE%20ticket%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2026%2Fbaltimore-city-recreation-and-parks-is-hosting-trippin-with-the-seniors-pre-new-year%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-3f83d15b68b7&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Baltimore City Recreation and Parks is hosting Trippin' with the Seniors Pre-New Year'",
+    "startDate": "2026-12-29",
+    "endDate": "2026-12-29",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Baltimore Convention Center",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Baltimore",
+      "addressRegion": "MD",
+      "addressCountry": "US",
+      "streetAddress": "One West Pratt Street"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Listed by the Baltimore Convention Center"
+    },
+    "url": "https://www.bccenter.org/events/2026/baltimore-city-recreation-and-parks-is-hosting-trippin-with-the-seniors-pre-new-year",
+    "description": "Trippin' With The Seniors: The Ultimate Pre-New Year's Celebration! Get dressed up, grab your friends, and get ready to dance into the new year! Join us for an afternoon of great food, live entertainment, dancing, and shopping with local vendors at the Baltimore Convention Center! For ages 50+ Your FREE ticket…"
    }
   },
   {

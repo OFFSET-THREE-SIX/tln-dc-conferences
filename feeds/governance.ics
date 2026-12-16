@@ -282,6 +282,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:bfaf81f1e60c@thelocalnational.com
+DTSTAMP:20261216T120000Z
+LAST-MODIFIED:20261216T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270107T100000
+DTEND;TZID=America/New_York:20270107T120000
+SUMMARY:Cutting government: The right way and the wrong way
+LOCATION:Washington\, DC
+DESCRIPTION:When: Thursday\, Jan. 7\, 2027\, 10 a.m.\nWhere: Washington\, D
+ C\nOrganizer: Brookings Institution\nEvent page: https://www.brookings.edu
+ /events/cutting-government-the-right-way-and-the-wrong-way/\n\nListed by T
+ he Local National's D.C. Conference Calendar. Confirm details with the org
+ anizer before you go.\nhttps://thelocalnational.com/conferences/#e-bfaf81f
+ 1e60c
+URL:https://www.brookings.edu/events/cutting-government-the-right-way-and-t
+ he-wrong-way/
+CATEGORIES:Government and democracy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e306f59d9ee1@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
