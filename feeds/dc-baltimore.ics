@@ -1708,6 +1708,29 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:410428a8d035@thelocalnational.com
+DTSTAMP:20261217T120000Z
+LAST-MODIFIED:20261217T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270125T130000
+DTEND;TZID=America/New_York:20270125T140000
+SUMMARY:To Stop a Crisis: Robert Doar and Former Deputy Treasury Secretary 
+ Justin Muzinich in Conversation
+LOCATION:American Enterprise Institute
+DESCRIPTION:The AEI calendar feed doesn't say whether this is in person\; s
+ ome AEI events are online only\, so check the event page.\n\nWhen: Monday\
+ , Jan. 25\, 2027\, 1–2 p.m.\nWhere: American Enterprise Institute\nOrgan
+ izer: American Enterprise Institute\nEvent page: https://www.aei.org/event
+ s/to-stop-a-crisis-robert-doar-and-former-deputy-treasury-secretary-justin
+ -muzinich-in-conversation/\n\nListed by The Local National's D.C. + Baltim
+ ore Conference Calendar. Confirm details with the organizer before you go.
+ \nhttps://thelocalnational.com/conferences/#e-410428a8d035
+URL:https://www.aei.org/events/to-stop-a-crisis-robert-doar-and-former-depu
+ ty-treasury-secretary-justin-muzinich-in-conversation/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:6d17f07e71cc@thelocalnational.com
 DTSTAMP:20261212T120000Z
 LAST-MODIFIED:20261212T120000Z
@@ -1730,6 +1753,28 @@ DESCRIPTION:The low-income housing tax credit (LIHTC) is the nation’s lar
 URL:https://www.urban.org/events/optimizing-low-income-housing-tax-credit-i
  ncrease-supply-affordable-housing
 CATEGORIES:Housing,Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:445b0019b830@thelocalnational.com
+DTSTAMP:20261217T120000Z
+LAST-MODIFIED:20261217T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270126T170000
+DTEND;TZID=America/New_York:20270126T180000
+SUMMARY:Nothing Serious: A Book Event with Rikki Schlott
+LOCATION:American Enterprise Institute
+DESCRIPTION:The AEI calendar feed doesn't say whether this is in person\; s
+ ome AEI events are online only\, so check the event page.\n\nWhen: Tuesday
+ \, Jan. 26\, 2027\, 5–6 p.m.\nWhere: American Enterprise Institute\nOrga
+ nizer: American Enterprise Institute\nEvent page: https://www.aei.org/even
+ ts/nothing-serious-a-book-event-with-rikki-schlott/\n\nListed by The Local
+  National's D.C. + Baltimore Conference Calendar. Confirm details with the
+  organizer before you go.\nhttps://thelocalnational.com/conferences/#e-445
+ b0019b830
+URL:https://www.aei.org/events/nothing-serious-a-book-event-with-rikki-schl
+ ott/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

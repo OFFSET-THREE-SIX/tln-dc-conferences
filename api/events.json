@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-16T06:00:38-05:00",
- "updated_label": "Wednesday, Dec. 16, 2026",
- "generated_for": "2026-12-16",
+ "updated": "2026-12-17T06:00:51-05:00",
+ "updated_label": "Thursday, Dec. 17, 2026",
+ "generated_for": "2026-12-17",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -37,7 +37,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 33,
+   "count": 34,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -3041,7 +3041,7 @@
    "tln_pick": false,
    "first_seen": "2026-12-09",
    "last_updated": "2026-12-09",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "16",
@@ -4054,6 +4054,72 @@
    }
   },
   {
+   "id": "410428a8d035",
+   "title": "To Stop a Crisis: Robert Doar and Former Deputy Treasury Secretary Justin Muzinich in Conversation",
+   "start_date": "2027-01-25",
+   "end_date": "2027-01-25",
+   "start_time": "13:00",
+   "end_time": "14:00",
+   "all_day": false,
+   "start": "2027-01-25T13:00:00-05:00",
+   "end": "2027-01-25T14:00:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Monday, Jan. 25, 2027, 1–2 p.m.",
+   "venue": "American Enterprise Institute",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "American Enterprise Institute",
+   "organizer": "American Enterprise Institute",
+   "format": "unknown",
+   "format_label": "",
+   "cost": "",
+   "summary": "The AEI calendar feed doesn't say whether this is in person; some AEI events are online only, so check the event page.",
+   "event_url": "https://www.aei.org/events/to-stop-a-crisis-robert-doar-and-former-deputy-treasury-secretary-justin-muzinich-in-conversation/",
+   "registration_url": "",
+   "segments": [],
+   "segment_names": [],
+   "tln_pick": false,
+   "first_seen": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "group": "January 2027",
+   "badge": {
+    "month": "Jan",
+    "day": "25",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-410428a8d035",
+    "ics": "https://calendar.thelocalnational.com/events/410428a8d035.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=To%20Stop%20a%20Crisis%3A%20Robert%20Doar%20and%20Former%20Deputy%20Treasury%20Secretary%20Justin%20Muzinich%20in%20Conversation&dates=20270125T130000%2F20270125T140000&details=The%20AEI%20calendar%20feed%20doesn%27t%20say%20whether%20this%20is%20in%20person%3B%20some%20AEI%20events%20are%20online%20only%2C%20so%20check%20the%20event%20page.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.aei.org%2Fevents%2Fto-stop-a-crisis-robert-doar-and-former-deputy-treasury-secretary-justin-muzinich-in-conversation%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-410428a8d035&location=American%20Enterprise%20Institute&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=To%20Stop%20a%20Crisis%3A%20Robert%20Doar%20and%20Former%20Deputy%20Treasury%20Secretary%20Justin%20Muzinich%20in%20Conversation&startdt=2027-01-25T13%3A00%3A00-05%3A00&enddt=2027-01-25T14%3A00%3A00-05%3A00&allday=false&body=The%20AEI%20calendar%20feed%20doesn%27t%20say%20whether%20this%20is%20in%20person%3B%20some%20AEI%20events%20are%20online%20only%2C%20so%20check%20the%20event%20page.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.aei.org%2Fevents%2Fto-stop-a-crisis-robert-doar-and-former-deputy-treasury-secretary-justin-muzinich-in-conversation%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-410428a8d035&location=American%20Enterprise%20Institute",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=To%20Stop%20a%20Crisis%3A%20Robert%20Doar%20and%20Former%20Deputy%20Treasury%20Secretary%20Justin%20Muzinich%20in%20Conversation&startdt=2027-01-25T13%3A00%3A00-05%3A00&enddt=2027-01-25T14%3A00%3A00-05%3A00&allday=false&body=The%20AEI%20calendar%20feed%20doesn%27t%20say%20whether%20this%20is%20in%20person%3B%20some%20AEI%20events%20are%20online%20only%2C%20so%20check%20the%20event%20page.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.aei.org%2Fevents%2Fto-stop-a-crisis-robert-doar-and-former-deputy-treasury-secretary-justin-muzinich-in-conversation%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-410428a8d035&location=American%20Enterprise%20Institute"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "To Stop a Crisis: Robert Doar and Former Deputy Treasury Secretary Justin Muzinich in Conversation",
+    "startDate": "2027-01-25T13:00:00-05:00",
+    "endDate": "2027-01-25T14:00:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "American Enterprise Institute",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "American Enterprise Institute"
+    },
+    "url": "https://www.aei.org/events/to-stop-a-crisis-robert-doar-and-former-deputy-treasury-secretary-justin-muzinich-in-conversation/",
+    "description": "The AEI calendar feed doesn't say whether this is in person; some AEI events are online only, so check the event page."
+   }
+  },
+  {
    "id": "6d17f07e71cc",
    "title": "Optimizing the Low-Income Housing Tax Credit to Increase the Supply of Affordable Housing",
    "start_date": "2027-01-26",
@@ -4123,6 +4189,72 @@
     },
     "url": "https://www.urban.org/events/optimizing-low-income-housing-tax-credit-increase-supply-affordable-housing",
     "description": "The low-income housing tax credit (LIHTC) is the nation’s largest affordable housing finance program, supporting at least 3.3 million affordable rental units over its 40-year history. As construction costs have risen across the country, building LIHTC-supported housing has become increasingly challenging and…"
+   }
+  },
+  {
+   "id": "445b0019b830",
+   "title": "Nothing Serious: A Book Event with Rikki Schlott",
+   "start_date": "2027-01-26",
+   "end_date": "2027-01-26",
+   "start_time": "17:00",
+   "end_time": "18:00",
+   "all_day": false,
+   "start": "2027-01-26T17:00:00-05:00",
+   "end": "2027-01-26T18:00:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Tuesday, Jan. 26, 2027, 5–6 p.m.",
+   "venue": "American Enterprise Institute",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "American Enterprise Institute",
+   "organizer": "American Enterprise Institute",
+   "format": "unknown",
+   "format_label": "",
+   "cost": "",
+   "summary": "The AEI calendar feed doesn't say whether this is in person; some AEI events are online only, so check the event page.",
+   "event_url": "https://www.aei.org/events/nothing-serious-a-book-event-with-rikki-schlott/",
+   "registration_url": "",
+   "segments": [],
+   "segment_names": [],
+   "tln_pick": false,
+   "first_seen": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "group": "January 2027",
+   "badge": {
+    "month": "Jan",
+    "day": "26",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-445b0019b830",
+    "ics": "https://calendar.thelocalnational.com/events/445b0019b830.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Nothing%20Serious%3A%20A%20Book%20Event%20with%20Rikki%20Schlott&dates=20270126T170000%2F20270126T180000&details=The%20AEI%20calendar%20feed%20doesn%27t%20say%20whether%20this%20is%20in%20person%3B%20some%20AEI%20events%20are%20online%20only%2C%20so%20check%20the%20event%20page.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.aei.org%2Fevents%2Fnothing-serious-a-book-event-with-rikki-schlott%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-445b0019b830&location=American%20Enterprise%20Institute&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Nothing%20Serious%3A%20A%20Book%20Event%20with%20Rikki%20Schlott&startdt=2027-01-26T17%3A00%3A00-05%3A00&enddt=2027-01-26T18%3A00%3A00-05%3A00&allday=false&body=The%20AEI%20calendar%20feed%20doesn%27t%20say%20whether%20this%20is%20in%20person%3B%20some%20AEI%20events%20are%20online%20only%2C%20so%20check%20the%20event%20page.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.aei.org%2Fevents%2Fnothing-serious-a-book-event-with-rikki-schlott%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-445b0019b830&location=American%20Enterprise%20Institute",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Nothing%20Serious%3A%20A%20Book%20Event%20with%20Rikki%20Schlott&startdt=2027-01-26T17%3A00%3A00-05%3A00&enddt=2027-01-26T18%3A00%3A00-05%3A00&allday=false&body=The%20AEI%20calendar%20feed%20doesn%27t%20say%20whether%20this%20is%20in%20person%3B%20some%20AEI%20events%20are%20online%20only%2C%20so%20check%20the%20event%20page.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.aei.org%2Fevents%2Fnothing-serious-a-book-event-with-rikki-schlott%2F%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-445b0019b830&location=American%20Enterprise%20Institute"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Nothing Serious: A Book Event with Rikki Schlott",
+    "startDate": "2027-01-26T17:00:00-05:00",
+    "endDate": "2027-01-26T18:00:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "American Enterprise Institute",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "American Enterprise Institute"
+    },
+    "url": "https://www.aei.org/events/nothing-serious-a-book-event-with-rikki-schlott/",
+    "description": "The AEI calendar feed doesn't say whether this is in person; some AEI events are online only, so check the event page."
    }
   },
   {
