@@ -2,7 +2,7 @@
  "name": "D.C. Conference Calendar",
  "publisher": "The Local National",
  "page_url": "https://thelocalnational.com/conferences/",
- "updated": "2026-12-17T06:00:51-05:00",
+ "updated": "2026-12-18T06:00:49-05:00",
  "calendars": [
   {
    "slug": "all",
@@ -10,7 +10,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 34,
+   "count": 35,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -55,7 +55,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Housing",
    "description": "Housing, homelessness, zoning, rent and development.",
-   "count": 2,
+   "count": 3,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/housing.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/housing.ics",
@@ -70,7 +70,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Schools",
    "description": "Schools, education policy, students and teachers.",
-   "count": 6,
+   "count": 7,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/schools.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/schools.ics",
@@ -160,7 +160,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Economy",
    "description": "Jobs, wages, business, budgets, trade and technology.",
-   "count": 8,
+   "count": 11,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/economy.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/economy.ics",

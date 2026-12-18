@@ -1584,6 +1584,31 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:1fc186152ee3@thelocalnational.com
+DTSTAMP:20261218T120000Z
+LAST-MODIFIED:20261218T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270121T130000
+DTEND;TZID=America/New_York:20270121T160000
+SUMMARY:Preserving Affordable Housing Through Home Modernization
+LOCATION:Washington\, DC
+DESCRIPTION:Building more housing is essential to addressing America’s af
+ fordability crisis. But in many markets\, preserving and modernizing exist
+ ing homes can better sustain affordable supply\, strengthen neighborhoods\
+ , and bolster economic opportunity. Today’s home repair programs\, thoug
+ h\, are falling short of this challenge…\n\nWhen: Thursday\, Jan. 21\, 2
+ 027\, 1–4 p.m.\nWhere: Washington\, DC\nOrganizer: Urban Institute\nEven
+ t page: https://www.urban.org/events/preserving-affordable-housing-through
+ -home-modernization\n\nListed by The Local National's D.C. + Baltimore Con
+ ference Calendar. Confirm details with the organizer before you go.\nhttps
+ ://thelocalnational.com/conferences/#e-1fc186152ee3
+URL:https://www.urban.org/events/preserving-affordable-housing-through-home
+ -modernization
+CATEGORIES:Housing,Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:f093606022bc@thelocalnational.com
 DTSTAMP:20261214T120000Z
 LAST-MODIFIED:20261214T120000Z
@@ -2097,6 +2122,58 @@ DESCRIPTION:Seventh annual summit of the center-right pro-democracy group P
   go.\nhttps://thelocalnational.com/conferences/#e-0ae3073a5f71
 URL:https://www.principlesfirst.us/summit/principles-first-2027-summit/
 CATEGORIES:Major conferences,Government and democracy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51fb7e9f6c42@thelocalnational.com
+DTSTAMP:20261218T120000Z
+LAST-MODIFIED:20261218T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270226T110000
+DTEND;TZID=America/New_York:20270226T150000
+SUMMARY:Spring 2027 GW Career Exploration Expo
+LOCATION:Sign in to download the location
+DESCRIPTION:The GW Career Exploration Expo is a student-led initiative\, en
+ gaging undergraduate students\, graduate students\, and alumni to explore 
+ possible career opportunities. In partnership with the Center for Career S
+ ervices\, this event will provide attendees with the chance to find potent
+ ial jobs or internships and is a great…\n\nWhen: Friday\, Feb. 26\, 2027
+ \, 11 a.m. to 3 p.m.\nWhere: Sign in to download the location\nOrganizer: 
+ George Washington University\nFormat: In person\nEvent page: https://calen
+ dar.gwu.edu/event/spring-2027-gw-career-exploration-expo\n\nListed by The 
+ Local National's D.C. + Baltimore Conference Calendar. Confirm details wit
+ h the organizer before you go.\nhttps://thelocalnational.com/conferences/#
+ e-51fb7e9f6c42
+URL:https://calendar.gwu.edu/event/spring-2027-gw-career-exploration-expo
+CATEGORIES:Schools,Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:97b7e8aa59c7@thelocalnational.com
+DTSTAMP:20261218T120000Z
+LAST-MODIFIED:20261218T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270304T083000
+DTEND;TZID=America/New_York:20270304T163000
+SUMMARY:AI\, Science\, Diplomacy\, and the Global Scientific Workforce Summ
+ it
+LOCATION:1957 E Street NW\, 1957 E St NW\, Washington DC 20052
+DESCRIPTION:Convened by the George Washington University Trustworthy AI Ini
+ tiative (GW TAI)\, this is a focused\, participatory research summit follo
+ wing the Johns Hopkins Science Diplomacy Summit (March 2-3\, 2027). Hopkin
+ s convenes science diplomacy\; GW examines how AI is changing the scientis
+ ts\, skills\, careers\, and institutions…\n\nWhen: Thursday\, March 4\, 
+ 2027\, 8:30 a.m. to 4:30 p.m.\nWhere: 1957 E Street NW\, 1957 E St NW\, Wa
+ shington DC 20052\nOrganizer: George Washington University\nFormat: In per
+ son\nEvent page: https://calendar.gwu.edu/event/ai-science-diplomacy-and-t
+ he-global-scientific-workforce-summit\n\nListed by The Local National's D.
+ C. + Baltimore Conference Calendar. Confirm details with the organizer bef
+ ore you go.\nhttps://thelocalnational.com/conferences/#e-97b7e8aa59c7
+URL:https://calendar.gwu.edu/event/ai-science-diplomacy-and-the-global-scie
+ ntific-workforce-summit
+CATEGORIES:Economy
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

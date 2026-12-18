@@ -110,6 +110,31 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:1fc186152ee3@thelocalnational.com
+DTSTAMP:20261218T120000Z
+LAST-MODIFIED:20261218T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270121T130000
+DTEND;TZID=America/New_York:20270121T160000
+SUMMARY:Preserving Affordable Housing Through Home Modernization
+LOCATION:Washington\, DC
+DESCRIPTION:Building more housing is essential to addressing America’s af
+ fordability crisis. But in many markets\, preserving and modernizing exist
+ ing homes can better sustain affordable supply\, strengthen neighborhoods\
+ , and bolster economic opportunity. Today’s home repair programs\, thoug
+ h\, are falling short of this challenge…\n\nWhen: Thursday\, Jan. 21\, 2
+ 027\, 1–4 p.m.\nWhere: Washington\, DC\nOrganizer: Urban Institute\nEven
+ t page: https://www.urban.org/events/preserving-affordable-housing-through
+ -home-modernization\n\nListed by The Local National's D.C. Conference Cale
+ ndar. Confirm details with the organizer before you go.\nhttps://thelocaln
+ ational.com/conferences/#e-1fc186152ee3
+URL:https://www.urban.org/events/preserving-affordable-housing-through-home
+ -modernization
+CATEGORIES:Housing,Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:6d17f07e71cc@thelocalnational.com
 DTSTAMP:20261212T120000Z
 LAST-MODIFIED:20261212T120000Z

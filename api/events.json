@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-17T06:00:51-05:00",
- "updated_label": "Thursday, Dec. 17, 2026",
- "generated_for": "2026-12-17",
+ "updated": "2026-12-18T06:00:49-05:00",
+ "updated_label": "Friday, Dec. 18, 2026",
+ "generated_for": "2026-12-18",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -37,7 +37,7 @@
    "kind": "all",
    "feed_name": "The Local National: D.C. Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 34,
+   "count": 35,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/all.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/all.ics",
@@ -82,7 +82,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Housing",
    "description": "Housing, homelessness, zoning, rent and development.",
-   "count": 2,
+   "count": 3,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/housing.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/housing.ics",
@@ -97,7 +97,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Schools",
    "description": "Schools, education policy, students and teachers.",
-   "count": 6,
+   "count": 7,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/schools.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/schools.ics",
@@ -187,7 +187,7 @@
    "kind": "theme",
    "feed_name": "TLN D.C. Conferences: Economy",
    "description": "Jobs, wages, business, budgets, trade and technology.",
-   "count": 8,
+   "count": 11,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/economy.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/economy.ics",
@@ -3107,7 +3107,7 @@
    "tln_pick": false,
    "first_seen": "2026-12-09",
    "last_updated": "2026-12-09",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "17",
@@ -3172,7 +3172,7 @@
    "tln_pick": false,
    "first_seen": "2026-11-24",
    "last_updated": "2026-11-24",
-   "group": "December 2026",
+   "group": "Under way",
    "badge": {
     "month": "Dec",
     "day": "17",
@@ -3765,6 +3765,78 @@
      "name": "Listed by Events DC"
     },
     "url": "https://eventsdc.com/node/151214"
+   }
+  },
+  {
+   "id": "1fc186152ee3",
+   "title": "Preserving Affordable Housing Through Home Modernization",
+   "start_date": "2027-01-21",
+   "end_date": "2027-01-21",
+   "start_time": "13:00",
+   "end_time": "16:00",
+   "all_day": false,
+   "start": "2027-01-21T13:00:00-05:00",
+   "end": "2027-01-21T16:00:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Thursday, Jan. 21, 2027, 1–4 p.m.",
+   "venue": "",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "Washington, DC",
+   "organizer": "Urban Institute",
+   "format": "unknown",
+   "format_label": "",
+   "cost": "",
+   "summary": "Building more housing is essential to addressing America’s affordability crisis. But in many markets, preserving and modernizing existing homes can better sustain affordable supply, strengthen neighborhoods, and bolster economic opportunity. Today’s home repair programs, though, are falling short of this challenge…",
+   "event_url": "https://www.urban.org/events/preserving-affordable-housing-through-home-modernization",
+   "registration_url": "",
+   "segments": [
+    "housing",
+    "economy"
+   ],
+   "segment_names": [
+    "Housing",
+    "Economy"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "group": "January 2027",
+   "badge": {
+    "month": "Jan",
+    "day": "21",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-1fc186152ee3",
+    "ics": "https://calendar.thelocalnational.com/events/1fc186152ee3.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Preserving%20Affordable%20Housing%20Through%20Home%20Modernization&dates=20270121T130000%2F20270121T160000&details=Building%20more%20housing%20is%20essential%20to%20addressing%20America%E2%80%99s%20affordability%20crisis.%20But%20in%20many%20markets%2C%20preserving%20and%20modernizing%20existing%20homes%20can%20better%20sustain%20affordable%20supply%2C%20strengthen%20neighborhoods%2C%20and%20bolster%20economic%20opportunity.%20Today%E2%80%99s%20home%20repair%20programs%2C%20though%2C%20are%20falling%20short%20of%20this%20challenge%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Fpreserving-affordable-housing-through-home-modernization%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-1fc186152ee3&location=Washington%2C%20DC&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Preserving%20Affordable%20Housing%20Through%20Home%20Modernization&startdt=2027-01-21T13%3A00%3A00-05%3A00&enddt=2027-01-21T16%3A00%3A00-05%3A00&allday=false&body=Building%20more%20housing%20is%20essential%20to%20addressing%20America%E2%80%99s%20affordability%20crisis.%20But%20in%20many%20markets%2C%20preserving%20and%20modernizing%20existing%20homes%20can%20better%20sustain%20affordable%20supply%2C%20strengthen%20neighborhoods%2C%20and%20bolster%20economic%20opportunity.%20Today%E2%80%99s%20home%20repair%20programs%2C%20though%2C%20are%20falling%20short%20of%20this%20challenge%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Fpreserving-affordable-housing-through-home-modernization%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-1fc186152ee3&location=Washington%2C%20DC",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Preserving%20Affordable%20Housing%20Through%20Home%20Modernization&startdt=2027-01-21T13%3A00%3A00-05%3A00&enddt=2027-01-21T16%3A00%3A00-05%3A00&allday=false&body=Building%20more%20housing%20is%20essential%20to%20addressing%20America%E2%80%99s%20affordability%20crisis.%20But%20in%20many%20markets%2C%20preserving%20and%20modernizing%20existing%20homes%20can%20better%20sustain%20affordable%20supply%2C%20strengthen%20neighborhoods%2C%20and%20bolster%20economic%20opportunity.%20Today%E2%80%99s%20home%20repair%20programs%2C%20though%2C%20are%20falling%20short%20of%20this%20challenge%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.urban.org%2Fevents%2Fpreserving-affordable-housing-through-home-modernization%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-1fc186152ee3&location=Washington%2C%20DC"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Preserving Affordable Housing Through Home Modernization",
+    "startDate": "2027-01-21T13:00:00-05:00",
+    "endDate": "2027-01-21T16:00:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Washington, DC",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Urban Institute"
+    },
+    "url": "https://www.urban.org/events/preserving-affordable-housing-through-home-modernization",
+    "description": "Building more housing is essential to addressing America’s affordability crisis. But in many markets, preserving and modernizing existing homes can better sustain affordable supply, strengthen neighborhoods, and bolster economic opportunity. Today’s home repair programs, though, are falling short of this challenge…"
    }
   },
   {
@@ -5115,6 +5187,78 @@
    }
   },
   {
+   "id": "51fb7e9f6c42",
+   "title": "Spring 2027 GW Career Exploration Expo",
+   "start_date": "2027-02-26",
+   "end_date": "2027-02-26",
+   "start_time": "11:00",
+   "end_time": "15:00",
+   "all_day": false,
+   "start": "2027-02-26T11:00:00-05:00",
+   "end": "2027-02-26T15:00:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Friday, Feb. 26, 2027, 11 a.m. to 3 p.m.",
+   "venue": "Sign in to download the location",
+   "address": "",
+   "city": "Washington, DC",
+   "location": "Sign in to download the location",
+   "organizer": "George Washington University",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "The GW Career Exploration Expo is a student-led initiative, engaging undergraduate students, graduate students, and alumni to explore possible career opportunities. In partnership with the Center for Career Services, this event will provide attendees with the chance to find potential jobs or internships and is a great…",
+   "event_url": "https://calendar.gwu.edu/event/spring-2027-gw-career-exploration-expo",
+   "registration_url": "",
+   "segments": [
+    "schools",
+    "economy"
+   ],
+   "segment_names": [
+    "Schools",
+    "Economy"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "group": "February 2027",
+   "badge": {
+    "month": "Feb",
+    "day": "26",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-51fb7e9f6c42",
+    "ics": "https://calendar.thelocalnational.com/events/51fb7e9f6c42.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Spring%202027%20GW%20Career%20Exploration%20Expo&dates=20270226T110000%2F20270226T150000&details=The%20GW%20Career%20Exploration%20Expo%20is%20a%20student-led%20initiative%2C%20engaging%20undergraduate%20students%2C%20graduate%20students%2C%20and%20alumni%20to%20explore%20possible%20career%20opportunities.%20In%20partnership%20with%20the%20Center%20for%20Career%20Services%2C%20this%20event%20will%20provide%20attendees%20with%20the%20chance%20to%20find%20potential%20jobs%20or%20internships%20and%20is%20a%20great%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Fspring-2027-gw-career-exploration-expo%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-51fb7e9f6c42&location=Sign%20in%20to%20download%20the%20location&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Spring%202027%20GW%20Career%20Exploration%20Expo&startdt=2027-02-26T11%3A00%3A00-05%3A00&enddt=2027-02-26T15%3A00%3A00-05%3A00&allday=false&body=The%20GW%20Career%20Exploration%20Expo%20is%20a%20student-led%20initiative%2C%20engaging%20undergraduate%20students%2C%20graduate%20students%2C%20and%20alumni%20to%20explore%20possible%20career%20opportunities.%20In%20partnership%20with%20the%20Center%20for%20Career%20Services%2C%20this%20event%20will%20provide%20attendees%20with%20the%20chance%20to%20find%20potential%20jobs%20or%20internships%20and%20is%20a%20great%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Fspring-2027-gw-career-exploration-expo%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-51fb7e9f6c42&location=Sign%20in%20to%20download%20the%20location",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Spring%202027%20GW%20Career%20Exploration%20Expo&startdt=2027-02-26T11%3A00%3A00-05%3A00&enddt=2027-02-26T15%3A00%3A00-05%3A00&allday=false&body=The%20GW%20Career%20Exploration%20Expo%20is%20a%20student-led%20initiative%2C%20engaging%20undergraduate%20students%2C%20graduate%20students%2C%20and%20alumni%20to%20explore%20possible%20career%20opportunities.%20In%20partnership%20with%20the%20Center%20for%20Career%20Services%2C%20this%20event%20will%20provide%20attendees%20with%20the%20chance%20to%20find%20potential%20jobs%20or%20internships%20and%20is%20a%20great%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Fspring-2027-gw-career-exploration-expo%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-51fb7e9f6c42&location=Sign%20in%20to%20download%20the%20location"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Spring 2027 GW Career Exploration Expo",
+    "startDate": "2027-02-26T11:00:00-05:00",
+    "endDate": "2027-02-26T15:00:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Sign in to download the location",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "George Washington University"
+    },
+    "url": "https://calendar.gwu.edu/event/spring-2027-gw-career-exploration-expo",
+    "description": "The GW Career Exploration Expo is a student-led initiative, engaging undergraduate students, graduate students, and alumni to explore possible career opportunities. In partnership with the Center for Career Services, this event will provide attendees with the chance to find potential jobs or internships and is a great…"
+   }
+  },
+  {
    "id": "0ae3073a5f71",
    "title": "Principles First 2027 Summit",
    "start_date": "2027-02-26",
@@ -5185,6 +5329,77 @@
     },
     "url": "https://www.principlesfirst.us/summit/principles-first-2027-summit/",
     "description": "Seventh annual summit of the center-right pro-democracy group Principles First, with speakers, panels and exhibitors."
+   }
+  },
+  {
+   "id": "97b7e8aa59c7",
+   "title": "AI, Science, Diplomacy, and the Global Scientific Workforce Summit",
+   "start_date": "2027-03-04",
+   "end_date": "2027-03-04",
+   "start_time": "08:30",
+   "end_time": "16:30",
+   "all_day": false,
+   "start": "2027-03-04T08:30:00-05:00",
+   "end": "2027-03-04T16:30:00-05:00",
+   "timezone": "America/New_York",
+   "when": "Thursday, March 4, 2027, 8:30 a.m. to 4:30 p.m.",
+   "venue": "1957 E Street NW",
+   "address": "1957 E St NW, Washington DC 20052",
+   "city": "Washington, DC",
+   "location": "1957 E Street NW, 1957 E St NW, Washington DC 20052",
+   "organizer": "George Washington University",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "Convened by the George Washington University Trustworthy AI Initiative (GW TAI), this is a focused, participatory research summit following the Johns Hopkins Science Diplomacy Summit (March 2-3, 2027). Hopkins convenes science diplomacy; GW examines how AI is changing the scientists, skills, careers, and institutions…",
+   "event_url": "https://calendar.gwu.edu/event/ai-science-diplomacy-and-the-global-scientific-workforce-summit",
+   "registration_url": "",
+   "segments": [
+    "economy"
+   ],
+   "segment_names": [
+    "Economy"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "group": "March 2027",
+   "badge": {
+    "month": "Mar",
+    "day": "4",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/#e-97b7e8aa59c7",
+    "ics": "https://calendar.thelocalnational.com/events/97b7e8aa59c7.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=AI%2C%20Science%2C%20Diplomacy%2C%20and%20the%20Global%20Scientific%20Workforce%20Summit&dates=20270304T083000%2F20270304T163000&details=Convened%20by%20the%20George%20Washington%20University%20Trustworthy%20AI%20Initiative%20%28GW%20TAI%29%2C%20this%20is%20a%20focused%2C%20participatory%20research%20summit%20following%20the%20Johns%20Hopkins%20Science%20Diplomacy%20Summit%20%28March%202-3%2C%202027%29.%20Hopkins%20convenes%20science%20diplomacy%3B%20GW%20examines%20how%20AI%20is%20changing%20the%20scientists%2C%20skills%2C%20careers%2C%20and%20institutions%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Fai-science-diplomacy-and-the-global-scientific-workforce-summit%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-97b7e8aa59c7&location=1957%20E%20Street%20NW%2C%201957%20E%20St%20NW%2C%20Washington%20DC%2020052&ctz=America%2FNew_York",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=AI%2C%20Science%2C%20Diplomacy%2C%20and%20the%20Global%20Scientific%20Workforce%20Summit&startdt=2027-03-04T08%3A30%3A00-05%3A00&enddt=2027-03-04T16%3A30%3A00-05%3A00&allday=false&body=Convened%20by%20the%20George%20Washington%20University%20Trustworthy%20AI%20Initiative%20%28GW%20TAI%29%2C%20this%20is%20a%20focused%2C%20participatory%20research%20summit%20following%20the%20Johns%20Hopkins%20Science%20Diplomacy%20Summit%20%28March%202-3%2C%202027%29.%20Hopkins%20convenes%20science%20diplomacy%3B%20GW%20examines%20how%20AI%20is%20changing%20the%20scientists%2C%20skills%2C%20careers%2C%20and%20institutions%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Fai-science-diplomacy-and-the-global-scientific-workforce-summit%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-97b7e8aa59c7&location=1957%20E%20Street%20NW%2C%201957%20E%20St%20NW%2C%20Washington%20DC%2020052",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=AI%2C%20Science%2C%20Diplomacy%2C%20and%20the%20Global%20Scientific%20Workforce%20Summit&startdt=2027-03-04T08%3A30%3A00-05%3A00&enddt=2027-03-04T16%3A30%3A00-05%3A00&allday=false&body=Convened%20by%20the%20George%20Washington%20University%20Trustworthy%20AI%20Initiative%20%28GW%20TAI%29%2C%20this%20is%20a%20focused%2C%20participatory%20research%20summit%20following%20the%20Johns%20Hopkins%20Science%20Diplomacy%20Summit%20%28March%202-3%2C%202027%29.%20Hopkins%20convenes%20science%20diplomacy%3B%20GW%20examines%20how%20AI%20is%20changing%20the%20scientists%2C%20skills%2C%20careers%2C%20and%20institutions%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fcalendar.gwu.edu%2Fevent%2Fai-science-diplomacy-and-the-global-scientific-workforce-summit%0A%0AFrom%20The%20Local%20National%27s%20D.C.%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%23e-97b7e8aa59c7&location=1957%20E%20Street%20NW%2C%201957%20E%20St%20NW%2C%20Washington%20DC%2020052"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "AI, Science, Diplomacy, and the Global Scientific Workforce Summit",
+    "startDate": "2027-03-04T08:30:00-05:00",
+    "endDate": "2027-03-04T16:30:00-05:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "1957 E Street NW",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Washington",
+      "addressRegion": "DC",
+      "addressCountry": "US",
+      "streetAddress": "1957 E St NW"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "George Washington University"
+    },
+    "url": "https://calendar.gwu.edu/event/ai-science-diplomacy-and-the-global-scientific-workforce-summit",
+    "description": "Convened by the George Washington University Trustworthy AI Initiative (GW TAI), this is a focused, participatory research summit following the Johns Hopkins Science Diplomacy Summit (March 2-3, 2027). Hopkins convenes science diplomacy; GW examines how AI is changing the scientists, skills, careers, and institutions…"
    }
   },
   {

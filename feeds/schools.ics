@@ -233,6 +233,31 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:51fb7e9f6c42@thelocalnational.com
+DTSTAMP:20261218T120000Z
+LAST-MODIFIED:20261218T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270226T110000
+DTEND;TZID=America/New_York:20270226T150000
+SUMMARY:Spring 2027 GW Career Exploration Expo
+LOCATION:Sign in to download the location
+DESCRIPTION:The GW Career Exploration Expo is a student-led initiative\, en
+ gaging undergraduate students\, graduate students\, and alumni to explore 
+ possible career opportunities. In partnership with the Center for Career S
+ ervices\, this event will provide attendees with the chance to find potent
+ ial jobs or internships and is a great…\n\nWhen: Friday\, Feb. 26\, 2027
+ \, 11 a.m. to 3 p.m.\nWhere: Sign in to download the location\nOrganizer: 
+ George Washington University\nFormat: In person\nEvent page: https://calen
+ dar.gwu.edu/event/spring-2027-gw-career-exploration-expo\n\nListed by The 
+ Local National's D.C. Conference Calendar. Confirm details with the organi
+ zer before you go.\nhttps://thelocalnational.com/conferences/#e-51fb7e9f6c
+ 42
+URL:https://calendar.gwu.edu/event/spring-2027-gw-career-exploration-expo
+CATEGORIES:Schools,Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a09a14d0a9cb@thelocalnational.com
 DTSTAMP:20261210T120000Z
 LAST-MODIFIED:20261210T120000Z
