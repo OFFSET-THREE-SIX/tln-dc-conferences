@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Local National//DC Conference Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ff9c45396e14@thelocalnational.com
+DTSTAMP:20261219T120000Z
+LAST-MODIFIED:20261219T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270114T140000
+DTEND;TZID=America/New_York:20270114T163000
+SUMMARY:Property Insurance and Housing Affordability: Challenges and Soluti
+ ons
+LOCATION:Washington\, DC
+DESCRIPTION:Rising property insurance costs are one of the fastest-growing 
+ threats to housing affordability in the United States. Premiums are climbi
+ ng\, private insurers are pulling back from high-risk markets\, and the ef
+ fects are showing up in home prices\, mortgage delinquencies\, and who can
+  afford to buy. The heaviest burden…\n\nWhen: Thursday\, Jan. 14\, 2027\
+ , 2–4:30 p.m.\nWhere: Washington\, DC\nOrganizer: Urban Institute\nEvent
+  page: https://www.urban.org/events/property-insurance-and-housing-afforda
+ bility-challenges-and-solutions\n\nListed by The Local National's D.C. Con
+ ference Calendar. Confirm details with the organizer before you go.\nhttps
+ ://thelocalnational.com/conferences/#e-ff9c45396e14
+URL:https://www.urban.org/events/property-insurance-and-housing-affordabili
+ ty-challenges-and-solutions
+CATEGORIES:Housing,Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

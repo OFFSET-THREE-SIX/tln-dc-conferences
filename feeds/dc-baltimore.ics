@@ -1509,6 +1509,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ff9c45396e14@thelocalnational.com
+DTSTAMP:20261219T120000Z
+LAST-MODIFIED:20261219T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270114T140000
+DTEND;TZID=America/New_York:20270114T163000
+SUMMARY:Property Insurance and Housing Affordability: Challenges and Soluti
+ ons
+LOCATION:Washington\, DC
+DESCRIPTION:Rising property insurance costs are one of the fastest-growing 
+ threats to housing affordability in the United States. Premiums are climbi
+ ng\, private insurers are pulling back from high-risk markets\, and the ef
+ fects are showing up in home prices\, mortgage delinquencies\, and who can
+  afford to buy. The heaviest burden…\n\nWhen: Thursday\, Jan. 14\, 2027\
+ , 2–4:30 p.m.\nWhere: Washington\, DC\nOrganizer: Urban Institute\nEvent
+  page: https://www.urban.org/events/property-insurance-and-housing-afforda
+ bility-challenges-and-solutions\n\nListed by The Local National's D.C. + B
+ altimore Conference Calendar. Confirm details with the organizer before yo
+ u go.\nhttps://thelocalnational.com/conferences/#e-ff9c45396e14
+URL:https://www.urban.org/events/property-insurance-and-housing-affordabili
+ ty-challenges-and-solutions
+CATEGORIES:Housing,Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:3a1b46420030@thelocalnational.com
 DTSTAMP:20261210T120000Z
 LAST-MODIFIED:20261210T120000Z
@@ -1552,6 +1578,30 @@ DESCRIPTION:When: Jan. 16–17\, 2027\nWhere: Walter E. Washington Conventi
  alnational.com/conferences/#e-986832882be4
 URL:https://eventsdc.com/node/151214
 CATEGORIES:Major conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f0a52343c9e0@thelocalnational.com
+DTSTAMP:20261219T120000Z
+LAST-MODIFIED:20261219T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270119T140000
+DTEND;TZID=America/New_York:20270119T151500
+SUMMARY:Training the Future Workforce for the World of AI by Harnessing the
+  Common Cognitive Core
+LOCATION:American Enterprise Institute
+DESCRIPTION:The AEI calendar feed doesn't say whether this is in person\; s
+ ome AEI events are online only\, so check the event page.\n\nWhen: Tuesday
+ \, Jan. 19\, 2027\, 2–3:15 p.m.\nWhere: American Enterprise Institute\nO
+ rganizer: American Enterprise Institute\nEvent page: https://www.aei.org/e
+ vents/training-the-future-workforce-for-the-world-of-ai-by-harnessing-the-
+ common-cognitive-core/\n\nListed by The Local National's D.C. + Baltimore 
+ Conference Calendar. Confirm details with the organizer before you go.\nht
+ tps://thelocalnational.com/conferences/#e-f0a52343c9e0
+URL:https://www.aei.org/events/training-the-future-workforce-for-the-world-
+ of-ai-by-harnessing-the-common-cognitive-core/
+CATEGORIES:Economy
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2179,22 +2229,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:89f8f3f5118c@thelocalnational.com
-DTSTAMP:20261214T120000Z
-LAST-MODIFIED:20261214T120000Z
-SEQUENCE:10
+DTSTAMP:20261219T120000Z
+LAST-MODIFIED:20261219T120000Z
+SEQUENCE:11
 DTSTART;TZID=America/New_York:20270313T100000
-DTEND;TZID=America/New_York:20270313T150000
+DTEND;TZID=America/New_York:20270313T160000
 SUMMARY:Youth Leadership Convening
-LOCATION:UDC Building 38\, Room 203 - Windows Lounge
+LOCATION:UDC Building 56\, Heritage Hall
 DESCRIPTION:The Youth Leadership Convening is an annual convening of youth 
  leaders (14-24) from across the DMV who come together to share research\, 
  creative work\, advocacy\, and resources and to network with each other.\n
- \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 3 p.m.\nWhere: UDC Buildin
- g 38\, Room 203 - Windows Lounge\nOrganizer: University of the District of
-  Columbia\nFormat: In person\nEvent page: https://www.udc.edu/events/\n\nL
- isted by The Local National's D.C. + Baltimore Conference Calendar. Confir
- m details with the organizer before you go.\nhttps://thelocalnational.com/
- conferences/#e-89f8f3f5118c
+ \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 4 p.m.\nWhere: UDC Buildin
+ g 56\, Heritage Hall\nOrganizer: University of the District of Columbia\nF
+ ormat: In person\nEvent page: https://www.udc.edu/events/\n\nListed by The
+  Local National's D.C. + Baltimore Conference Calendar. Confirm details wi
+ th the organizer before you go.\nhttps://thelocalnational.com/conferences/
+ #e-89f8f3f5118c
 URL:https://www.udc.edu/events/
 CATEGORIES:TLN picks
 STATUS:CONFIRMED
