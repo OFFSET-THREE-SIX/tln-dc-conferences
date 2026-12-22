@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Local National//DC Conference Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6d6b7d52ee2e@thelocalnational.com
+DTSTAMP:20261222T120000Z
+LAST-MODIFIED:20261222T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270128T130000
+DTEND;TZID=America/New_York:20270128T150000
+SUMMARY:Principles and goals for Social Security: A conference in honor of 
+ Henry Aaron
+LOCATION:Washington\, DC
+DESCRIPTION:When: Thursday\, Jan. 28\, 2027\, 1 p.m.\nWhere: Washington\, D
+ C\nOrganizer: Brookings Institution\nEvent page: https://www.brookings.edu
+ /events/principles-and-goals-for-social-security-a-conference-in-honor-of-
+ henry-aaron/\n\nListed by The Local National's D.C. Conference Calendar. C
+ onfirm details with the organizer before you go.\nhttps://thelocalnational
+ .com/conferences/#e-6d6b7d52ee2e
+URL:https://www.brookings.edu/events/principles-and-goals-for-social-securi
+ ty-a-conference-in-honor-of-henry-aaron/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

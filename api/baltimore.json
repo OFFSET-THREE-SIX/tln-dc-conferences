@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/?region=baltimore",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-21T06:01:25-05:00",
- "updated_label": "Monday, Dec. 21, 2026",
- "generated_for": "2026-12-21",
+ "updated": "2026-12-22T06:00:58-05:00",
+ "updated_label": "Tuesday, Dec. 22, 2026",
+ "generated_for": "2026-12-22",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -37,7 +37,7 @@
    "kind": "all",
    "feed_name": "The Local National: Baltimore Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 4,
+   "count": 6,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore.ics",
@@ -52,7 +52,7 @@
    "kind": "segment",
    "feed_name": "TLN Baltimore Conferences: TLN picks",
    "description": "The events we think matter most for The Local National's beat: Baltimore stories that show where national issues are headed.",
-   "count": 0,
+   "count": 1,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-tln-picks.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-tln-picks.ics",
@@ -67,7 +67,7 @@
    "kind": "segment",
    "feed_name": "TLN Baltimore Conferences: Major conferences",
    "description": "Multi-day conferences, conventions and summits.",
-   "count": 2,
+   "count": 4,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-major.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-major.ics",
@@ -97,7 +97,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Schools",
    "description": "Schools, education policy, students and teachers.",
-   "count": 0,
+   "count": 1,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-schools.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-schools.ics",
@@ -157,7 +157,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Transit",
    "description": "Metro, buses, streets, transportation and infrastructure.",
-   "count": 1,
+   "count": 2,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-transit.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-transit.ics",
@@ -1146,6 +1146,154 @@
     },
     "url": "https://www.bccenter.org/events/2027/baltimore-home-show",
     "description": "About the Event The Home Show is designed to inspire and energize homeowners as they plan their next home improvement project—whether that’s a small update or a full renovation. The show features a wide range of home improvement professionals in a fun, interactive setting. Attendees have the opportunity to meet…"
+   }
+  },
+  {
+   "id": "b819ac1c6f00",
+   "title": "Maryland Quality Initiative Conference",
+   "start_date": "2027-02-03",
+   "end_date": "2027-02-04",
+   "start_time": "",
+   "end_time": "",
+   "all_day": true,
+   "start": "2027-02-03",
+   "end": "2027-02-04",
+   "timezone": "America/New_York",
+   "when": "Feb. 3–4, 2027",
+   "venue": "Baltimore Convention Center",
+   "address": "One West Pratt Street, Baltimore, MD 21201",
+   "city": "Baltimore, MD",
+   "location": "Baltimore Convention Center, One West Pratt Street, Baltimore, MD 21201",
+   "organizer": "Listed by the Baltimore Convention Center",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "Maryland’s transportation community takes center stage in 2027. 2027 MdQI Attendee Registration Is Now Open! February 3–4, 2027 | Baltimore Convention Center Join Maryland’s transportation community for two days of practical learning, fresh ideas, and connections. The 34th Annual MdQI Conference brings agencies…",
+   "event_url": "https://www.bccenter.org/events/2027/maryland-quality-initiative-conference",
+   "registration_url": "",
+   "segments": [
+    "tln-picks",
+    "major",
+    "schools",
+    "transit"
+   ],
+   "segment_names": [
+    "TLN picks",
+    "Major conferences",
+    "Schools",
+    "Transit"
+   ],
+   "tln_pick": true,
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "group": "February 2027",
+   "badge": {
+    "month": "Feb",
+    "day": "3",
+    "range": "to Feb. 4"
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/?region=baltimore#e-b819ac1c6f00",
+    "ics": "https://calendar.thelocalnational.com/events/b819ac1c6f00.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Maryland%20Quality%20Initiative%20Conference&dates=20270203%2F20270205&details=Maryland%E2%80%99s%20transportation%20community%20takes%20center%20stage%20in%202027.%202027%20MdQI%20Attendee%20Registration%20Is%20Now%20Open%21%20February%203%E2%80%934%2C%202027%20%7C%20Baltimore%20Convention%20Center%20Join%20Maryland%E2%80%99s%20transportation%20community%20for%20two%20days%20of%20practical%20learning%2C%20fresh%20ideas%2C%20and%20connections.%20The%2034th%20Annual%20MdQI%20Conference%20brings%20agencies%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fmaryland-quality-initiative-conference%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-b819ac1c6f00&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Maryland%20Quality%20Initiative%20Conference&startdt=2027-02-03&enddt=2027-02-05&allday=true&body=Maryland%E2%80%99s%20transportation%20community%20takes%20center%20stage%20in%202027.%202027%20MdQI%20Attendee%20Registration%20Is%20Now%20Open%21%20February%203%E2%80%934%2C%202027%20%7C%20Baltimore%20Convention%20Center%20Join%20Maryland%E2%80%99s%20transportation%20community%20for%20two%20days%20of%20practical%20learning%2C%20fresh%20ideas%2C%20and%20connections.%20The%2034th%20Annual%20MdQI%20Conference%20brings%20agencies%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fmaryland-quality-initiative-conference%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-b819ac1c6f00&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Maryland%20Quality%20Initiative%20Conference&startdt=2027-02-03&enddt=2027-02-05&allday=true&body=Maryland%E2%80%99s%20transportation%20community%20takes%20center%20stage%20in%202027.%202027%20MdQI%20Attendee%20Registration%20Is%20Now%20Open%21%20February%203%E2%80%934%2C%202027%20%7C%20Baltimore%20Convention%20Center%20Join%20Maryland%E2%80%99s%20transportation%20community%20for%20two%20days%20of%20practical%20learning%2C%20fresh%20ideas%2C%20and%20connections.%20The%2034th%20Annual%20MdQI%20Conference%20brings%20agencies%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fmaryland-quality-initiative-conference%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-b819ac1c6f00&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Maryland Quality Initiative Conference",
+    "startDate": "2027-02-03",
+    "endDate": "2027-02-04",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Baltimore Convention Center",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Baltimore",
+      "addressRegion": "MD",
+      "addressCountry": "US",
+      "streetAddress": "One West Pratt Street"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Listed by the Baltimore Convention Center"
+    },
+    "url": "https://www.bccenter.org/events/2027/maryland-quality-initiative-conference",
+    "description": "Maryland’s transportation community takes center stage in 2027. 2027 MdQI Attendee Registration Is Now Open! February 3–4, 2027 | Baltimore Convention Center Join Maryland’s transportation community for two days of practical learning, fresh ideas, and connections. The 34th Annual MdQI Conference brings agencies…"
+   }
+  },
+  {
+   "id": "f2c203d449a5",
+   "title": "Maryland Music Educators Association (MMEA) Conference 2027",
+   "start_date": "2027-02-05",
+   "end_date": "2027-02-07",
+   "start_time": "",
+   "end_time": "",
+   "all_day": true,
+   "start": "2027-02-05",
+   "end": "2027-02-07",
+   "timezone": "America/New_York",
+   "when": "Feb. 5–7, 2027",
+   "venue": "Baltimore Convention Center",
+   "address": "One West Pratt Street, Baltimore, MD 21201",
+   "city": "Baltimore, MD",
+   "location": "Baltimore Convention Center, One West Pratt Street, Baltimore, MD 21201",
+   "organizer": "Listed by the Baltimore Convention Center",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "We are so excited to invite you to this year's conferences! Connect with colleagues from around the Maryland area and learn applicable, pedagogy-based proven practices from fellow Marylanders and national clinicians. Fall In-Service Conference October 16, 2026. What an amazing Fall In-Service Conference! Annual State…",
+   "event_url": "https://www.bccenter.org/events/2027/maryland-music-educators-association-mmea-conference-2027",
+   "registration_url": "",
+   "segments": [
+    "major"
+   ],
+   "segment_names": [
+    "Major conferences"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "group": "February 2027",
+   "badge": {
+    "month": "Feb",
+    "day": "5",
+    "range": "to Feb. 7"
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/?region=baltimore#e-f2c203d449a5",
+    "ics": "https://calendar.thelocalnational.com/events/f2c203d449a5.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Maryland%20Music%20Educators%20Association%20%28MMEA%29%20Conference%202027&dates=20270205%2F20270208&details=We%20are%20so%20excited%20to%20invite%20you%20to%20this%20year%27s%20conferences%21%20Connect%20with%20colleagues%20from%20around%20the%20Maryland%20area%20and%20learn%20applicable%2C%20pedagogy-based%20proven%20practices%20from%20fellow%20Marylanders%20and%20national%20clinicians.%20Fall%20In-Service%20Conference%20October%2016%2C%202026.%20What%20an%20amazing%20Fall%20In-Service%20Conference%21%20Annual%20State%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fmaryland-music-educators-association-mmea-conference-2027%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-f2c203d449a5&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Maryland%20Music%20Educators%20Association%20%28MMEA%29%20Conference%202027&startdt=2027-02-05&enddt=2027-02-08&allday=true&body=We%20are%20so%20excited%20to%20invite%20you%20to%20this%20year%27s%20conferences%21%20Connect%20with%20colleagues%20from%20around%20the%20Maryland%20area%20and%20learn%20applicable%2C%20pedagogy-based%20proven%20practices%20from%20fellow%20Marylanders%20and%20national%20clinicians.%20Fall%20In-Service%20Conference%20October%2016%2C%202026.%20What%20an%20amazing%20Fall%20In-Service%20Conference%21%20Annual%20State%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fmaryland-music-educators-association-mmea-conference-2027%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-f2c203d449a5&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Maryland%20Music%20Educators%20Association%20%28MMEA%29%20Conference%202027&startdt=2027-02-05&enddt=2027-02-08&allday=true&body=We%20are%20so%20excited%20to%20invite%20you%20to%20this%20year%27s%20conferences%21%20Connect%20with%20colleagues%20from%20around%20the%20Maryland%20area%20and%20learn%20applicable%2C%20pedagogy-based%20proven%20practices%20from%20fellow%20Marylanders%20and%20national%20clinicians.%20Fall%20In-Service%20Conference%20October%2016%2C%202026.%20What%20an%20amazing%20Fall%20In-Service%20Conference%21%20Annual%20State%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fmaryland-music-educators-association-mmea-conference-2027%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-f2c203d449a5&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Maryland Music Educators Association (MMEA) Conference 2027",
+    "startDate": "2027-02-05",
+    "endDate": "2027-02-07",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Baltimore Convention Center",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Baltimore",
+      "addressRegion": "MD",
+      "addressCountry": "US",
+      "streetAddress": "One West Pratt Street"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Listed by the Baltimore Convention Center"
+    },
+    "url": "https://www.bccenter.org/events/2027/maryland-music-educators-association-mmea-conference-2027",
+    "description": "We are so excited to invite you to this year's conferences! Connect with colleagues from around the Maryland area and learn applicable, pedagogy-based proven practices from fellow Marylanders and national clinicians. Fall In-Service Conference October 16, 2026. What an amazing Fall In-Service Conference! Annual State…"
    }
   }
  ]

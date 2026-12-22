@@ -90,4 +90,31 @@ CATEGORIES:Transit,Economy
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:b819ac1c6f00@thelocalnational.com
+DTSTAMP:20261222T120000Z
+LAST-MODIFIED:20261222T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:Maryland Quality Initiative Conference
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:Maryland’s transportation community takes center stage in 202
+ 7. 2027 MdQI Attendee Registration Is Now Open! February 3–4\, 2027 | Ba
+ ltimore Convention Center Join Maryland’s transportation community for t
+ wo days of practical learning\, fresh ideas\, and connections. The 34th An
+ nual MdQI Conference brings agencies…\n\nWhen: Feb. 3–4\, 2027\nWhere:
+  Baltimore Convention Center\, One West Pratt Street\, Baltimore\, MD 2120
+ 1\nOrganizer: Listed by the Baltimore Convention Center\nFormat: In person
+ \nEvent page: https://www.bccenter.org/events/2027/maryland-quality-initia
+ tive-conference\n\nListed by The Local National's Baltimore Conference Cal
+ endar. Confirm details with the organizer before you go.\nhttps://thelocal
+ national.com/conferences/?region=baltimore#e-b819ac1c6f00
+URL:https://www.bccenter.org/events/2027/maryland-quality-initiative-confer
+ ence
+CATEGORIES:TLN picks,Major conferences,Schools,Transit
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

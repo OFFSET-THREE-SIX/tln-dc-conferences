@@ -1903,6 +1903,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:6d6b7d52ee2e@thelocalnational.com
+DTSTAMP:20261222T120000Z
+LAST-MODIFIED:20261222T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270128T130000
+DTEND;TZID=America/New_York:20270128T150000
+SUMMARY:Principles and goals for Social Security: A conference in honor of 
+ Henry Aaron
+LOCATION:Washington\, DC
+DESCRIPTION:When: Thursday\, Jan. 28\, 2027\, 1 p.m.\nWhere: Washington\, D
+ C\nOrganizer: Brookings Institution\nEvent page: https://www.brookings.edu
+ /events/principles-and-goals-for-social-security-a-conference-in-honor-of-
+ henry-aaron/\n\nListed by The Local National's D.C. + Baltimore Conference
+  Calendar. Confirm details with the organizer before you go.\nhttps://thel
+ ocalnational.com/conferences/#e-6d6b7d52ee2e
+URL:https://www.brookings.edu/events/principles-and-goals-for-social-securi
+ ty-a-conference-in-honor-of-henry-aaron/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:7c917f523624@thelocalnational.com
 DTSTAMP:20261212T120000Z
 LAST-MODIFIED:20261212T120000Z
@@ -1970,6 +1991,83 @@ DESCRIPTION:This full-day conference will bring together senior Iraqi and U
  #e-3761906939c0
 URL:https://www.atlanticcouncil.org/event/iraqs-digital-transformation/
 CATEGORIES:Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af85e8e2c3fd@thelocalnational.com
+DTSTAMP:20261222T120000Z
+LAST-MODIFIED:20261222T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270202T170000
+DTEND;TZID=America/New_York:20270202T180000
+SUMMARY:How to Speak Freely: A Book Event with Michael Fontaine
+LOCATION:American Enterprise Institute
+DESCRIPTION:The AEI calendar feed doesn't say whether this is in person\; s
+ ome AEI events are online only\, so check the event page.\n\nWhen: Tuesday
+ \, Feb. 2\, 2027\, 5–6 p.m.\nWhere: American Enterprise Institute\nOrgan
+ izer: American Enterprise Institute\nEvent page: https://www.aei.org/event
+ s/how-to-speak-freely-a-book-event-with-michael-fontaine/\n\nListed by The
+  Local National's D.C. + Baltimore Conference Calendar. Confirm details wi
+ th the organizer before you go.\nhttps://thelocalnational.com/conferences/
+ #e-af85e8e2c3fd
+URL:https://www.aei.org/events/how-to-speak-freely-a-book-event-with-michae
+ l-fontaine/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b819ac1c6f00@thelocalnational.com
+DTSTAMP:20261222T120000Z
+LAST-MODIFIED:20261222T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:Maryland Quality Initiative Conference
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:Maryland’s transportation community takes center stage in 202
+ 7. 2027 MdQI Attendee Registration Is Now Open! February 3–4\, 2027 | Ba
+ ltimore Convention Center Join Maryland’s transportation community for t
+ wo days of practical learning\, fresh ideas\, and connections. The 34th An
+ nual MdQI Conference brings agencies…\n\nWhen: Feb. 3–4\, 2027\nWhere:
+  Baltimore Convention Center\, One West Pratt Street\, Baltimore\, MD 2120
+ 1\nOrganizer: Listed by the Baltimore Convention Center\nFormat: In person
+ \nEvent page: https://www.bccenter.org/events/2027/maryland-quality-initia
+ tive-conference\n\nListed by The Local National's D.C. + Baltimore Confere
+ nce Calendar. Confirm details with the organizer before you go.\nhttps://t
+ helocalnational.com/conferences/?region=baltimore#e-b819ac1c6f00
+URL:https://www.bccenter.org/events/2027/maryland-quality-initiative-confer
+ ence
+CATEGORIES:TLN picks,Major conferences,Schools,Transit
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2c203d449a5@thelocalnational.com
+DTSTAMP:20261222T120000Z
+LAST-MODIFIED:20261222T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:Maryland Music Educators Association (MMEA) Conference 2027
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:We are so excited to invite you to this year's conferences! Con
+ nect with colleagues from around the Maryland area and learn applicable\, 
+ pedagogy-based proven practices from fellow Marylanders and national clini
+ cians. Fall In-Service Conference October 16\, 2026. What an amazing Fall 
+ In-Service Conference! Annual State…\n\nWhen: Feb. 5–7\, 2027\nWhere: 
+ Baltimore Convention Center\, One West Pratt Street\, Baltimore\, MD 21201
+ \nOrganizer: Listed by the Baltimore Convention Center\nFormat: In person\
+ nEvent page: https://www.bccenter.org/events/2027/maryland-music-educators
+ -association-mmea-conference-2027\n\nListed by The Local National's D.C. +
+  Baltimore Conference Calendar. Confirm details with the organizer before 
+ you go.\nhttps://thelocalnational.com/conferences/?region=baltimore#e-f2c2
+ 03d449a5
+URL:https://www.bccenter.org/events/2027/maryland-music-educators-associati
+ on-mmea-conference-2027
+CATEGORIES:Major conferences
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

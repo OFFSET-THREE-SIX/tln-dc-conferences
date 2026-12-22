@@ -1575,6 +1575,27 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:6d6b7d52ee2e@thelocalnational.com
+DTSTAMP:20261222T120000Z
+LAST-MODIFIED:20261222T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270128T130000
+DTEND;TZID=America/New_York:20270128T150000
+SUMMARY:Principles and goals for Social Security: A conference in honor of 
+ Henry Aaron
+LOCATION:Washington\, DC
+DESCRIPTION:When: Thursday\, Jan. 28\, 2027\, 1 p.m.\nWhere: Washington\, D
+ C\nOrganizer: Brookings Institution\nEvent page: https://www.brookings.edu
+ /events/principles-and-goals-for-social-security-a-conference-in-honor-of-
+ henry-aaron/\n\nListed by The Local National's D.C. Conference Calendar. C
+ onfirm details with the organizer before you go.\nhttps://thelocalnational
+ .com/conferences/#e-6d6b7d52ee2e
+URL:https://www.brookings.edu/events/principles-and-goals-for-social-securi
+ ty-a-conference-in-honor-of-henry-aaron/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:c547c92f9b0c@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -1618,6 +1639,28 @@ DESCRIPTION:This full-day conference will bring together senior Iraqi and U
  9c0
 URL:https://www.atlanticcouncil.org/event/iraqs-digital-transformation/
 CATEGORIES:Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af85e8e2c3fd@thelocalnational.com
+DTSTAMP:20261222T120000Z
+LAST-MODIFIED:20261222T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270202T170000
+DTEND;TZID=America/New_York:20270202T180000
+SUMMARY:How to Speak Freely: A Book Event with Michael Fontaine
+LOCATION:American Enterprise Institute
+DESCRIPTION:The AEI calendar feed doesn't say whether this is in person\; s
+ ome AEI events are online only\, so check the event page.\n\nWhen: Tuesday
+ \, Feb. 2\, 2027\, 5–6 p.m.\nWhere: American Enterprise Institute\nOrgan
+ izer: American Enterprise Institute\nEvent page: https://www.aei.org/event
+ s/how-to-speak-freely-a-book-event-with-michael-fontaine/\n\nListed by The
+  Local National's D.C. Conference Calendar. Confirm details with the organ
+ izer before you go.\nhttps://thelocalnational.com/conferences/#e-af85e8e2c
+ 3fd
+URL:https://www.aei.org/events/how-to-speak-freely-a-book-event-with-michae
+ l-fontaine/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
