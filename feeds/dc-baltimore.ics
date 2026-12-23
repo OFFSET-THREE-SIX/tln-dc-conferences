@@ -1344,6 +1344,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fd1578eea856@thelocalnational.com
+DTSTAMP:20261223T120000Z
+LAST-MODIFIED:20261223T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270104T113000
+DTEND;TZID=America/New_York:20270104T133000
+SUMMARY:Turning Ideas Into Action
+LOCATION:Washington\, DC
+DESCRIPTION:When: Monday\, Jan. 4\, 2027\, 11:30 a.m.\nWhere: Washington\, 
+ DC\nOrganizer: Center for American Progress\nEvent page: https://www.ameri
+ canprogress.org/events/turning-ideas-into-action/\n\nListed by The Local N
+ ational's D.C. + Baltimore Conference Calendar. Confirm details with the o
+ rganizer before you go.\nhttps://thelocalnational.com/conferences/#e-fd157
+ 8eea856
+URL:https://www.americanprogress.org/events/turning-ideas-into-action/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:41efd6bebb54@thelocalnational.com
 DTSTAMP:20261212T120000Z
 LAST-MODIFIED:20261212T120000Z
@@ -1462,6 +1481,31 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2dd60da0d25b@thelocalnational.com
+DTSTAMP:20261223T120000Z
+LAST-MODIFIED:20261223T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270111T113000
+DTEND;TZID=America/New_York:20270111T123000
+SUMMARY:What’s next for Venezuela a year after Maduro’s removal?
+LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
+ shington\, DC
+DESCRIPTION:One year after the US removed Nicolás Maduro from power\, expe
+ rts break down where Venezuela stands in its political and economic transf
+ ormation.\n\nWhen: Monday\, Jan. 11\, 2027\, 11:30 a.m. to 12:30 p.m.\nWhe
+ re: Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Washin
+ gton\, DC\nOrganizer: Atlantic Council\nFormat: In person\nEvent page: htt
+ ps://www.atlanticcouncil.org/event/whats-next-for-venezuela-a-year-after-m
+ aduros-removal/\n\nListed by The Local National's D.C. + Baltimore Confere
+ nce Calendar. Confirm details with the organizer before you go.\nhttps://t
+ helocalnational.com/conferences/#e-2dd60da0d25b
+URL:https://www.atlanticcouncil.org/event/whats-next-for-venezuela-a-year-a
+ fter-maduros-removal/
+CATEGORIES:Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5e4a179583d4@thelocalnational.com
 DTSTAMP:20261216T120000Z
 LAST-MODIFIED:20261216T120000Z
@@ -1557,6 +1601,27 @@ DESCRIPTION:At a time of rapid change in environmental law and policy\, the
  national.com/conferences/#e-3a1b46420030
 URL:https://calendar.gwu.edu/event/2027-environmental-justice-symposium
 CATEGORIES:Health
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ad598c47fc05@thelocalnational.com
+DTSTAMP:20261223T120000Z
+LAST-MODIFIED:20261223T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270115T093000
+DTEND;TZID=America/New_York:20270115T113000
+SUMMARY:The forces affecting the United States’ fiscal future
+LOCATION:Washington\, DC
+DESCRIPTION:When: Friday\, Jan. 15\, 2027\, 9:30 a.m.\nWhere: Washington\, 
+ DC\nOrganizer: Brookings Institution\nEvent page: https://www.brookings.ed
+ u/events/the-forces-affecting-the-united-states-fiscal-future/\n\nListed b
+ y The Local National's D.C. + Baltimore Conference Calendar. Confirm detai
+ ls with the organizer before you go.\nhttps://thelocalnational.com/confere
+ nces/#e-ad598c47fc05
+URL:https://www.brookings.edu/events/the-forces-affecting-the-united-states
+ -fiscal-future/
+CATEGORIES:Economy
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -2327,22 +2392,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:89f8f3f5118c@thelocalnational.com
-DTSTAMP:20261219T120000Z
-LAST-MODIFIED:20261219T120000Z
-SEQUENCE:11
+DTSTAMP:20261223T120000Z
+LAST-MODIFIED:20261223T120000Z
+SEQUENCE:12
 DTSTART;TZID=America/New_York:20270313T100000
-DTEND;TZID=America/New_York:20270313T160000
+DTEND;TZID=America/New_York:20270313T150000
 SUMMARY:Youth Leadership Convening
-LOCATION:UDC Building 56\, Heritage Hall
+LOCATION:UDC Building 38\, Room 203 - Windows Lounge
 DESCRIPTION:The Youth Leadership Convening is an annual convening of youth 
  leaders (14-24) from across the DMV who come together to share research\, 
  creative work\, advocacy\, and resources and to network with each other.\n
- \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 4 p.m.\nWhere: UDC Buildin
- g 56\, Heritage Hall\nOrganizer: University of the District of Columbia\nF
- ormat: In person\nEvent page: https://www.udc.edu/events/\n\nListed by The
-  Local National's D.C. + Baltimore Conference Calendar. Confirm details wi
- th the organizer before you go.\nhttps://thelocalnational.com/conferences/
- #e-89f8f3f5118c
+ \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 3 p.m.\nWhere: UDC Buildin
+ g 38\, Room 203 - Windows Lounge\nOrganizer: University of the District of
+  Columbia\nFormat: In person\nEvent page: https://www.udc.edu/events/\n\nL
+ isted by The Local National's D.C. + Baltimore Conference Calendar. Confir
+ m details with the organizer before you go.\nhttps://thelocalnational.com/
+ conferences/#e-89f8f3f5118c
 URL:https://www.udc.edu/events/
 CATEGORIES:TLN picks
 STATUS:CONFIRMED

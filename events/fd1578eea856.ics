@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Local National//DC Conference Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fd1578eea856@thelocalnational.com
+DTSTAMP:20261223T120000Z
+LAST-MODIFIED:20261223T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270104T113000
+DTEND;TZID=America/New_York:20270104T133000
+SUMMARY:Turning Ideas Into Action
+LOCATION:Washington\, DC
+DESCRIPTION:When: Monday\, Jan. 4\, 2027\, 11:30 a.m.\nWhere: Washington\, 
+ DC\nOrganizer: Center for American Progress\nEvent page: https://www.ameri
+ canprogress.org/events/turning-ideas-into-action/\n\nListed by The Local N
+ ational's D.C. Conference Calendar. Confirm details with the organizer bef
+ ore you go.\nhttps://thelocalnational.com/conferences/#e-fd1578eea856
+URL:https://www.americanprogress.org/events/turning-ideas-into-action/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -472,6 +472,31 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2dd60da0d25b@thelocalnational.com
+DTSTAMP:20261223T120000Z
+LAST-MODIFIED:20261223T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270111T113000
+DTEND;TZID=America/New_York:20270111T123000
+SUMMARY:What’s next for Venezuela a year after Maduro’s removal?
+LOCATION:Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Wa
+ shington\, DC
+DESCRIPTION:One year after the US removed Nicolás Maduro from power\, expe
+ rts break down where Venezuela stands in its political and economic transf
+ ormation.\n\nWhen: Monday\, Jan. 11\, 2027\, 11:30 a.m. to 12:30 p.m.\nWhe
+ re: Atlantic Council Headquarters\, 1400 L Street NW • Floor 11\, Washin
+ gton\, DC\nOrganizer: Atlantic Council\nFormat: In person\nEvent page: htt
+ ps://www.atlanticcouncil.org/event/whats-next-for-venezuela-a-year-after-m
+ aduros-removal/\n\nListed by The Local National's D.C. Conference Calendar
+ . Confirm details with the organizer before you go.\nhttps://thelocalnatio
+ nal.com/conferences/#e-2dd60da0d25b
+URL:https://www.atlanticcouncil.org/event/whats-next-for-venezuela-a-year-a
+ fter-maduros-removal/
+CATEGORIES:Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ff9c45396e14@thelocalnational.com
 DTSTAMP:20261219T120000Z
 LAST-MODIFIED:20261219T120000Z
@@ -494,6 +519,27 @@ DESCRIPTION:Rising property insurance costs are one of the fastest-growing
 URL:https://www.urban.org/events/property-insurance-and-housing-affordabili
  ty-challenges-and-solutions
 CATEGORIES:Housing,Economy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ad598c47fc05@thelocalnational.com
+DTSTAMP:20261223T120000Z
+LAST-MODIFIED:20261223T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270115T093000
+DTEND;TZID=America/New_York:20270115T113000
+SUMMARY:The forces affecting the United States’ fiscal future
+LOCATION:Washington\, DC
+DESCRIPTION:When: Friday\, Jan. 15\, 2027\, 9:30 a.m.\nWhere: Washington\, 
+ DC\nOrganizer: Brookings Institution\nEvent page: https://www.brookings.ed
+ u/events/the-forces-affecting-the-united-states-fiscal-future/\n\nListed b
+ y The Local National's D.C. Conference Calendar. Confirm details with the 
+ organizer before you go.\nhttps://thelocalnational.com/conferences/#e-ad59
+ 8c47fc05
+URL:https://www.brookings.edu/events/the-forces-affecting-the-united-states
+ -fiscal-future/
+CATEGORIES:Economy
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
