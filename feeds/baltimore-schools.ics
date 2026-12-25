@@ -113,4 +113,33 @@ CATEGORIES:TLN picks,Major conferences,Schools,Transit
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:ac362e379645@thelocalnational.com
+DTSTAMP:20261225T120000Z
+LAST-MODIFIED:20261225T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:National Association of Independent Schools (NAIS) 2027 Annual Conf
+ erence
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:Registration Is Now Open ! Thrive\, the NAIS annual conference\
+ , is the premier event for independent school leaders. Each year\, Thrive 
+ provides critical insights\, innovative strategies\, and valuable connecti
+ ons that empower you to thrive in your professional role and foster a thri
+ ving school community. At Thrive…\n\nWhen: March 3–5\, 2027\nWhere: Ba
+ ltimore Convention Center\, One West Pratt Street\, Baltimore\, MD 21201\n
+ Organizer: Listed by the Baltimore Convention Center\nFormat: In person\nE
+ vent page: https://www.bccenter.org/events/2027/national-association-of-in
+ dependent-schools-nais-2027-annual-conference\n\nListed by The Local Natio
+ nal's Baltimore Conference Calendar. Confirm details with the organizer be
+ fore you go.\nhttps://thelocalnational.com/conferences/?region=baltimore#e
+ -ac362e379645
+URL:https://www.bccenter.org/events/2027/national-association-of-independen
+ t-schools-nais-2027-annual-conference
+CATEGORIES:Major conferences,Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

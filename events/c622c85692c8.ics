@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Local National//DC Conference Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c622c85692c8@thelocalnational.com
+DTSTAMP:20261225T120000Z
+LAST-MODIFIED:20261225T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:National Facilities Management and Technology (NFM&T) Conference an
+ d Exposition
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:Real Experts. Lasting Impact. From 20-minute learning labs to l
+ onger deep-dive sessions\, discover programming focused on Tech & Market T
+ rends\; Safe\, Sound and Healthy\; The Digital Evolution\; and more.\n\nWh
+ en: March 12–14\, 2027\nWhere: Baltimore Convention Center\, One West Pr
+ att Street\, Baltimore\, MD 21201\nOrganizer: Listed by the Baltimore Conv
+ ention Center\nFormat: In person\nEvent page: https://www.bccenter.org/eve
+ nts/2027/national-facilities-management-and-technology-nfmt-conference-and
+ -exposition\n\nListed by The Local National's Baltimore Conference Calenda
+ r. Confirm details with the organizer before you go.\nhttps://thelocalnati
+ onal.com/conferences/?region=baltimore#e-c622c85692c8
+URL:https://www.bccenter.org/events/2027/national-facilities-management-and
+ -technology-nfmt-conference-and-exposition
+CATEGORIES:Major conferences,Health
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

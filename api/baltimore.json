@@ -4,9 +4,9 @@
  "home_url": "https://thelocalnational.com",
  "page_url": "https://thelocalnational.com/conferences/?region=baltimore",
  "base_url": "https://calendar.thelocalnational.com",
- "updated": "2026-12-23T06:01:09-05:00",
- "updated_label": "Wednesday, Dec. 23, 2026",
- "generated_for": "2026-12-23",
+ "updated": "2026-12-25T06:01:43-05:00",
+ "updated_label": "Friday, Dec. 25, 2026",
+ "generated_for": "2026-12-25",
  "timezone": "America/New_York",
  "note": "Free to use, embed and republish with credit to The Local National (thelocalnational.com). Confirm details with the organizer before you go.",
  "submit_url": "https://github.com/OFFSET-THREE-SIX/tln-dc-conferences/issues/new?template=submit-event.yml",
@@ -37,7 +37,7 @@
    "kind": "all",
    "feed_name": "The Local National: Baltimore Conferences",
    "description": "Every conference, summit and public forum on the calendar.",
-   "count": 6,
+   "count": 13,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore.ics",
@@ -52,7 +52,7 @@
    "kind": "segment",
    "feed_name": "TLN Baltimore Conferences: TLN picks",
    "description": "The events we think matter most for The Local National's beat: Baltimore stories that show where national issues are headed.",
-   "count": 1,
+   "count": 2,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-tln-picks.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-tln-picks.ics",
@@ -67,7 +67,7 @@
    "kind": "segment",
    "feed_name": "TLN Baltimore Conferences: Major conferences",
    "description": "Multi-day conferences, conventions and summits.",
-   "count": 4,
+   "count": 10,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-major.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-major.ics",
@@ -97,7 +97,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Schools",
    "description": "Schools, education policy, students and teachers.",
-   "count": 1,
+   "count": 2,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-schools.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-schools.ics",
@@ -172,7 +172,7 @@
    "kind": "theme",
    "feed_name": "TLN Baltimore Conferences: Health",
    "description": "Health care, public health, hospitals and mental health.",
-   "count": 0,
+   "count": 2,
    "links": {
     "ics": "https://calendar.thelocalnational.com/feeds/baltimore-health.ics",
     "webcal": "webcal://calendar.thelocalnational.com/feeds/baltimore-health.ics",
@@ -1294,6 +1294,509 @@
     },
     "url": "https://www.bccenter.org/events/2027/maryland-music-educators-association-mmea-conference-2027",
     "description": "We are so excited to invite you to this year's conferences! Connect with colleagues from around the Maryland area and learn applicable, pedagogy-based proven practices from fellow Marylanders and national clinicians. Fall In-Service Conference October 16, 2026. What an amazing Fall In-Service Conference! Annual State…"
+   }
+  },
+  {
+   "id": "6cdcdbd59175",
+   "title": "Made Our Show (American Craft ICW)",
+   "start_date": "2027-02-16",
+   "end_date": "2027-02-18",
+   "start_time": "",
+   "end_time": "",
+   "all_day": true,
+   "start": "2027-02-16",
+   "end": "2027-02-18",
+   "timezone": "America/New_York",
+   "when": "Feb. 16–18, 2027",
+   "venue": "Baltimore Convention Center",
+   "address": "One West Pratt Street, Baltimore, MD 21201",
+   "city": "Baltimore, MD",
+   "location": "Baltimore Convention Center, One West Pratt Street, Baltimore, MD 21201",
+   "organizer": "Listed by the Baltimore Convention Center",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "We're excited to announce a few changes: Year three of Our Show will be co-located with the American Craft Made show at the Baltimore Convention Center. While we will remain an independent, wholesale-only event, allowing retailers to place orders before the American Craft Made show opens on Friday, February 19, we are…",
+   "event_url": "https://www.bccenter.org/events/2027/made-our-show-american-craft-icw",
+   "registration_url": "",
+   "segments": [
+    "major"
+   ],
+   "segment_names": [
+    "Major conferences"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "group": "February 2027",
+   "badge": {
+    "month": "Feb",
+    "day": "16",
+    "range": "to Feb. 18"
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/?region=baltimore#e-6cdcdbd59175",
+    "ics": "https://calendar.thelocalnational.com/events/6cdcdbd59175.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Made%20Our%20Show%20%28American%20Craft%20ICW%29&dates=20270216%2F20270219&details=We%27re%20excited%20to%20announce%20a%20few%20changes%3A%20Year%20three%20of%20Our%20Show%20will%20be%20co-located%20with%20the%20American%20Craft%20Made%20show%20at%20the%20Baltimore%20Convention%20Center.%20While%20we%20will%20remain%20an%20independent%2C%20wholesale-only%20event%2C%20allowing%20retailers%20to%20place%20orders%20before%20the%20American%20Craft%20Made%20show%20opens%20on%20Friday%2C%20February%2019%2C%20we%20are%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fmade-our-show-american-craft-icw%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-6cdcdbd59175&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Made%20Our%20Show%20%28American%20Craft%20ICW%29&startdt=2027-02-16&enddt=2027-02-19&allday=true&body=We%27re%20excited%20to%20announce%20a%20few%20changes%3A%20Year%20three%20of%20Our%20Show%20will%20be%20co-located%20with%20the%20American%20Craft%20Made%20show%20at%20the%20Baltimore%20Convention%20Center.%20While%20we%20will%20remain%20an%20independent%2C%20wholesale-only%20event%2C%20allowing%20retailers%20to%20place%20orders%20before%20the%20American%20Craft%20Made%20show%20opens%20on%20Friday%2C%20February%2019%2C%20we%20are%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fmade-our-show-american-craft-icw%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-6cdcdbd59175&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Made%20Our%20Show%20%28American%20Craft%20ICW%29&startdt=2027-02-16&enddt=2027-02-19&allday=true&body=We%27re%20excited%20to%20announce%20a%20few%20changes%3A%20Year%20three%20of%20Our%20Show%20will%20be%20co-located%20with%20the%20American%20Craft%20Made%20show%20at%20the%20Baltimore%20Convention%20Center.%20While%20we%20will%20remain%20an%20independent%2C%20wholesale-only%20event%2C%20allowing%20retailers%20to%20place%20orders%20before%20the%20American%20Craft%20Made%20show%20opens%20on%20Friday%2C%20February%2019%2C%20we%20are%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fmade-our-show-american-craft-icw%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-6cdcdbd59175&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Made Our Show (American Craft ICW)",
+    "startDate": "2027-02-16",
+    "endDate": "2027-02-18",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Baltimore Convention Center",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Baltimore",
+      "addressRegion": "MD",
+      "addressCountry": "US",
+      "streetAddress": "One West Pratt Street"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Listed by the Baltimore Convention Center"
+    },
+    "url": "https://www.bccenter.org/events/2027/made-our-show-american-craft-icw",
+    "description": "We're excited to announce a few changes: Year three of Our Show will be co-located with the American Craft Made show at the Baltimore Convention Center. While we will remain an independent, wholesale-only event, allowing retailers to place orders before the American Craft Made show opens on Friday, February 19, we are…"
+   }
+  },
+  {
+   "id": "37a94f5f0aa4",
+   "title": "American Craft Made 2027",
+   "start_date": "2027-02-19",
+   "end_date": "2027-02-21",
+   "start_time": "",
+   "end_time": "",
+   "all_day": true,
+   "start": "2027-02-19",
+   "end": "2027-02-21",
+   "timezone": "America/New_York",
+   "when": "Feb. 19–21, 2027",
+   "venue": "Baltimore Convention Center",
+   "address": "One West Pratt Street, Baltimore, MD 21201",
+   "city": "Baltimore, MD",
+   "location": "Baltimore Convention Center, One West Pratt Street, Baltimore, MD 21201",
+   "organizer": "Listed by the Baltimore Convention Center",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "Event details. Where American craft comes together. American Craft Made Baltimore is the premier gathering place for contemporary American craft, bringing exceptional makers and an engaged audience together to discover, collect, learn, and connect through the handmade. Now in its 50th year, the annual event brings…",
+   "event_url": "https://www.bccenter.org/events/2027/american-craft-made-2027",
+   "registration_url": "",
+   "segments": [
+    "major"
+   ],
+   "segment_names": [
+    "Major conferences"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "group": "February 2027",
+   "badge": {
+    "month": "Feb",
+    "day": "19",
+    "range": "to Feb. 21"
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/?region=baltimore#e-37a94f5f0aa4",
+    "ics": "https://calendar.thelocalnational.com/events/37a94f5f0aa4.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=American%20Craft%20Made%202027&dates=20270219%2F20270222&details=Event%20details.%20Where%20American%20craft%20comes%20together.%20American%20Craft%20Made%20Baltimore%20is%20the%20premier%20gathering%20place%20for%20contemporary%20American%20craft%2C%20bringing%20exceptional%20makers%20and%20an%20engaged%20audience%20together%20to%20discover%2C%20collect%2C%20learn%2C%20and%20connect%20through%20the%20handmade.%20Now%20in%20its%2050th%20year%2C%20the%20annual%20event%20brings%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Famerican-craft-made-2027%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-37a94f5f0aa4&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=American%20Craft%20Made%202027&startdt=2027-02-19&enddt=2027-02-22&allday=true&body=Event%20details.%20Where%20American%20craft%20comes%20together.%20American%20Craft%20Made%20Baltimore%20is%20the%20premier%20gathering%20place%20for%20contemporary%20American%20craft%2C%20bringing%20exceptional%20makers%20and%20an%20engaged%20audience%20together%20to%20discover%2C%20collect%2C%20learn%2C%20and%20connect%20through%20the%20handmade.%20Now%20in%20its%2050th%20year%2C%20the%20annual%20event%20brings%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Famerican-craft-made-2027%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-37a94f5f0aa4&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=American%20Craft%20Made%202027&startdt=2027-02-19&enddt=2027-02-22&allday=true&body=Event%20details.%20Where%20American%20craft%20comes%20together.%20American%20Craft%20Made%20Baltimore%20is%20the%20premier%20gathering%20place%20for%20contemporary%20American%20craft%2C%20bringing%20exceptional%20makers%20and%20an%20engaged%20audience%20together%20to%20discover%2C%20collect%2C%20learn%2C%20and%20connect%20through%20the%20handmade.%20Now%20in%20its%2050th%20year%2C%20the%20annual%20event%20brings%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Famerican-craft-made-2027%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-37a94f5f0aa4&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "American Craft Made 2027",
+    "startDate": "2027-02-19",
+    "endDate": "2027-02-21",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Baltimore Convention Center",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Baltimore",
+      "addressRegion": "MD",
+      "addressCountry": "US",
+      "streetAddress": "One West Pratt Street"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Listed by the Baltimore Convention Center"
+    },
+    "url": "https://www.bccenter.org/events/2027/american-craft-made-2027",
+    "description": "Event details. Where American craft comes together. American Craft Made Baltimore is the premier gathering place for contemporary American craft, bringing exceptional makers and an engaged audience together to discover, collect, learn, and connect through the handmade. Now in its 50th year, the annual event brings…"
+   }
+  },
+  {
+   "id": "ac362e379645",
+   "title": "National Association of Independent Schools (NAIS) 2027 Annual Conference",
+   "start_date": "2027-03-03",
+   "end_date": "2027-03-05",
+   "start_time": "",
+   "end_time": "",
+   "all_day": true,
+   "start": "2027-03-03",
+   "end": "2027-03-05",
+   "timezone": "America/New_York",
+   "when": "March 3–5, 2027",
+   "venue": "Baltimore Convention Center",
+   "address": "One West Pratt Street, Baltimore, MD 21201",
+   "city": "Baltimore, MD",
+   "location": "Baltimore Convention Center, One West Pratt Street, Baltimore, MD 21201",
+   "organizer": "Listed by the Baltimore Convention Center",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "Registration Is Now Open ! Thrive, the NAIS annual conference, is the premier event for independent school leaders. Each year, Thrive provides critical insights, innovative strategies, and valuable connections that empower you to thrive in your professional role and foster a thriving school community. At Thrive…",
+   "event_url": "https://www.bccenter.org/events/2027/national-association-of-independent-schools-nais-2027-annual-conference",
+   "registration_url": "",
+   "segments": [
+    "major",
+    "schools"
+   ],
+   "segment_names": [
+    "Major conferences",
+    "Schools"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "group": "March 2027",
+   "badge": {
+    "month": "Mar",
+    "day": "3",
+    "range": "to March 5"
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/?region=baltimore#e-ac362e379645",
+    "ics": "https://calendar.thelocalnational.com/events/ac362e379645.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=National%20Association%20of%20Independent%20Schools%20%28NAIS%29%202027%20Annual%20Conference&dates=20270303%2F20270306&details=Registration%20Is%20Now%20Open%20%21%20Thrive%2C%20the%20NAIS%20annual%20conference%2C%20is%20the%20premier%20event%20for%20independent%20school%20leaders.%20Each%20year%2C%20Thrive%20provides%20critical%20insights%2C%20innovative%20strategies%2C%20and%20valuable%20connections%20that%20empower%20you%20to%20thrive%20in%20your%20professional%20role%20and%20foster%20a%20thriving%20school%20community.%20At%20Thrive%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fnational-association-of-independent-schools-nais-2027-annual-conference%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-ac362e379645&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=National%20Association%20of%20Independent%20Schools%20%28NAIS%29%202027%20Annual%20Conference&startdt=2027-03-03&enddt=2027-03-06&allday=true&body=Registration%20Is%20Now%20Open%20%21%20Thrive%2C%20the%20NAIS%20annual%20conference%2C%20is%20the%20premier%20event%20for%20independent%20school%20leaders.%20Each%20year%2C%20Thrive%20provides%20critical%20insights%2C%20innovative%20strategies%2C%20and%20valuable%20connections%20that%20empower%20you%20to%20thrive%20in%20your%20professional%20role%20and%20foster%20a%20thriving%20school%20community.%20At%20Thrive%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fnational-association-of-independent-schools-nais-2027-annual-conference%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-ac362e379645&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=National%20Association%20of%20Independent%20Schools%20%28NAIS%29%202027%20Annual%20Conference&startdt=2027-03-03&enddt=2027-03-06&allday=true&body=Registration%20Is%20Now%20Open%20%21%20Thrive%2C%20the%20NAIS%20annual%20conference%2C%20is%20the%20premier%20event%20for%20independent%20school%20leaders.%20Each%20year%2C%20Thrive%20provides%20critical%20insights%2C%20innovative%20strategies%2C%20and%20valuable%20connections%20that%20empower%20you%20to%20thrive%20in%20your%20professional%20role%20and%20foster%20a%20thriving%20school%20community.%20At%20Thrive%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fnational-association-of-independent-schools-nais-2027-annual-conference%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-ac362e379645&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "National Association of Independent Schools (NAIS) 2027 Annual Conference",
+    "startDate": "2027-03-03",
+    "endDate": "2027-03-05",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Baltimore Convention Center",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Baltimore",
+      "addressRegion": "MD",
+      "addressCountry": "US",
+      "streetAddress": "One West Pratt Street"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Listed by the Baltimore Convention Center"
+    },
+    "url": "https://www.bccenter.org/events/2027/national-association-of-independent-schools-nais-2027-annual-conference",
+    "description": "Registration Is Now Open ! Thrive, the NAIS annual conference, is the premier event for independent school leaders. Each year, Thrive provides critical insights, innovative strategies, and valuable connections that empower you to thrive in your professional role and foster a thriving school community. At Thrive…"
+   }
+  },
+  {
+   "id": "f3d295c62420",
+   "title": "National Council on Education for the Ceramic Arts (NCECA) Annual Conference",
+   "start_date": "2027-03-10",
+   "end_date": "2027-03-13",
+   "start_time": "",
+   "end_time": "",
+   "all_day": true,
+   "start": "2027-03-10",
+   "end": "2027-03-13",
+   "timezone": "America/New_York",
+   "when": "March 10–13, 2027",
+   "venue": "Baltimore Convention Center",
+   "address": "One West Pratt Street, Baltimore, MD 21201",
+   "city": "Baltimore, MD",
+   "location": "Baltimore Convention Center, One West Pratt Street, Baltimore, MD 21201",
+   "organizer": "Listed by the Baltimore Convention Center",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "Charm, the 61st annual conference of the National Council on Education for the Ceramic Arts (NCECA) takes place from March 10–13, 2027. Your research, creativity, and knowledge can be shared with thousands of clay enthusiasts from throughout the U.S. and worldwide to learn from one another, investigate, and grow. The…",
+   "event_url": "https://www.bccenter.org/events/2027/national-council-on-education-for-the-ceramic-arts-nceca-annual-conference",
+   "registration_url": "",
+   "segments": [
+    "major"
+   ],
+   "segment_names": [
+    "Major conferences"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "group": "March 2027",
+   "badge": {
+    "month": "Mar",
+    "day": "10",
+    "range": "to March 13"
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/?region=baltimore#e-f3d295c62420",
+    "ics": "https://calendar.thelocalnational.com/events/f3d295c62420.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=National%20Council%20on%20Education%20for%20the%20Ceramic%20Arts%20%28NCECA%29%20Annual%20Conference&dates=20270310%2F20270314&details=Charm%2C%20the%2061st%20annual%20conference%20of%20the%20National%20Council%20on%20Education%20for%20the%20Ceramic%20Arts%20%28NCECA%29%20takes%20place%20from%20March%2010%E2%80%9313%2C%202027.%20Your%20research%2C%20creativity%2C%20and%20knowledge%20can%20be%20shared%20with%20thousands%20of%20clay%20enthusiasts%20from%20throughout%20the%20U.S.%20and%20worldwide%20to%20learn%20from%20one%20another%2C%20investigate%2C%20and%20grow.%20The%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fnational-council-on-education-for-the-ceramic-arts-nceca-annual-conference%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-f3d295c62420&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=National%20Council%20on%20Education%20for%20the%20Ceramic%20Arts%20%28NCECA%29%20Annual%20Conference&startdt=2027-03-10&enddt=2027-03-14&allday=true&body=Charm%2C%20the%2061st%20annual%20conference%20of%20the%20National%20Council%20on%20Education%20for%20the%20Ceramic%20Arts%20%28NCECA%29%20takes%20place%20from%20March%2010%E2%80%9313%2C%202027.%20Your%20research%2C%20creativity%2C%20and%20knowledge%20can%20be%20shared%20with%20thousands%20of%20clay%20enthusiasts%20from%20throughout%20the%20U.S.%20and%20worldwide%20to%20learn%20from%20one%20another%2C%20investigate%2C%20and%20grow.%20The%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fnational-council-on-education-for-the-ceramic-arts-nceca-annual-conference%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-f3d295c62420&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=National%20Council%20on%20Education%20for%20the%20Ceramic%20Arts%20%28NCECA%29%20Annual%20Conference&startdt=2027-03-10&enddt=2027-03-14&allday=true&body=Charm%2C%20the%2061st%20annual%20conference%20of%20the%20National%20Council%20on%20Education%20for%20the%20Ceramic%20Arts%20%28NCECA%29%20takes%20place%20from%20March%2010%E2%80%9313%2C%202027.%20Your%20research%2C%20creativity%2C%20and%20knowledge%20can%20be%20shared%20with%20thousands%20of%20clay%20enthusiasts%20from%20throughout%20the%20U.S.%20and%20worldwide%20to%20learn%20from%20one%20another%2C%20investigate%2C%20and%20grow.%20The%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fnational-council-on-education-for-the-ceramic-arts-nceca-annual-conference%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-f3d295c62420&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "National Council on Education for the Ceramic Arts (NCECA) Annual Conference",
+    "startDate": "2027-03-10",
+    "endDate": "2027-03-13",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Baltimore Convention Center",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Baltimore",
+      "addressRegion": "MD",
+      "addressCountry": "US",
+      "streetAddress": "One West Pratt Street"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Listed by the Baltimore Convention Center"
+    },
+    "url": "https://www.bccenter.org/events/2027/national-council-on-education-for-the-ceramic-arts-nceca-annual-conference",
+    "description": "Charm, the 61st annual conference of the National Council on Education for the Ceramic Arts (NCECA) takes place from March 10–13, 2027. Your research, creativity, and knowledge can be shared with thousands of clay enthusiasts from throughout the U.S. and worldwide to learn from one another, investigate, and grow. The…"
+   }
+  },
+  {
+   "id": "c622c85692c8",
+   "title": "National Facilities Management and Technology (NFM&T) Conference and Exposition",
+   "start_date": "2027-03-12",
+   "end_date": "2027-03-14",
+   "start_time": "",
+   "end_time": "",
+   "all_day": true,
+   "start": "2027-03-12",
+   "end": "2027-03-14",
+   "timezone": "America/New_York",
+   "when": "March 12–14, 2027",
+   "venue": "Baltimore Convention Center",
+   "address": "One West Pratt Street, Baltimore, MD 21201",
+   "city": "Baltimore, MD",
+   "location": "Baltimore Convention Center, One West Pratt Street, Baltimore, MD 21201",
+   "organizer": "Listed by the Baltimore Convention Center",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "Real Experts. Lasting Impact. From 20-minute learning labs to longer deep-dive sessions, discover programming focused on Tech & Market Trends; Safe, Sound and Healthy; The Digital Evolution; and more.",
+   "event_url": "https://www.bccenter.org/events/2027/national-facilities-management-and-technology-nfmt-conference-and-exposition",
+   "registration_url": "",
+   "segments": [
+    "major",
+    "health"
+   ],
+   "segment_names": [
+    "Major conferences",
+    "Health"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "group": "March 2027",
+   "badge": {
+    "month": "Mar",
+    "day": "12",
+    "range": "to March 14"
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/?region=baltimore#e-c622c85692c8",
+    "ics": "https://calendar.thelocalnational.com/events/c622c85692c8.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=National%20Facilities%20Management%20and%20Technology%20%28NFM%26T%29%20Conference%20and%20Exposition&dates=20270312%2F20270315&details=Real%20Experts.%20Lasting%20Impact.%20From%2020-minute%20learning%20labs%20to%20longer%20deep-dive%20sessions%2C%20discover%20programming%20focused%20on%20Tech%20%26%20Market%20Trends%3B%20Safe%2C%20Sound%20and%20Healthy%3B%20The%20Digital%20Evolution%3B%20and%20more.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fnational-facilities-management-and-technology-nfmt-conference-and-exposition%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-c622c85692c8&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=National%20Facilities%20Management%20and%20Technology%20%28NFM%26T%29%20Conference%20and%20Exposition&startdt=2027-03-12&enddt=2027-03-15&allday=true&body=Real%20Experts.%20Lasting%20Impact.%20From%2020-minute%20learning%20labs%20to%20longer%20deep-dive%20sessions%2C%20discover%20programming%20focused%20on%20Tech%20%26%20Market%20Trends%3B%20Safe%2C%20Sound%20and%20Healthy%3B%20The%20Digital%20Evolution%3B%20and%20more.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fnational-facilities-management-and-technology-nfmt-conference-and-exposition%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-c622c85692c8&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=National%20Facilities%20Management%20and%20Technology%20%28NFM%26T%29%20Conference%20and%20Exposition&startdt=2027-03-12&enddt=2027-03-15&allday=true&body=Real%20Experts.%20Lasting%20Impact.%20From%2020-minute%20learning%20labs%20to%20longer%20deep-dive%20sessions%2C%20discover%20programming%20focused%20on%20Tech%20%26%20Market%20Trends%3B%20Safe%2C%20Sound%20and%20Healthy%3B%20The%20Digital%20Evolution%3B%20and%20more.%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fnational-facilities-management-and-technology-nfmt-conference-and-exposition%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-c622c85692c8&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "National Facilities Management and Technology (NFM&T) Conference and Exposition",
+    "startDate": "2027-03-12",
+    "endDate": "2027-03-14",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Baltimore Convention Center",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Baltimore",
+      "addressRegion": "MD",
+      "addressCountry": "US",
+      "streetAddress": "One West Pratt Street"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Listed by the Baltimore Convention Center"
+    },
+    "url": "https://www.bccenter.org/events/2027/national-facilities-management-and-technology-nfmt-conference-and-exposition",
+    "description": "Real Experts. Lasting Impact. From 20-minute learning labs to longer deep-dive sessions, discover programming focused on Tech & Market Trends; Safe, Sound and Healthy; The Digital Evolution; and more."
+   }
+  },
+  {
+   "id": "dabdf401e463",
+   "title": "Fox 45 and the CW - B'More Healthy Expo 2027",
+   "start_date": "2027-03-13",
+   "end_date": "2027-03-13",
+   "start_time": "",
+   "end_time": "",
+   "all_day": true,
+   "start": "2027-03-13",
+   "end": "2027-03-13",
+   "timezone": "America/New_York",
+   "when": "Saturday, March 13, 2027",
+   "venue": "Baltimore Convention Center",
+   "address": "One West Pratt Street, Baltimore, MD 21201",
+   "city": "Baltimore, MD",
+   "location": "Baltimore Convention Center, One West Pratt Street, Baltimore, MD 21201",
+   "organizer": "Listed by the Baltimore Convention Center",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "It’s the 18th Annual B’More Healthy Expo! Saturday, March 13th, 2027 10:00am – 4:00pm Baltimore Convention Center The B’More Healthy Expo offers something for every age and every interest and engages, entertains, educates and empowers families to take actions and make choices to be more healthy. Best of all, The…",
+   "event_url": "https://www.bccenter.org/events/2027/fox-45-and-the-cw---bmore-healthy-expo-2027",
+   "registration_url": "",
+   "segments": [
+    "tln-picks",
+    "health"
+   ],
+   "segment_names": [
+    "TLN picks",
+    "Health"
+   ],
+   "tln_pick": true,
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "group": "March 2027",
+   "badge": {
+    "month": "Mar",
+    "day": "13",
+    "range": ""
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/?region=baltimore#e-dabdf401e463",
+    "ics": "https://calendar.thelocalnational.com/events/dabdf401e463.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Fox%2045%20and%20the%20CW%20-%20B%27More%20Healthy%20Expo%202027&dates=20270313%2F20270314&details=It%E2%80%99s%20the%2018th%20Annual%20B%E2%80%99More%20Healthy%20Expo%21%20Saturday%2C%20March%2013th%2C%202027%2010%3A00am%20%E2%80%93%204%3A00pm%20Baltimore%20Convention%20Center%20The%20B%E2%80%99More%20Healthy%20Expo%20offers%20something%20for%20every%20age%20and%20every%20interest%20and%20engages%2C%20entertains%2C%20educates%20and%20empowers%20families%20to%20take%20actions%20and%20make%20choices%20to%20be%20more%20healthy.%20Best%20of%20all%2C%20The%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Ffox-45-and-the-cw---bmore-healthy-expo-2027%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-dabdf401e463&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Fox%2045%20and%20the%20CW%20-%20B%27More%20Healthy%20Expo%202027&startdt=2027-03-13&enddt=2027-03-14&allday=true&body=It%E2%80%99s%20the%2018th%20Annual%20B%E2%80%99More%20Healthy%20Expo%21%20Saturday%2C%20March%2013th%2C%202027%2010%3A00am%20%E2%80%93%204%3A00pm%20Baltimore%20Convention%20Center%20The%20B%E2%80%99More%20Healthy%20Expo%20offers%20something%20for%20every%20age%20and%20every%20interest%20and%20engages%2C%20entertains%2C%20educates%20and%20empowers%20families%20to%20take%20actions%20and%20make%20choices%20to%20be%20more%20healthy.%20Best%20of%20all%2C%20The%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Ffox-45-and-the-cw---bmore-healthy-expo-2027%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-dabdf401e463&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=Fox%2045%20and%20the%20CW%20-%20B%27More%20Healthy%20Expo%202027&startdt=2027-03-13&enddt=2027-03-14&allday=true&body=It%E2%80%99s%20the%2018th%20Annual%20B%E2%80%99More%20Healthy%20Expo%21%20Saturday%2C%20March%2013th%2C%202027%2010%3A00am%20%E2%80%93%204%3A00pm%20Baltimore%20Convention%20Center%20The%20B%E2%80%99More%20Healthy%20Expo%20offers%20something%20for%20every%20age%20and%20every%20interest%20and%20engages%2C%20entertains%2C%20educates%20and%20empowers%20families%20to%20take%20actions%20and%20make%20choices%20to%20be%20more%20healthy.%20Best%20of%20all%2C%20The%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Ffox-45-and-the-cw---bmore-healthy-expo-2027%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-dabdf401e463&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "Fox 45 and the CW - B'More Healthy Expo 2027",
+    "startDate": "2027-03-13",
+    "endDate": "2027-03-13",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Baltimore Convention Center",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Baltimore",
+      "addressRegion": "MD",
+      "addressCountry": "US",
+      "streetAddress": "One West Pratt Street"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Listed by the Baltimore Convention Center"
+    },
+    "url": "https://www.bccenter.org/events/2027/fox-45-and-the-cw---bmore-healthy-expo-2027",
+    "description": "It’s the 18th Annual B’More Healthy Expo! Saturday, March 13th, 2027 10:00am – 4:00pm Baltimore Convention Center The B’More Healthy Expo offers something for every age and every interest and engages, entertains, educates and empowers families to take actions and make choices to be more healthy. Best of all, The…"
+   }
+  },
+  {
+   "id": "af1c44fdb6d6",
+   "title": "USITT Annual Conference and Stage Expo",
+   "start_date": "2027-03-17",
+   "end_date": "2027-03-20",
+   "start_time": "",
+   "end_time": "",
+   "all_day": true,
+   "start": "2027-03-17",
+   "end": "2027-03-20",
+   "timezone": "America/New_York",
+   "when": "March 17–20, 2027",
+   "venue": "Baltimore Convention Center",
+   "address": "One West Pratt Street, Baltimore, MD 21201",
+   "city": "Baltimore, MD",
+   "location": "Baltimore Convention Center, One West Pratt Street, Baltimore, MD 21201",
+   "organizer": "Listed by the Baltimore Convention Center",
+   "format": "in-person",
+   "format_label": "In person",
+   "cost": "",
+   "summary": "The Power of Live Entertainment is in your hands at USITT27! Spend four unforgettable days at our Annual Conference & Stage Expo, where the world of thousands of live entertainment artists, technicians, managers, and more takes center stage. Experience our inimitable hands-on labs and in-depth Professional Development…",
+   "event_url": "https://www.bccenter.org/events/2027/usitt-annual-conference-and-stage-expo",
+   "registration_url": "",
+   "segments": [
+    "major"
+   ],
+   "segment_names": [
+    "Major conferences"
+   ],
+   "tln_pick": false,
+   "first_seen": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "group": "March 2027",
+   "badge": {
+    "month": "Mar",
+    "day": "17",
+    "range": "to March 20"
+   },
+   "links": {
+    "page": "https://thelocalnational.com/conferences/?region=baltimore#e-af1c44fdb6d6",
+    "ics": "https://calendar.thelocalnational.com/events/af1c44fdb6d6.ics",
+    "google": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=USITT%20Annual%20Conference%20and%20Stage%20Expo&dates=20270317%2F20270321&details=The%20Power%20of%20Live%20Entertainment%20is%20in%20your%20hands%20at%20USITT27%21%20Spend%20four%20unforgettable%20days%20at%20our%20Annual%20Conference%20%26%20Stage%20Expo%2C%20where%20the%20world%20of%20thousands%20of%20live%20entertainment%20artists%2C%20technicians%2C%20managers%2C%20and%20more%20takes%20center%20stage.%20Experience%20our%20inimitable%20hands-on%20labs%20and%20in-depth%20Professional%20Development%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fusitt-annual-conference-and-stage-expo%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-af1c44fdb6d6&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "outlook": "https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=USITT%20Annual%20Conference%20and%20Stage%20Expo&startdt=2027-03-17&enddt=2027-03-21&allday=true&body=The%20Power%20of%20Live%20Entertainment%20is%20in%20your%20hands%20at%20USITT27%21%20Spend%20four%20unforgettable%20days%20at%20our%20Annual%20Conference%20%26%20Stage%20Expo%2C%20where%20the%20world%20of%20thousands%20of%20live%20entertainment%20artists%2C%20technicians%2C%20managers%2C%20and%20more%20takes%20center%20stage.%20Experience%20our%20inimitable%20hands-on%20labs%20and%20in-depth%20Professional%20Development%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fusitt-annual-conference-and-stage-expo%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-af1c44fdb6d6&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201",
+    "office": "https://outlook.office.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=USITT%20Annual%20Conference%20and%20Stage%20Expo&startdt=2027-03-17&enddt=2027-03-21&allday=true&body=The%20Power%20of%20Live%20Entertainment%20is%20in%20your%20hands%20at%20USITT27%21%20Spend%20four%20unforgettable%20days%20at%20our%20Annual%20Conference%20%26%20Stage%20Expo%2C%20where%20the%20world%20of%20thousands%20of%20live%20entertainment%20artists%2C%20technicians%2C%20managers%2C%20and%20more%20takes%20center%20stage.%20Experience%20our%20inimitable%20hands-on%20labs%20and%20in-depth%20Professional%20Development%E2%80%A6%0A%0AEvent%20page%3A%20https%3A%2F%2Fwww.bccenter.org%2Fevents%2F2027%2Fusitt-annual-conference-and-stage-expo%0A%0AFrom%20The%20Local%20National%27s%20Baltimore%20Conference%20Calendar%3A%20https%3A%2F%2Fthelocalnational.com%2Fconferences%2F%3Fregion%3Dbaltimore%23e-af1c44fdb6d6&location=Baltimore%20Convention%20Center%2C%20One%20West%20Pratt%20Street%2C%20Baltimore%2C%20MD%2021201"
+   },
+   "schema": {
+    "@type": "Event",
+    "name": "USITT Annual Conference and Stage Expo",
+    "startDate": "2027-03-17",
+    "endDate": "2027-03-20",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+     "@type": "Place",
+     "name": "Baltimore Convention Center",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Baltimore",
+      "addressRegion": "MD",
+      "addressCountry": "US",
+      "streetAddress": "One West Pratt Street"
+     }
+    },
+    "organizer": {
+     "@type": "Organization",
+     "name": "Listed by the Baltimore Convention Center"
+    },
+    "url": "https://www.bccenter.org/events/2027/usitt-annual-conference-and-stage-expo",
+    "description": "The Power of Live Entertainment is in your hands at USITT27! Spend four unforgettable days at our Annual Conference & Stage Expo, where the world of thousands of live entertainment artists, technicians, managers, and more takes center stage. Experience our inimitable hands-on labs and in-depth Professional Development…"
    }
   }
  ]

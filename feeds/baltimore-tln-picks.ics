@@ -143,4 +143,32 @@ CATEGORIES:TLN picks,Major conferences,Schools,Transit
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:dabdf401e463@thelocalnational.com
+DTSTAMP:20261225T120000Z
+LAST-MODIFIED:20261225T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Fox 45 and the CW - B'More Healthy Expo 2027
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:It’s the 18th Annual B’More Healthy Expo! Saturday\, March 
+ 13th\, 2027 10:00am – 4:00pm Baltimore Convention Center The B’More He
+ althy Expo offers something for every age and every interest and engages\,
+  entertains\, educates and empowers families to take actions and make choi
+ ces to be more healthy. Best of all\, The…\n\nWhen: Saturday\, March 13\
+ , 2027\nWhere: Baltimore Convention Center\, One West Pratt Street\, Balti
+ more\, MD 21201\nOrganizer: Listed by the Baltimore Convention Center\nFor
+ mat: In person\nEvent page: https://www.bccenter.org/events/2027/fox-45-an
+ d-the-cw---bmore-healthy-expo-2027\n\nListed by The Local National's Balti
+ more Conference Calendar. Confirm details with the organizer before you go
+ .\nhttps://thelocalnational.com/conferences/?region=baltimore#e-dabdf401e4
+ 63
+URL:https://www.bccenter.org/events/2027/fox-45-and-the-cw---bmore-healthy-
+ expo-2027
+CATEGORIES:TLN picks,Health
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

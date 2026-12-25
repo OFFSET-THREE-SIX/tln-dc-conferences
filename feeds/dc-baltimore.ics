@@ -1553,6 +1553,29 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:1526605e459c@thelocalnational.com
+DTSTAMP:20261225T120000Z
+LAST-MODIFIED:20261225T120000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270114T130000
+DTEND;TZID=America/New_York:20270114T140000
+SUMMARY:Lessons from the Life of Margaret Thatcher: A Book Event with Rober
+ t Doar and Lord Moore of Etchingham
+LOCATION:American Enterprise Institute
+DESCRIPTION:The AEI calendar feed doesn't say whether this is in person\; s
+ ome AEI events are online only\, so check the event page.\n\nWhen: Thursda
+ y\, Jan. 14\, 2027\, 1–2 p.m.\nWhere: American Enterprise Institute\nOrg
+ anizer: American Enterprise Institute\nEvent page: https://www.aei.org/eve
+ nts/lessons-from-the-life-of-margaret-thatcher-a-book-event-with-robert-do
+ ar-and-sir-charles-moore/\n\nListed by The Local National's D.C. + Baltimo
+ re Conference Calendar. Confirm details with the organizer before you go.\
+ nhttps://thelocalnational.com/conferences/#e-1526605e459c
+URL:https://www.aei.org/events/lessons-from-the-life-of-margaret-thatcher-a
+ -book-event-with-robert-doar-and-sir-charles-moore/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ff9c45396e14@thelocalnational.com
 DTSTAMP:20261219T120000Z
 LAST-MODIFIED:20261219T120000Z
@@ -2215,6 +2238,58 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:6cdcdbd59175@thelocalnational.com
+DTSTAMP:20261225T120000Z
+LAST-MODIFIED:20261225T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270219
+SUMMARY:Made Our Show (American Craft ICW)
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:We're excited to announce a few changes: Year three of Our Show
+  will be co-located with the American Craft Made show at the Baltimore Con
+ vention Center. While we will remain an independent\, wholesale-only event
+ \, allowing retailers to place orders before the American Craft Made show 
+ opens on Friday\, February 19\, we are…\n\nWhen: Feb. 16–18\, 2027\nWh
+ ere: Baltimore Convention Center\, One West Pratt Street\, Baltimore\, MD 
+ 21201\nOrganizer: Listed by the Baltimore Convention Center\nFormat: In pe
+ rson\nEvent page: https://www.bccenter.org/events/2027/made-our-show-ameri
+ can-craft-icw\n\nListed by The Local National's D.C. + Baltimore Conferenc
+ e Calendar. Confirm details with the organizer before you go.\nhttps://the
+ localnational.com/conferences/?region=baltimore#e-6cdcdbd59175
+URL:https://www.bccenter.org/events/2027/made-our-show-american-craft-icw
+CATEGORIES:Major conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:37a94f5f0aa4@thelocalnational.com
+DTSTAMP:20261225T120000Z
+LAST-MODIFIED:20261225T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+SUMMARY:American Craft Made 2027
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:Event details. Where American craft comes together. American Cr
+ aft Made Baltimore is the premier gathering place for contemporary America
+ n craft\, bringing exceptional makers and an engaged audience together to 
+ discover\, collect\, learn\, and connect through the handmade. Now in its 
+ 50th year\, the annual event brings…\n\nWhen: Feb. 19–21\, 2027\nWhere
+ : Baltimore Convention Center\, One West Pratt Street\, Baltimore\, MD 212
+ 01\nOrganizer: Listed by the Baltimore Convention Center\nFormat: In perso
+ n\nEvent page: https://www.bccenter.org/events/2027/american-craft-made-20
+ 27\n\nListed by The Local National's D.C. + Baltimore Conference Calendar.
+  Confirm details with the organizer before you go.\nhttps://thelocalnation
+ al.com/conferences/?region=baltimore#e-37a94f5f0aa4
+URL:https://www.bccenter.org/events/2027/american-craft-made-2027
+CATEGORIES:Major conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:121d3370be6a@thelocalnational.com
 DTSTAMP:20261124T120000Z
 LAST-MODIFIED:20261124T120000Z
@@ -2364,6 +2439,35 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ac362e379645@thelocalnational.com
+DTSTAMP:20261225T120000Z
+LAST-MODIFIED:20261225T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:National Association of Independent Schools (NAIS) 2027 Annual Conf
+ erence
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:Registration Is Now Open ! Thrive\, the NAIS annual conference\
+ , is the premier event for independent school leaders. Each year\, Thrive 
+ provides critical insights\, innovative strategies\, and valuable connecti
+ ons that empower you to thrive in your professional role and foster a thri
+ ving school community. At Thrive…\n\nWhen: March 3–5\, 2027\nWhere: Ba
+ ltimore Convention Center\, One West Pratt Street\, Baltimore\, MD 21201\n
+ Organizer: Listed by the Baltimore Convention Center\nFormat: In person\nE
+ vent page: https://www.bccenter.org/events/2027/national-association-of-in
+ dependent-schools-nais-2027-annual-conference\n\nListed by The Local Natio
+ nal's D.C. + Baltimore Conference Calendar. Confirm details with the organ
+ izer before you go.\nhttps://thelocalnational.com/conferences/?region=balt
+ imore#e-ac362e379645
+URL:https://www.bccenter.org/events/2027/national-association-of-independen
+ t-schools-nais-2027-annual-conference
+CATEGORIES:Major conferences,Schools
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:97b7e8aa59c7@thelocalnational.com
 DTSTAMP:20261218T120000Z
 LAST-MODIFIED:20261218T120000Z
@@ -2391,23 +2495,107 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f3d295c62420@thelocalnational.com
+DTSTAMP:20261225T120000Z
+LAST-MODIFIED:20261225T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270314
+SUMMARY:National Council on Education for the Ceramic Arts (NCECA) Annual C
+ onference
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:Charm\, the 61st annual conference of the National Council on E
+ ducation for the Ceramic Arts (NCECA) takes place from March 10–13\, 202
+ 7. Your research\, creativity\, and knowledge can be shared with thousands
+  of clay enthusiasts from throughout the U.S. and worldwide to learn from 
+ one another\, investigate\, and grow. The…\n\nWhen: March 10–13\, 2027
+ \nWhere: Baltimore Convention Center\, One West Pratt Street\, Baltimore\,
+  MD 21201\nOrganizer: Listed by the Baltimore Convention Center\nFormat: I
+ n person\nEvent page: https://www.bccenter.org/events/2027/national-counci
+ l-on-education-for-the-ceramic-arts-nceca-annual-conference\n\nListed by T
+ he Local National's D.C. + Baltimore Conference Calendar. Confirm details 
+ with the organizer before you go.\nhttps://thelocalnational.com/conference
+ s/?region=baltimore#e-f3d295c62420
+URL:https://www.bccenter.org/events/2027/national-council-on-education-for-
+ the-ceramic-arts-nceca-annual-conference
+CATEGORIES:Major conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c622c85692c8@thelocalnational.com
+DTSTAMP:20261225T120000Z
+LAST-MODIFIED:20261225T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270315
+SUMMARY:National Facilities Management and Technology (NFM&T) Conference an
+ d Exposition
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:Real Experts. Lasting Impact. From 20-minute learning labs to l
+ onger deep-dive sessions\, discover programming focused on Tech & Market T
+ rends\; Safe\, Sound and Healthy\; The Digital Evolution\; and more.\n\nWh
+ en: March 12–14\, 2027\nWhere: Baltimore Convention Center\, One West Pr
+ att Street\, Baltimore\, MD 21201\nOrganizer: Listed by the Baltimore Conv
+ ention Center\nFormat: In person\nEvent page: https://www.bccenter.org/eve
+ nts/2027/national-facilities-management-and-technology-nfmt-conference-and
+ -exposition\n\nListed by The Local National's D.C. + Baltimore Conference 
+ Calendar. Confirm details with the organizer before you go.\nhttps://thelo
+ calnational.com/conferences/?region=baltimore#e-c622c85692c8
+URL:https://www.bccenter.org/events/2027/national-facilities-management-and
+ -technology-nfmt-conference-and-exposition
+CATEGORIES:Major conferences,Health
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dabdf401e463@thelocalnational.com
+DTSTAMP:20261225T120000Z
+LAST-MODIFIED:20261225T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Fox 45 and the CW - B'More Healthy Expo 2027
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:It’s the 18th Annual B’More Healthy Expo! Saturday\, March 
+ 13th\, 2027 10:00am – 4:00pm Baltimore Convention Center The B’More He
+ althy Expo offers something for every age and every interest and engages\,
+  entertains\, educates and empowers families to take actions and make choi
+ ces to be more healthy. Best of all\, The…\n\nWhen: Saturday\, March 13\
+ , 2027\nWhere: Baltimore Convention Center\, One West Pratt Street\, Balti
+ more\, MD 21201\nOrganizer: Listed by the Baltimore Convention Center\nFor
+ mat: In person\nEvent page: https://www.bccenter.org/events/2027/fox-45-an
+ d-the-cw---bmore-healthy-expo-2027\n\nListed by The Local National's D.C. 
+ + Baltimore Conference Calendar. Confirm details with the organizer before
+  you go.\nhttps://thelocalnational.com/conferences/?region=baltimore#e-dab
+ df401e463
+URL:https://www.bccenter.org/events/2027/fox-45-and-the-cw---bmore-healthy-
+ expo-2027
+CATEGORIES:TLN picks,Health
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:89f8f3f5118c@thelocalnational.com
-DTSTAMP:20261223T120000Z
-LAST-MODIFIED:20261223T120000Z
-SEQUENCE:12
+DTSTAMP:20261225T120000Z
+LAST-MODIFIED:20261225T120000Z
+SEQUENCE:13
 DTSTART;TZID=America/New_York:20270313T100000
-DTEND;TZID=America/New_York:20270313T150000
+DTEND;TZID=America/New_York:20270313T160000
 SUMMARY:Youth Leadership Convening
-LOCATION:UDC Building 38\, Room 203 - Windows Lounge
+LOCATION:UDC Building 56\, Heritage Hall
 DESCRIPTION:The Youth Leadership Convening is an annual convening of youth 
  leaders (14-24) from across the DMV who come together to share research\, 
  creative work\, advocacy\, and resources and to network with each other.\n
- \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 3 p.m.\nWhere: UDC Buildin
- g 38\, Room 203 - Windows Lounge\nOrganizer: University of the District of
-  Columbia\nFormat: In person\nEvent page: https://www.udc.edu/events/\n\nL
- isted by The Local National's D.C. + Baltimore Conference Calendar. Confir
- m details with the organizer before you go.\nhttps://thelocalnational.com/
- conferences/#e-89f8f3f5118c
+ \nWhen: Saturday\, March 13\, 2027\, 10 a.m. to 4 p.m.\nWhere: UDC Buildin
+ g 56\, Heritage Hall\nOrganizer: University of the District of Columbia\nF
+ ormat: In person\nEvent page: https://www.udc.edu/events/\n\nListed by The
+  Local National's D.C. + Baltimore Conference Calendar. Confirm details wi
+ th the organizer before you go.\nhttps://thelocalnational.com/conferences/
+ #e-89f8f3f5118c
 URL:https://www.udc.edu/events/
 CATEGORIES:TLN picks
 STATUS:CONFIRMED
@@ -2430,6 +2618,33 @@ DESCRIPTION:When: Sunday\, March 14\, 2027\, 3–8 p.m.\nWhere: Walter E. W
  imore Conference Calendar. Confirm details with the organizer before you g
  o.\nhttps://thelocalnational.com/conferences/#e-c15e449c79f4
 URL:https://eventsdc.com/node/151222
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af1c44fdb6d6@thelocalnational.com
+DTSTAMP:20261225T120000Z
+LAST-MODIFIED:20261225T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:USITT Annual Conference and Stage Expo
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:The Power of Live Entertainment is in your hands at USITT27! Sp
+ end four unforgettable days at our Annual Conference & Stage Expo\, where 
+ the world of thousands of live entertainment artists\, technicians\, manag
+ ers\, and more takes center stage. Experience our inimitable hands-on labs
+  and in-depth Professional Development…\n\nWhen: March 17–20\, 2027\nW
+ here: Baltimore Convention Center\, One West Pratt Street\, Baltimore\, MD
+  21201\nOrganizer: Listed by the Baltimore Convention Center\nFormat: In p
+ erson\nEvent page: https://www.bccenter.org/events/2027/usitt-annual-confe
+ rence-and-stage-expo\n\nListed by The Local National's D.C. + Baltimore Co
+ nference Calendar. Confirm details with the organizer before you go.\nhttp
+ s://thelocalnational.com/conferences/?region=baltimore#e-af1c44fdb6d6
+URL:https://www.bccenter.org/events/2027/usitt-annual-conference-and-stage-
+ expo
+CATEGORIES:Major conferences
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//The Local National//DC Conference Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:af1c44fdb6d6@thelocalnational.com
+DTSTAMP:20261225T120000Z
+LAST-MODIFIED:20261225T120000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270321
+SUMMARY:USITT Annual Conference and Stage Expo
+LOCATION:Baltimore Convention Center\, One West Pratt Street\, Baltimore\, 
+ MD 21201
+DESCRIPTION:The Power of Live Entertainment is in your hands at USITT27! Sp
+ end four unforgettable days at our Annual Conference & Stage Expo\, where 
+ the world of thousands of live entertainment artists\, technicians\, manag
+ ers\, and more takes center stage. Experience our inimitable hands-on labs
+  and in-depth Professional Development…\n\nWhen: March 17–20\, 2027\nW
+ here: Baltimore Convention Center\, One West Pratt Street\, Baltimore\, MD
+  21201\nOrganizer: Listed by the Baltimore Convention Center\nFormat: In p
+ erson\nEvent page: https://www.bccenter.org/events/2027/usitt-annual-confe
+ rence-and-stage-expo\n\nListed by The Local National's Baltimore Conferenc
+ e Calendar. Confirm details with the organizer before you go.\nhttps://the
+ localnational.com/conferences/?region=baltimore#e-af1c44fdb6d6
+URL:https://www.bccenter.org/events/2027/usitt-annual-conference-and-stage-
+ expo
+CATEGORIES:Major conferences
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
